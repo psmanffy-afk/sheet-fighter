@@ -1,0 +1,11 @@
+{
+ "alias_version": 3,
+ "show": ["idle", "walk", "back", "jump", "lp", "hp", "kick", "special", "block", "hurt", "ko", "win", "taunt"],
+ "extra_poses": {
+  "intro": {"base": "win", "maxFrames": null, "fps": 8, "inheritFps": true, "loop": false},
+  "crouch": {"base": "block", "maxFrames": 1, "fps": 6, "inheritFps": true, "loop": false},
+  "run": {"base": "walk", "maxFrames": 4, "fps": 20, "inheritFps": false, "loop": true}
+ },
+ "source_alias_kinds": ["row-reuse", "source-action", "source-art"],
+ "frame_sharing_kinds": ["idle-frame-sharing", "frame-sharing"]
+}

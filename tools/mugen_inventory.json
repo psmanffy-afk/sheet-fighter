@@ -1,0 +1,4356 @@
+{
+ "note": "Per-archive pack accounting for the linked M.U.G.E.N archives. listed = every pack folder from the remote archive listing; attempted = listed packs inspected through the stream extractor and importer (or rejected after file inspection); added = entries present in tools/mugen_sources.json and assets/mugen/index.json; skipped = listed packs with the observed reason/evidence below. Archive file metadata lives only in tools/mugen_archives.json.",
+ "archives": {
+  "put in chars\u00b2.rar": {
+   "listed": 332,
+   "attempted": 332,
+   "added": 330,
+   "skipped": 2,
+   "skip_codes": {
+    "no_usable_action": 2
+   },
+   "packs": [
+    {
+     "folder": "KOF_K'-Ultimate",
+     "status": "added"
+    },
+    {
+     "folder": "KOF_K9999",
+     "status": "added"
+    },
+    {
+     "folder": "KOF_Kasumi",
+     "status": "added"
+    },
+    {
+     "folder": "KOF_Kensou",
+     "status": "added"
+    },
+    {
+     "folder": "KOF_Kim",
+     "status": "added"
+    },
+    {
+     "folder": "KOF_King",
+     "status": "added"
+    },
+    {
+     "folder": "KOF_Krizalid",
+     "status": "added"
+    },
+    {
+     "folder": "KOF_Krizalid 2",
+     "status": "added"
+    },
+    {
+     "folder": "KOF_Kula",
+     "status": "added"
+    },
+    {
+     "folder": "KOF_Kyo",
+     "status": "added"
+    },
+    {
+     "folder": "KOF_Kyo 2",
+     "status": "added"
+    },
+    {
+     "folder": "KOF_Kyo 3",
+     "status": "added"
+    },
+    {
+     "folder": "KOF_Kyo 4",
+     "status": "added"
+    },
+    {
+     "folder": "KOF_Kyo EX",
+     "status": "added"
+    },
+    {
+     "folder": "KOF_Kyo-Dark",
+     "status": "added"
+    },
+    {
+     "folder": "KOF_Kyo-Evil",
+     "status": "added"
+    },
+    {
+     "folder": "KOF_Leona",
+     "status": "added"
+    },
+    {
+     "folder": "KOF_Leona-Orochi",
+     "status": "added"
+    },
+    {
+     "folder": "KOF_Lien 2",
+     "status": "added"
+    },
+    {
+     "folder": "KOF_Lin",
+     "status": "added"
+    },
+    {
+     "folder": "KOF_Lucky",
+     "status": "added"
+    },
+    {
+     "folder": "KOF_Mai EX",
+     "status": "added"
+    },
+    {
+     "folder": "KOF_Mai-Dark",
+     "status": "added"
+    },
+    {
+     "folder": "KOF_Malin",
+     "status": "added"
+    },
+    {
+     "folder": "KOF_Mary",
+     "status": "added"
+    },
+    {
+     "folder": "KOF_Mature",
+     "status": "added"
+    },
+    {
+     "folder": "KOF_Maxima",
+     "status": "added"
+    },
+    {
+     "folder": "KOF_May Lee",
+     "status": "added"
+    },
+    {
+     "folder": "KOF_Mizuchi-Orochi",
+     "status": "added"
+    },
+    {
+     "folder": "KOF_Mr Big",
+     "status": "added"
+    },
+    {
+     "folder": "KOF_Mukai",
+     "status": "added"
+    },
+    {
+     "folder": "KOF_Orochi",
+     "status": "added"
+    },
+    {
+     "folder": "KOF_Orochi-Dark",
+     "status": "added"
+    },
+    {
+     "folder": "KOF_Ralf",
+     "status": "added"
+    },
+    {
+     "folder": "KOF_Ramon",
+     "status": "added"
+    },
+    {
+     "folder": "KOF_Ramon EX",
+     "status": "added"
+    },
+    {
+     "folder": "KOF_Robert",
+     "status": "added"
+    },
+    {
+     "folder": "KOF_Rugal",
+     "status": "added"
+    },
+    {
+     "folder": "KOF_Rugal-Mech",
+     "status": "added"
+    },
+    {
+     "folder": "KOF_Rugal-Omega",
+     "status": "added"
+    },
+    {
+     "folder": "KOF_Rugal-Orochi",
+     "status": "added"
+    },
+    {
+     "folder": "KOF_Rugal-Shin",
+     "status": "added"
+    },
+    {
+     "folder": "KOF_Ryo",
+     "status": "added"
+    },
+    {
+     "folder": "KOF_Ryo 2",
+     "status": "added"
+    },
+    {
+     "folder": "KOF_Seth",
+     "status": "added"
+    },
+    {
+     "folder": "KOF_Shen",
+     "status": "added"
+    },
+    {
+     "folder": "KOF_Shermie",
+     "status": "added"
+    },
+    {
+     "folder": "KOF_Shermie-Orochi",
+     "status": "added"
+    },
+    {
+     "folder": "KOF_Shingo",
+     "status": "added"
+    },
+    {
+     "folder": "KOF_Shingo 2",
+     "status": "added"
+    },
+    {
+     "folder": "KOF_Shingo Momoko",
+     "status": "added"
+    },
+    {
+     "folder": "KOF_Takuma",
+     "status": "added"
+    },
+    {
+     "folder": "KOF_Takuma EX",
+     "status": "added"
+    },
+    {
+     "folder": "KOF_Terry",
+     "status": "added"
+    },
+    {
+     "folder": "KOF_Terry EX",
+     "status": "added"
+    },
+    {
+     "folder": "KOF_Todo-Dark",
+     "status": "added"
+    },
+    {
+     "folder": "KOF_Tung Fue Rue",
+     "status": "added"
+    },
+    {
+     "folder": "KOF_Vanessa",
+     "status": "added"
+    },
+    {
+     "folder": "KOF_Vice",
+     "status": "added"
+    },
+    {
+     "folder": "KOF_Whip",
+     "status": "added"
+    },
+    {
+     "folder": "KOF_White",
+     "status": "added"
+    },
+    {
+     "folder": "KOF_Xiangfei",
+     "status": "added"
+    },
+    {
+     "folder": "KOF_Yamazaki EX",
+     "status": "added"
+    },
+    {
+     "folder": "KOF_Yashiro",
+     "status": "added"
+    },
+    {
+     "folder": "KOF_Yashiro EX",
+     "status": "added"
+    },
+    {
+     "folder": "KOF_Yashiro-Orochi",
+     "status": "added"
+    },
+    {
+     "folder": "KOF_Yuri",
+     "status": "added"
+    },
+    {
+     "folder": "KOF_Zero",
+     "status": "added"
+    },
+    {
+     "folder": "KOF_Zero 2",
+     "status": "added"
+    },
+    {
+     "folder": "KOF_Zero EX",
+     "status": "added"
+    },
+    {
+     "folder": "KOF_Zero-Ultimate",
+     "status": "added"
+    },
+    {
+     "folder": "LB_Akari",
+     "status": "added"
+    },
+    {
+     "folder": "LB_Amano",
+     "status": "added"
+    },
+    {
+     "folder": "LB_Hibiki",
+     "status": "added"
+    },
+    {
+     "folder": "LB_Juzo",
+     "status": "added"
+    },
+    {
+     "folder": "LB_Juzo EX",
+     "status": "added"
+    },
+    {
+     "folder": "LB_Kaede",
+     "status": "added"
+    },
+    {
+     "folder": "LB_Kaede 2",
+     "status": "added"
+    },
+    {
+     "folder": "LB_Kaede EX",
+     "status": "added"
+    },
+    {
+     "folder": "LB_Kaede-Awakened",
+     "status": "added"
+    },
+    {
+     "folder": "LB_Kagami",
+     "status": "added"
+    },
+    {
+     "folder": "LB_Kojiroh",
+     "status": "added"
+    },
+    {
+     "folder": "LB_Kouryu",
+     "status": "added"
+    },
+    {
+     "folder": "LB_Lee",
+     "status": "added"
+    },
+    {
+     "folder": "LB_Lee-Dark",
+     "status": "added"
+    },
+    {
+     "folder": "LB_Moriya",
+     "status": "added"
+    },
+    {
+     "folder": "LB_Moriya EX",
+     "status": "added"
+    },
+    {
+     "folder": "LB_Musashi",
+     "status": "added"
+    },
+    {
+     "folder": "LB_Okina",
+     "status": "added"
+    },
+    {
+     "folder": "LB_Setsuna",
+     "status": "added"
+    },
+    {
+     "folder": "LB_Shigen",
+     "status": "added"
+    },
+    {
+     "folder": "LB_Shikyoh",
+     "status": "added"
+    },
+    {
+     "folder": "LB_Washizuka",
+     "status": "added"
+    },
+    {
+     "folder": "LB_Washizuka EX",
+     "status": "added"
+    },
+    {
+     "folder": "LB_Yuki",
+     "status": "added"
+    },
+    {
+     "folder": "LB_Zantetsu",
+     "status": "added"
+    },
+    {
+     "folder": "MB_Akaitsuki",
+     "status": "added"
+    },
+    {
+     "folder": "MB_Akiha",
+     "status": "added"
+    },
+    {
+     "folder": "MB_Chaos",
+     "status": "added"
+    },
+    {
+     "folder": "MB_Ciel",
+     "status": "added"
+    },
+    {
+     "folder": "MB_Eleicia",
+     "status": "added"
+    },
+    {
+     "folder": "MB_Hisui",
+     "status": "added"
+    },
+    {
+     "folder": "MB_Hisui & Kohaku",
+     "status": "added"
+    },
+    {
+     "folder": "MB_Kishima",
+     "status": "added"
+    },
+    {
+     "folder": "MB_Kohaku",
+     "status": "added"
+    },
+    {
+     "folder": "MB_Lady Aozaki",
+     "status": "added"
+    },
+    {
+     "folder": "MB_Len",
+     "status": "added"
+    },
+    {
+     "folder": "MB_Len-Dark",
+     "status": "added"
+    },
+    {
+     "folder": "MB_Mech Hisui",
+     "status": "added"
+    },
+    {
+     "folder": "MB_Miyako",
+     "status": "added"
+    },
+    {
+     "folder": "MB_Neco-Arc",
+     "status": "added"
+    },
+    {
+     "folder": "MB_Neco-Arc Chaos",
+     "status": "added"
+    },
+    {
+     "folder": "MB_Satsuki",
+     "status": "added"
+    },
+    {
+     "folder": "MB_Shiki Nanaya",
+     "status": "added"
+    },
+    {
+     "folder": "MB_Shiki Tohno",
+     "status": "added"
+    },
+    {
+     "folder": "MB_Sion Atlasia",
+     "status": "added"
+    },
+    {
+     "folder": "MB_Sion Tatari",
+     "status": "added"
+    },
+    {
+     "folder": "MB_Tohno & Nanaya",
+     "status": "added"
+    },
+    {
+     "folder": "MB_Warakia",
+     "status": "added"
+    },
+    {
+     "folder": "MB_Warcueid",
+     "status": "added"
+    },
+    {
+     "folder": "MK2D_Kano",
+     "status": "added"
+    },
+    {
+     "folder": "MK2D_Scorpion",
+     "status": "added"
+    },
+    {
+     "folder": "MK2D_Sektor",
+     "status": "added"
+    },
+    {
+     "folder": "MK2D_Shang Tsung",
+     "status": "added"
+    },
+    {
+     "folder": "MK2D_Subzero",
+     "status": "added"
+    },
+    {
+     "folder": "MK2D_Subzero 2",
+     "status": "added"
+    },
+    {
+     "folder": "MOTW_Freeman",
+     "status": "added"
+    },
+    {
+     "folder": "MOTW_Gato",
+     "status": "added"
+    },
+    {
+     "folder": "MOTW_Grant",
+     "status": "added"
+    },
+    {
+     "folder": "MOTW_Grant EX",
+     "status": "added"
+    },
+    {
+     "folder": "MOTW_Griffon",
+     "status": "added"
+    },
+    {
+     "folder": "MOTW_Hokutomaru",
+     "status": "added"
+    },
+    {
+     "folder": "MOTW_Jenet",
+     "status": "added"
+    },
+    {
+     "folder": "MOTW_Kain",
+     "status": "added"
+    },
+    {
+     "folder": "MOTW_Kain 2",
+     "status": "added"
+    },
+    {
+     "folder": "MOTW_Kevin",
+     "status": "added"
+    },
+    {
+     "folder": "MOTW_Kim Dong Hwan",
+     "status": "added"
+    },
+    {
+     "folder": "MOTW_Kim Jae Hoon",
+     "status": "added"
+    },
+    {
+     "folder": "MOTW_Marco",
+     "status": "added"
+    },
+    {
+     "folder": "MOTW_Rock",
+     "status": "added"
+    },
+    {
+     "folder": "MOTW_Terry",
+     "status": "added"
+    },
+    {
+     "folder": "MVC_Abyss",
+     "status": "skipped",
+     "code": "no_usable_action",
+     "reason": "AIR/CNS conversion leaves 4 fallback pose row(s) (block, hurt, jump, ko) with no usable animated frames: block: no CNS state mapping for block; AIR has no candidate action from [150, 151, 152, 153, 154, 155, 40]; hurt: no CNS state mapping for hurt; AIR has no candidate action from [5000, 5001, 5002, 5030, 5010]; jump: no CNS state mapping for jump; AIR has no candidate action from [40, 41, 42, 43, 50]; ko: no CNS state mapping for ko; AIR has no candidate action from [5100, 5101, 5102, 5110, 5111, 5120]",
+     "evidence": {
+      "fallback_reasons": {
+       "jump": "no CNS state mapping for jump; AIR has no candidate action from [40, 41, 42, 43, 50]",
+       "block": "no CNS state mapping for block; AIR has no candidate action from [150, 151, 152, 153, 154, 155, 40]",
+       "hurt": "no CNS state mapping for hurt; AIR has no candidate action from [5000, 5001, 5002, 5030, 5010]",
+       "ko": "no CNS state mapping for ko; AIR has no candidate action from [5100, 5101, 5102, 5110, 5111, 5120]"
+      }
+     }
+    },
+    {
+     "folder": "MVC_Akuma",
+     "status": "added"
+    },
+    {
+     "folder": "MVC_Akuma EX",
+     "status": "added"
+    },
+    {
+     "folder": "MVC_Akuma-Cyber 2",
+     "status": "added"
+    },
+    {
+     "folder": "MVC_Akuma-Ogre",
+     "status": "added"
+    },
+    {
+     "folder": "MVC_Akuma-Shin",
+     "status": "added"
+    },
+    {
+     "folder": "MVC_Akuma-Shin EX",
+     "status": "added"
+    },
+    {
+     "folder": "MVC_Amingo",
+     "status": "added"
+    },
+    {
+     "folder": "MVC_Anakaris",
+     "status": "added"
+    },
+    {
+     "folder": "MVC_Anita",
+     "status": "added"
+    },
+    {
+     "folder": "MVC_Apocalypse",
+     "status": "skipped",
+     "code": "no_usable_action",
+     "reason": "AIR/CNS conversion leaves 10 fallback pose row(s) (back, block, hp, hurt, jump, kick, ko, lp, special, walk) with no usable animated frames: back: no CNS state mapping for back; AIR candidate action(s) [21, 20, 0] have no usable frames; block: no CNS state mapping for block; AIR candidate action(s) [150, 151, 152, 40] have no usable frames; hp: CNS Statedef [210, 215, 205] maps only to AIR actions [0] with no usable frames; AIR has no candidate action from [210, 215, 205, 410, 420, 440]; hurt: no CNS state mapping for hurt; AIR candidate action(s) [5000, 5001, 5002, 5030, 5010] have no usable frames; jump: no CNS state mapping for jump; AIR candidate action(s) [40, 41, 42, 43] have no usable frames; kick: CNS Statedef [220, 230, 225] maps only to AIR actions [0] with no usable frames; AIR has no candidate action from [220, 230, 225, 235, 240, 250, 430, 440]; ko: no CNS state mapping for ko; AIR candidate action(s) [5100, 5101, 5110, 5120] have no usable frames; lp: CNS Statedef [200, 205] maps only to AIR actions [0] with no usable frames; AIR has no candidate action from [200, 205, 400, 430, 600]; special: no CNS Statedef for special state(s) [1000, 1100, 1050, 1200, 1400, 1600, 2000, 2100, 2200, 3000, 3100, 3900, 4000, 500, 501, 503, 504, 505, 6000, 6100, 6500, 7000]; AIR has no candidate action from [1000, 1100, 1050, 1200, 1400, 1600, 2000, 2100, 2200]; walk: no CNS state mapping for walk; AIR candidate action(s) [20, 21, 0] have no usable frames",
+     "evidence": {
+      "fallback_reasons": {
+       "walk": "no CNS state mapping for walk; AIR candidate action(s) [20, 21, 0] have no usable frames",
+       "back": "no CNS state mapping for back; AIR candidate action(s) [21, 20, 0] have no usable frames",
+       "jump": "no CNS state mapping for jump; AIR candidate action(s) [40, 41, 42, 43] have no usable frames",
+       "lp": "CNS Statedef [200, 205] maps only to AIR actions [0] with no usable frames; AIR has no candidate action from [200, 205, 400, 430, 600]",
+       "hp": "CNS Statedef [210, 215, 205] maps only to AIR actions [0] with no usable frames; AIR has no candidate action from [210, 215, 205, 410, 420, 440]",
+       "kick": "CNS Statedef [220, 230, 225] maps only to AIR actions [0] with no usable frames; AIR has no candidate action from [220, 230, 225, 235, 240, 250, 430, 440]",
+       "special": "no CNS Statedef for special state(s) [1000, 1100, 1050, 1200, 1400, 1600, 2000, 2100, 2200, 3000, 3100, 3900, 4000, 500, 501, 503, 504, 505, 6000, 6100, 6500, 7000]; AIR has no candidate action from [1000, 1100, 1050, 1200, 1400, 1600, 2000, 2100, 2200]",
+       "block": "no CNS state mapping for block; AIR candidate action(s) [150, 151, 152, 40] have no usable frames",
+       "hurt": "no CNS state mapping for hurt; AIR candidate action(s) [5000, 5001, 5002, 5030, 5010] have no usable frames",
+       "ko": "no CNS state mapping for ko; AIR candidate action(s) [5100, 5101, 5110, 5120] have no usable frames"
+      }
+     }
+    },
+    {
+     "folder": "MVC_Arthur",
+     "status": "added"
+    },
+    {
+     "folder": "MVC_B.B. Hood",
+     "status": "added"
+    },
+    {
+     "folder": "MVC_Banshee",
+     "status": "added"
+    },
+    {
+     "folder": "MVC_Bass",
+     "status": "added"
+    },
+    {
+     "folder": "MVC_Beast",
+     "status": "added"
+    },
+    {
+     "folder": "MVC_Beast 2",
+     "status": "added"
+    },
+    {
+     "folder": "MVC_Bishop",
+     "status": "added"
+    },
+    {
+     "folder": "MVC_Black Cat",
+     "status": "added"
+    },
+    {
+     "folder": "MVC_Blackheart",
+     "status": "added"
+    },
+    {
+     "folder": "MVC_Blanka",
+     "status": "added"
+    },
+    {
+     "folder": "MVC_Cable",
+     "status": "added"
+    },
+    {
+     "folder": "MVC_Cammy-Mech",
+     "status": "added"
+    },
+    {
+     "folder": "MVC_Cammy2",
+     "status": "added"
+    },
+    {
+     "folder": "MVC_Capt America",
+     "status": "added"
+    },
+    {
+     "folder": "MVC_Capt America EX",
+     "status": "added"
+    },
+    {
+     "folder": "MVC_Capt Commando",
+     "status": "added"
+    },
+    {
+     "folder": "MVC_Capt. Marvel",
+     "status": "added"
+    },
+    {
+     "folder": "MVC_Carnage",
+     "status": "added"
+    },
+    {
+     "folder": "MVC_Charlie 2",
+     "status": "added"
+    },
+    {
+     "folder": "MVC_Chunli",
+     "status": "added"
+    },
+    {
+     "folder": "MVC_Chunli-Chaos",
+     "status": "added"
+    },
+    {
+     "folder": "MVC_Chunli-Dark",
+     "status": "added"
+    },
+    {
+     "folder": "MVC_Chunli-Shadow",
+     "status": "added"
+    },
+    {
+     "folder": "MVC_Cody",
+     "status": "added"
+    },
+    {
+     "folder": "MVC_Colossus",
+     "status": "added"
+    },
+    {
+     "folder": "MVC_Crystal",
+     "status": "added"
+    },
+    {
+     "folder": "MVC_Cutman",
+     "status": "added"
+    },
+    {
+     "folder": "MVC_Cyclops",
+     "status": "added"
+    },
+    {
+     "folder": "MVC_Cyclops EX",
+     "status": "added"
+    },
+    {
+     "folder": "MVC_Dan-Evil",
+     "status": "added"
+    },
+    {
+     "folder": "MVC_Deadpool",
+     "status": "added"
+    },
+    {
+     "folder": "MVC_Deejay",
+     "status": "added"
+    },
+    {
+     "folder": "MVC_Dhalsim",
+     "status": "added"
+    },
+    {
+     "folder": "MVC_Dhalsim EX",
+     "status": "added"
+    },
+    {
+     "folder": "MVC_Donovan",
+     "status": "added"
+    },
+    {
+     "folder": "MVC_Dr. Doom",
+     "status": "added"
+    },
+    {
+     "folder": "MVC_Elecman",
+     "status": "added"
+    },
+    {
+     "folder": "MVC_Electro",
+     "status": "added"
+    },
+    {
+     "folder": "MVC_Felicia",
+     "status": "added"
+    },
+    {
+     "folder": "MVC_Gambit",
+     "status": "added"
+    },
+    {
+     "folder": "MVC_Gambit EX",
+     "status": "added"
+    },
+    {
+     "folder": "MVC_Ghost Rider",
+     "status": "added"
+    },
+    {
+     "folder": "MVC_Gladiator",
+     "status": "added"
+    },
+    {
+     "folder": "MVC_Green Goblin",
+     "status": "added"
+    },
+    {
+     "folder": "MVC_Guile",
+     "status": "added"
+    },
+    {
+     "folder": "MVC_Guile 2",
+     "status": "added"
+    },
+    {
+     "folder": "MVC_Guile EX",
+     "status": "added"
+    },
+    {
+     "folder": "MVC_Hayato",
+     "status": "added"
+    },
+    {
+     "folder": "MVC_Hayato EX",
+     "status": "added"
+    },
+    {
+     "folder": "MVC_Hobgoblin",
+     "status": "added"
+    },
+    {
+     "folder": "MVC_Huitzil",
+     "status": "added"
+    },
+    {
+     "folder": "MVC_Hulk",
+     "status": "added"
+    },
+    {
+     "folder": "MVC_Hulk EX",
+     "status": "added"
+    },
+    {
+     "folder": "MVC_Hulk-Savage",
+     "status": "added"
+    },
+    {
+     "folder": "MVC_Hydroman",
+     "status": "added"
+    },
+    {
+     "folder": "MVC_Iceman",
+     "status": "added"
+    },
+    {
+     "folder": "MVC_Iceman MM",
+     "status": "added"
+    },
+    {
+     "folder": "MVC_Ironman",
+     "status": "added"
+    },
+    {
+     "folder": "MVC_Ironman 2",
+     "status": "added"
+    },
+    {
+     "folder": "MVC_Jedah",
+     "status": "added"
+    },
+    {
+     "folder": "MVC_Jill",
+     "status": "added"
+    },
+    {
+     "folder": "MVC_Jin",
+     "status": "added"
+    },
+    {
+     "folder": "MVC_Jin-Shadow",
+     "status": "added"
+    },
+    {
+     "folder": "MVC_Juggernaut",
+     "status": "added"
+    },
+    {
+     "folder": "MVC_Juggernaut 3",
+     "status": "added"
+    },
+    {
+     "folder": "MVC_Ken",
+     "status": "added"
+    },
+    {
+     "folder": "MVC_Ken-Cyber",
+     "status": "added"
+    },
+    {
+     "folder": "MVC_Ken-Demon",
+     "status": "added"
+    },
+    {
+     "folder": "MVC_Ken-Holy",
+     "status": "added"
+    },
+    {
+     "folder": "MVC_Ken-Shin",
+     "status": "added"
+    },
+    {
+     "folder": "MVC_Ken-Wild",
+     "status": "added"
+    },
+    {
+     "folder": "MVC_Kenji",
+     "status": "added"
+    },
+    {
+     "folder": "MVC_Leo",
+     "status": "added"
+    },
+    {
+     "folder": "MVC_Lilith",
+     "status": "added"
+    },
+    {
+     "folder": "MVC_M Bison",
+     "status": "added"
+    },
+    {
+     "folder": "MVC_Magnetman",
+     "status": "added"
+    },
+    {
+     "folder": "MVC_Magneto",
+     "status": "added"
+    },
+    {
+     "folder": "MVC_Marrow",
+     "status": "added"
+    },
+    {
+     "folder": "MVC_Megaman",
+     "status": "added"
+    },
+    {
+     "folder": "MVC_Megaman EX",
+     "status": "added"
+    },
+    {
+     "folder": "MVC_Megaman X",
+     "status": "added"
+    },
+    {
+     "folder": "MVC_Metalman",
+     "status": "added"
+    },
+    {
+     "folder": "MVC_Morrigan",
+     "status": "added"
+    },
+    {
+     "folder": "MVC_Mr Fantastic",
+     "status": "added"
+    },
+    {
+     "folder": "MVC_Ms Marvel",
+     "status": "added"
+    },
+    {
+     "folder": "MVC_Omega Red",
+     "status": "added"
+    },
+    {
+     "folder": "MVC_Onslaught",
+     "status": "added"
+    },
+    {
+     "folder": "MVC_Onslaught-Symbiote",
+     "status": "added"
+    },
+    {
+     "folder": "MVC_Phoenix",
+     "status": "added"
+    },
+    {
+     "folder": "MVC_Poison",
+     "status": "added"
+    },
+    {
+     "folder": "MVC_Protoman",
+     "status": "added"
+    },
+    {
+     "folder": "MVC_Psylocke",
+     "status": "added"
+    },
+    {
+     "folder": "MVC_Rogue",
+     "status": "added"
+    },
+    {
+     "folder": "MVC_Rolento",
+     "status": "added"
+    },
+    {
+     "folder": "MVC_Roll",
+     "status": "added"
+    },
+    {
+     "folder": "MVC_Rose",
+     "status": "added"
+    },
+    {
+     "folder": "MVC_Ruby Heart",
+     "status": "added"
+    },
+    {
+     "folder": "MVC_Ryu & Ken",
+     "status": "added"
+    },
+    {
+     "folder": "MVC_Ryu 2",
+     "status": "added"
+    },
+    {
+     "folder": "MVC_Ryu-Demon",
+     "status": "added"
+    },
+    {
+     "folder": "MVC_Ryu-Evil",
+     "status": "added"
+    },
+    {
+     "folder": "MVC_Ryu-Evil EX",
+     "status": "added"
+    },
+    {
+     "folder": "MVC_Sabretooth",
+     "status": "added"
+    },
+    {
+     "folder": "MVC_Sagat",
+     "status": "added"
+    },
+    {
+     "folder": "MVC_Sagat-Dark",
+     "status": "added"
+    },
+    {
+     "folder": "MVC_Sagat-Mech 1",
+     "status": "added"
+    },
+    {
+     "folder": "MVC_Sagat-Mech 2",
+     "status": "added"
+    },
+    {
+     "folder": "MVC_Sakura",
+     "status": "added"
+    },
+    {
+     "folder": "MVC_Sakura EX",
+     "status": "added"
+    },
+    {
+     "folder": "MVC_Sakura-Dark",
+     "status": "added"
+    },
+    {
+     "folder": "MVC_Sandman",
+     "status": "added"
+    },
+    {
+     "folder": "MVC_Scorpion",
+     "status": "added"
+    },
+    {
+     "folder": "MVC_Sean",
+     "status": "added"
+    },
+    {
+     "folder": "MVC_Sentinel",
+     "status": "added"
+    },
+    {
+     "folder": "MVC_Sentinel EX",
+     "status": "added"
+    },
+    {
+     "folder": "MVC_Servbot",
+     "status": "added"
+    },
+    {
+     "folder": "MVC_Servbot EX",
+     "status": "added"
+    },
+    {
+     "folder": "MVC_Shuma",
+     "status": "added"
+    },
+    {
+     "folder": "MVC_Shuma EX",
+     "status": "added"
+    },
+    {
+     "folder": "MVC_Silver Samurai",
+     "status": "added"
+    },
+    {
+     "folder": "MVC_Sniper Joe",
+     "status": "added"
+    },
+    {
+     "folder": "MVC_Sonson",
+     "status": "added"
+    },
+    {
+     "folder": "MVC_Sonson EX",
+     "status": "added"
+    },
+    {
+     "folder": "MVC_Spiderman",
+     "status": "added"
+    },
+    {
+     "folder": "MVC_Spiderman 2099",
+     "status": "added"
+    },
+    {
+     "folder": "MVC_Spiderman EX",
+     "status": "added"
+    },
+    {
+     "folder": "MVC_Spiderman-Black",
+     "status": "added"
+    },
+    {
+     "folder": "MVC_Spiral",
+     "status": "added"
+    },
+    {
+     "folder": "MVC_Spiral EX",
+     "status": "added"
+    },
+    {
+     "folder": "MVC_Storm",
+     "status": "added"
+    },
+    {
+     "folder": "MVC_Storm EX",
+     "status": "added"
+    },
+    {
+     "folder": "MVC_Strider Hien",
+     "status": "added"
+    },
+    {
+     "folder": "MVC_Strider Hiryu",
+     "status": "added"
+    },
+    {
+     "folder": "MVC_Strider Hiryu 2",
+     "status": "added"
+    },
+    {
+     "folder": "MVC_Strider Hiryu-Chaos",
+     "status": "added"
+    },
+    {
+     "folder": "MVC_Strider Hiryu-Dark",
+     "status": "added"
+    },
+    {
+     "folder": "MVC_Strider Hiryu-Evil",
+     "status": "added"
+    },
+    {
+     "folder": "MVC_Strider Hiryu-Hyper",
+     "status": "added"
+    },
+    {
+     "folder": "MVC_Strong Guy",
+     "status": "added"
+    },
+    {
+     "folder": "MVC_Subzero",
+     "status": "added"
+    },
+    {
+     "folder": "MVC_Surfer",
+     "status": "added"
+    },
+    {
+     "folder": "MVC_T Hawk",
+     "status": "added"
+    },
+    {
+     "folder": "MVC_Talbain",
+     "status": "added"
+    },
+    {
+     "folder": "MVC_Thanos",
+     "status": "added"
+    },
+    {
+     "folder": "MVC_Thing",
+     "status": "added"
+    },
+    {
+     "folder": "MVC_Thor",
+     "status": "added"
+    },
+    {
+     "folder": "MVC_Tron Bonne",
+     "status": "added"
+    },
+    {
+     "folder": "MVC_US Agent",
+     "status": "added"
+    },
+    {
+     "folder": "MVC_Vega 2",
+     "status": "added"
+    },
+    {
+     "folder": "MVC_Vega-Mech",
+     "status": "added"
+    },
+    {
+     "folder": "MVC_Venom",
+     "status": "added"
+    },
+    {
+     "folder": "MVC_Venom-Hyper",
+     "status": "added"
+    },
+    {
+     "folder": "MVC_Vulture",
+     "status": "added"
+    },
+    {
+     "folder": "MVC_War Machine",
+     "status": "added"
+    },
+    {
+     "folder": "MVC_War Machine-Mega",
+     "status": "added"
+    },
+    {
+     "folder": "MVC_Wolverine",
+     "status": "added"
+    },
+    {
+     "folder": "MVC_Wolverine 2",
+     "status": "added"
+    },
+    {
+     "folder": "MVC_Wolverine EX",
+     "status": "added"
+    },
+    {
+     "folder": "MVC_Wolverine EX 2",
+     "status": "added"
+    },
+    {
+     "folder": "MVC_Zangief",
+     "status": "added"
+    },
+    {
+     "folder": "MVC_Zangief-Mech",
+     "status": "added"
+    },
+    {
+     "folder": "MVD_Bane",
+     "status": "added"
+    },
+    {
+     "folder": "MVD_Batman",
+     "status": "added"
+    },
+    {
+     "folder": "MVD_Bizarro",
+     "status": "added"
+    },
+    {
+     "folder": "MVD_Darkseid",
+     "status": "added"
+    },
+    {
+     "folder": "MVD_Etrigan",
+     "status": "added"
+    },
+    {
+     "folder": "MVD_Flash",
+     "status": "added"
+    },
+    {
+     "folder": "MVD_Green Arrow",
+     "status": "added"
+    },
+    {
+     "folder": "MVD_Green Lantern",
+     "status": "added"
+    },
+    {
+     "folder": "MVD_Guy Gardner",
+     "status": "added"
+    },
+    {
+     "folder": "MVD_Ice",
+     "status": "added"
+    },
+    {
+     "folder": "MVD_Lobo",
+     "status": "added"
+    },
+    {
+     "folder": "MVD_Luthor",
+     "status": "added"
+    },
+    {
+     "folder": "MVD_Mongul",
+     "status": "added"
+    },
+    {
+     "folder": "MVD_Nightwing",
+     "status": "added"
+    },
+    {
+     "folder": "MVD_Starfire",
+     "status": "added"
+    },
+    {
+     "folder": "MVD_Superboy",
+     "status": "added"
+    },
+    {
+     "folder": "MVD_Superman",
+     "status": "added"
+    },
+    {
+     "folder": "MVD_Wonder Woman EX",
+     "status": "added"
+    },
+    {
+     "folder": "MvC_Dan 2",
+     "status": "added"
+    }
+   ]
+  },
+  "chars.rar": {
+   "listed": 323,
+   "attempted": 323,
+   "added": 323,
+   "skipped": 0,
+   "skip_codes": {},
+   "packs": [
+    {
+     "folder": "AH2_Fiona",
+     "status": "added"
+    },
+    {
+     "folder": "AH2_Heart",
+     "status": "added"
+    },
+    {
+     "folder": "AH2_Kamui",
+     "status": "added"
+    },
+    {
+     "folder": "AH2_Kira",
+     "status": "added"
+    },
+    {
+     "folder": "AH2_Konoha",
+     "status": "added"
+    },
+    {
+     "folder": "AH2_Lieselotte",
+     "status": "added"
+    },
+    {
+     "folder": "AH2_Lilica",
+     "status": "added"
+    },
+    {
+     "folder": "AH2_Maori",
+     "status": "added"
+    },
+    {
+     "folder": "AH2_Mei-fang",
+     "status": "added"
+    },
+    {
+     "folder": "AH2_Mildred",
+     "status": "added"
+    },
+    {
+     "folder": "AH2_Saki",
+     "status": "added"
+    },
+    {
+     "folder": "BBB_Agito",
+     "status": "added"
+    },
+    {
+     "folder": "BBB_Burai",
+     "status": "added"
+    },
+    {
+     "folder": "BBB_Daigo",
+     "status": "added"
+    },
+    {
+     "folder": "BBB_Heita",
+     "status": "added"
+    },
+    {
+     "folder": "BBB_Kendo & Kyudo",
+     "status": "added"
+    },
+    {
+     "folder": "BBB_Kunagi",
+     "status": "added"
+    },
+    {
+     "folder": "BBB_Ren",
+     "status": "added"
+    },
+    {
+     "folder": "BBB_Rouga",
+     "status": "added"
+    },
+    {
+     "folder": "BBB_Sanzou",
+     "status": "added"
+    },
+    {
+     "folder": "BBB_Senna",
+     "status": "added"
+    },
+    {
+     "folder": "BRK_Dao Long",
+     "status": "added"
+    },
+    {
+     "folder": "BRK_Saizo",
+     "status": "added"
+    },
+    {
+     "folder": "BRK_Sho Asakura",
+     "status": "added"
+    },
+    {
+     "folder": "CVSX_Blaze",
+     "status": "added"
+    },
+    {
+     "folder": "CVS_Adon",
+     "status": "added"
+    },
+    {
+     "folder": "CVS_Akuma",
+     "status": "added"
+    },
+    {
+     "folder": "CVS_Akuma-God",
+     "status": "added"
+    },
+    {
+     "folder": "CVS_Akuma-Holy",
+     "status": "added"
+    },
+    {
+     "folder": "CVS_Akuma-Neo",
+     "status": "added"
+    },
+    {
+     "folder": "CVS_Akuma-Shin",
+     "status": "added"
+    },
+    {
+     "folder": "CVS_Akuma-Shin EX",
+     "status": "added"
+    },
+    {
+     "folder": "CVS_Anakaris",
+     "status": "added"
+    },
+    {
+     "folder": "CVS_Andy",
+     "status": "added"
+    },
+    {
+     "folder": "CVS_Athena",
+     "status": "added"
+    },
+    {
+     "folder": "CVS_Balrog",
+     "status": "added"
+    },
+    {
+     "folder": "CVS_Benimaru",
+     "status": "added"
+    },
+    {
+     "folder": "CVS_Blanka",
+     "status": "added"
+    },
+    {
+     "folder": "CVS_Cammy",
+     "status": "added"
+    },
+    {
+     "folder": "CVS_Cammy EX",
+     "status": "added"
+    },
+    {
+     "folder": "CVS_Cammy EX 2",
+     "status": "added"
+    },
+    {
+     "folder": "CVS_Chang",
+     "status": "added"
+    },
+    {
+     "folder": "CVS_Charlie EX",
+     "status": "added"
+    },
+    {
+     "folder": "CVS_Chunli",
+     "status": "added"
+    },
+    {
+     "folder": "CVS_Chunli 2",
+     "status": "added"
+    },
+    {
+     "folder": "CVS_Chunli EX",
+     "status": "added"
+    },
+    {
+     "folder": "CVS_Chunli EX 2",
+     "status": "added"
+    },
+    {
+     "folder": "CVS_Cody",
+     "status": "added"
+    },
+    {
+     "folder": "CVS_Dan",
+     "status": "added"
+    },
+    {
+     "folder": "CVS_Dan EX",
+     "status": "added"
+    },
+    {
+     "folder": "CVS_Dan-Masked",
+     "status": "added"
+    },
+    {
+     "folder": "CVS_Dhalsim EX",
+     "status": "added"
+    },
+    {
+     "folder": "CVS_Eagle",
+     "status": "added"
+    },
+    {
+     "folder": "CVS_Felicia",
+     "status": "added"
+    },
+    {
+     "folder": "CVS_Gai",
+     "status": "added"
+    },
+    {
+     "folder": "CVS_Geese",
+     "status": "added"
+    },
+    {
+     "folder": "CVS_Geese EX",
+     "status": "added"
+    },
+    {
+     "folder": "CVS_Geese-Nightmare",
+     "status": "added"
+    },
+    {
+     "folder": "CVS_Guile",
+     "status": "added"
+    },
+    {
+     "folder": "CVS_Guile 2",
+     "status": "added"
+    },
+    {
+     "folder": "CVS_Guy",
+     "status": "added"
+    },
+    {
+     "folder": "CVS_Haohmaru",
+     "status": "added"
+    },
+    {
+     "folder": "CVS_Hayato",
+     "status": "added"
+    },
+    {
+     "folder": "CVS_Hibiki",
+     "status": "added"
+    },
+    {
+     "folder": "CVS_Hibiki EX",
+     "status": "added"
+    },
+    {
+     "folder": "CVS_Hibiki EX 2",
+     "status": "added"
+    },
+    {
+     "folder": "CVS_Hinata",
+     "status": "added"
+    },
+    {
+     "folder": "CVS_Honda",
+     "status": "added"
+    },
+    {
+     "folder": "CVS_Ingrid",
+     "status": "added"
+    },
+    {
+     "folder": "CVS_Iori",
+     "status": "added"
+    },
+    {
+     "folder": "CVS_Iori-Orochi",
+     "status": "added"
+    },
+    {
+     "folder": "CVS_Jill",
+     "status": "added"
+    },
+    {
+     "folder": "CVS_Joe",
+     "status": "added"
+    },
+    {
+     "folder": "CVS_Joe-Nega",
+     "status": "added"
+    },
+    {
+     "folder": "CVS_Juni",
+     "status": "added"
+    },
+    {
+     "folder": "CVS_Karin",
+     "status": "added"
+    },
+    {
+     "folder": "CVS_Ken",
+     "status": "added"
+    },
+    {
+     "folder": "CVS_Ken EX",
+     "status": "added"
+    },
+    {
+     "folder": "CVS_Ken-Mad",
+     "status": "added"
+    },
+    {
+     "folder": "CVS_Ken-Orochi",
+     "status": "added"
+    },
+    {
+     "folder": "CVS_Ken-Riot",
+     "status": "added"
+    },
+    {
+     "folder": "CVS_Ken-Sensei",
+     "status": "added"
+    },
+    {
+     "folder": "CVS_Ken-Wild",
+     "status": "added"
+    },
+    {
+     "folder": "CVS_Kim",
+     "status": "added"
+    },
+    {
+     "folder": "CVS_Kim EX",
+     "status": "added"
+    },
+    {
+     "folder": "CVS_Kim MVC",
+     "status": "added"
+    },
+    {
+     "folder": "CVS_King",
+     "status": "added"
+    },
+    {
+     "folder": "CVS_King EX",
+     "status": "added"
+    },
+    {
+     "folder": "CVS_Kuroko",
+     "status": "added"
+    },
+    {
+     "folder": "CVS_Kyo",
+     "status": "added"
+    },
+    {
+     "folder": "CVS_Kyo-Evil",
+     "status": "added"
+    },
+    {
+     "folder": "CVS_Kyosuke",
+     "status": "added"
+    },
+    {
+     "folder": "CVS_Kyosuke-Shin",
+     "status": "added"
+    },
+    {
+     "folder": "CVS_Leo",
+     "status": "added"
+    },
+    {
+     "folder": "CVS_Lilith",
+     "status": "added"
+    },
+    {
+     "folder": "CVS_Lilith EX",
+     "status": "added"
+    },
+    {
+     "folder": "CVS_M.Bison",
+     "status": "added"
+    },
+    {
+     "folder": "CVS_Mai",
+     "status": "added"
+    },
+    {
+     "folder": "CVS_Mai 2",
+     "status": "added"
+    },
+    {
+     "folder": "CVS_Maki",
+     "status": "added"
+    },
+    {
+     "folder": "CVS_Maki EX",
+     "status": "added"
+    },
+    {
+     "folder": "CVS_Morrigan",
+     "status": "added"
+    },
+    {
+     "folder": "CVS_Morrigan EX",
+     "status": "added"
+    },
+    {
+     "folder": "CVS_Mukuro",
+     "status": "added"
+    },
+    {
+     "folder": "CVS_Nakoruru",
+     "status": "added"
+    },
+    {
+     "folder": "CVS_Nakoruru EX",
+     "status": "added"
+    },
+    {
+     "folder": "CVS_Nool",
+     "status": "added"
+    },
+    {
+     "folder": "CVS_Queen Bee",
+     "status": "added"
+    },
+    {
+     "folder": "CVS_R. Mika",
+     "status": "added"
+    },
+    {
+     "folder": "CVS_Raiden",
+     "status": "added"
+    },
+    {
+     "folder": "CVS_Rasetsumaru",
+     "status": "added"
+    },
+    {
+     "folder": "CVS_Rock",
+     "status": "added"
+    },
+    {
+     "folder": "CVS_Rock MVC",
+     "status": "added"
+    },
+    {
+     "folder": "CVS_Rolento",
+     "status": "added"
+    },
+    {
+     "folder": "CVS_Rugal",
+     "status": "added"
+    },
+    {
+     "folder": "CVS_Rugal EX",
+     "status": "added"
+    },
+    {
+     "folder": "CVS_Rugal-God",
+     "status": "added"
+    },
+    {
+     "folder": "CVS_Ryo",
+     "status": "added"
+    },
+    {
+     "folder": "CVS_Ryo 2",
+     "status": "added"
+    },
+    {
+     "folder": "CVS_Ryo EX",
+     "status": "added"
+    },
+    {
+     "folder": "CVS_Ryo-Master",
+     "status": "added"
+    },
+    {
+     "folder": "CVS_Ryu 2",
+     "status": "added"
+    },
+    {
+     "folder": "CVS_Ryu-Angel",
+     "status": "added"
+    },
+    {
+     "folder": "CVS_Ryu-Destructo",
+     "status": "added"
+    },
+    {
+     "folder": "CVS_Ryu-Evil",
+     "status": "added"
+    },
+    {
+     "folder": "CVS_Ryu-Evil EX",
+     "status": "added"
+    },
+    {
+     "folder": "CVS_Ryu-Master",
+     "status": "added"
+    },
+    {
+     "folder": "CVS_Ryu-Riot",
+     "status": "added"
+    },
+    {
+     "folder": "CVS_Ryu-Violent",
+     "status": "added"
+    },
+    {
+     "folder": "CVS_Sagat",
+     "status": "added"
+    },
+    {
+     "folder": "CVS_Sagat-Boss",
+     "status": "added"
+    },
+    {
+     "folder": "CVS_Sakura",
+     "status": "added"
+    },
+    {
+     "folder": "CVS_Sakura EX",
+     "status": "added"
+    },
+    {
+     "folder": "CVS_Sakura-Dark",
+     "status": "added"
+    },
+    {
+     "folder": "CVS_Terry",
+     "status": "added"
+    },
+    {
+     "folder": "CVS_Terry 2",
+     "status": "added"
+    },
+    {
+     "folder": "CVS_Terry MVC",
+     "status": "added"
+    },
+    {
+     "folder": "CVS_Todo",
+     "status": "added"
+    },
+    {
+     "folder": "CVS_Todo EX",
+     "status": "added"
+    },
+    {
+     "folder": "CVS_Urien",
+     "status": "added"
+    },
+    {
+     "folder": "CVS_Urien EX",
+     "status": "added"
+    },
+    {
+     "folder": "CVS_Vega",
+     "status": "added"
+    },
+    {
+     "folder": "CVS_Vega EX",
+     "status": "added"
+    },
+    {
+     "folder": "CVS_Vega-Final",
+     "status": "added"
+    },
+    {
+     "folder": "CVS_Vega-God",
+     "status": "added"
+    },
+    {
+     "folder": "CVS_Vega-Shin",
+     "status": "added"
+    },
+    {
+     "folder": "CVS_Vega-Shin EX",
+     "status": "added"
+    },
+    {
+     "folder": "CVS_Vice",
+     "status": "added"
+    },
+    {
+     "folder": "CVS_Yamazaki",
+     "status": "added"
+    },
+    {
+     "folder": "CVS_Yoko",
+     "status": "added"
+    },
+    {
+     "folder": "CVS_Yun",
+     "status": "added"
+    },
+    {
+     "folder": "CVS_Yun EX",
+     "status": "added"
+    },
+    {
+     "folder": "CVS_Yuri",
+     "status": "added"
+    },
+    {
+     "folder": "CVS_Yuri EX",
+     "status": "added"
+    },
+    {
+     "folder": "CVS_Zangief",
+     "status": "added"
+    },
+    {
+     "folder": "CVS_Zangief 2",
+     "status": "added"
+    },
+    {
+     "folder": "CVS_Zangief-Mech",
+     "status": "added"
+    },
+    {
+     "folder": "CVS_Zero",
+     "status": "added"
+    },
+    {
+     "folder": "DBZ_Android 16",
+     "status": "added"
+    },
+    {
+     "folder": "DBZ_Android 18",
+     "status": "added"
+    },
+    {
+     "folder": "DBZ_Broli",
+     "status": "added"
+    },
+    {
+     "folder": "DBZ_Burter",
+     "status": "added"
+    },
+    {
+     "folder": "DBZ_Cell-Perfect",
+     "status": "added"
+    },
+    {
+     "folder": "DBZ_Dr. Gero",
+     "status": "added"
+    },
+    {
+     "folder": "DBZ_Frieza",
+     "status": "added"
+    },
+    {
+     "folder": "DBZ_Ginyu",
+     "status": "added"
+    },
+    {
+     "folder": "DBZ_Gogeta",
+     "status": "added"
+    },
+    {
+     "folder": "DBZ_Gohan",
+     "status": "added"
+    },
+    {
+     "folder": "DBZ_Goku",
+     "status": "added"
+    },
+    {
+     "folder": "DBZ_Goku-SS",
+     "status": "added"
+    },
+    {
+     "folder": "DBZ_Krillin",
+     "status": "added"
+    },
+    {
+     "folder": "DBZ_Mr. Satan",
+     "status": "added"
+    },
+    {
+     "folder": "DBZ_Piccolo",
+     "status": "added"
+    },
+    {
+     "folder": "DBZ_Super Buu",
+     "status": "added"
+    },
+    {
+     "folder": "DBZ_Trunks",
+     "status": "added"
+    },
+    {
+     "folder": "DBZ_Vegeta",
+     "status": "added"
+    },
+    {
+     "folder": "DES_Barns",
+     "status": "added"
+    },
+    {
+     "folder": "DS_Anakaris",
+     "status": "added"
+    },
+    {
+     "folder": "DS_B.B.Hood EX",
+     "status": "added"
+    },
+    {
+     "folder": "DS_Bishamon",
+     "status": "added"
+    },
+    {
+     "folder": "DS_Demitri",
+     "status": "added"
+    },
+    {
+     "folder": "DS_Donovan",
+     "status": "added"
+    },
+    {
+     "folder": "DS_Felicia",
+     "status": "added"
+    },
+    {
+     "folder": "DS_Hsien-ko",
+     "status": "added"
+    },
+    {
+     "folder": "DS_Huitzil",
+     "status": "added"
+    },
+    {
+     "folder": "DS_Jedah",
+     "status": "added"
+    },
+    {
+     "folder": "DS_Lilith",
+     "status": "added"
+    },
+    {
+     "folder": "DS_Lilith-SG",
+     "status": "added"
+    },
+    {
+     "folder": "DS_Lord Raptor",
+     "status": "added"
+    },
+    {
+     "folder": "DS_Morrigan",
+     "status": "added"
+    },
+    {
+     "folder": "DS_Morrigan 2",
+     "status": "added"
+    },
+    {
+     "folder": "DS_Pyron",
+     "status": "added"
+    },
+    {
+     "folder": "DS_Queen Bee",
+     "status": "added"
+    },
+    {
+     "folder": "DS_Rikuo",
+     "status": "added"
+    },
+    {
+     "folder": "DS_Rikuo 2",
+     "status": "added"
+    },
+    {
+     "folder": "DS_Sasquatch",
+     "status": "added"
+    },
+    {
+     "folder": "DS_Sasquatch EX",
+     "status": "added"
+    },
+    {
+     "folder": "DS_Talbain",
+     "status": "added"
+    },
+    {
+     "folder": "DS_Victor",
+     "status": "added"
+    },
+    {
+     "folder": "FF7_Aeris",
+     "status": "added"
+    },
+    {
+     "folder": "FF7_Cloud",
+     "status": "added"
+    },
+    {
+     "folder": "FF7_Tifa",
+     "status": "added"
+    },
+    {
+     "folder": "GGX_A.B.A",
+     "status": "added"
+    },
+    {
+     "folder": "GGX_Anji",
+     "status": "added"
+    },
+    {
+     "folder": "GGX_Axl",
+     "status": "added"
+    },
+    {
+     "folder": "GGX_Axl EX",
+     "status": "added"
+    },
+    {
+     "folder": "GGX_Baiken EX",
+     "status": "added"
+    },
+    {
+     "folder": "GGX_Baldhead",
+     "status": "added"
+    },
+    {
+     "folder": "GGX_Bridget",
+     "status": "added"
+    },
+    {
+     "folder": "GGX_Bridget 2",
+     "status": "added"
+    },
+    {
+     "folder": "GGX_Chipp",
+     "status": "added"
+    },
+    {
+     "folder": "GGX_Chipp 3",
+     "status": "added"
+    },
+    {
+     "folder": "GGX_Chipp EX",
+     "status": "added"
+    },
+    {
+     "folder": "GGX_Dizzy",
+     "status": "added"
+    },
+    {
+     "folder": "GGX_Eddie",
+     "status": "added"
+    },
+    {
+     "folder": "GGX_Eddie EX",
+     "status": "added"
+    },
+    {
+     "folder": "GGX_Faust EX",
+     "status": "added"
+    },
+    {
+     "folder": "GGX_I-no",
+     "status": "added"
+    },
+    {
+     "folder": "GGX_Jam EX",
+     "status": "added"
+    },
+    {
+     "folder": "GGX_Johnny EX",
+     "status": "added"
+    },
+    {
+     "folder": "GGX_Judgement",
+     "status": "added"
+    },
+    {
+     "folder": "GGX_Justice",
+     "status": "added"
+    },
+    {
+     "folder": "GGX_Justice EX",
+     "status": "added"
+    },
+    {
+     "folder": "GGX_Kliff",
+     "status": "added"
+    },
+    {
+     "folder": "GGX_Ky",
+     "status": "added"
+    },
+    {
+     "folder": "GGX_Ky & Sol",
+     "status": "added"
+    },
+    {
+     "folder": "GGX_Ky 2",
+     "status": "added"
+    },
+    {
+     "folder": "GGX_Ky EX",
+     "status": "added"
+    },
+    {
+     "folder": "GGX_Leopaldon",
+     "status": "added"
+    },
+    {
+     "folder": "GGX_May",
+     "status": "added"
+    },
+    {
+     "folder": "GGX_May EX",
+     "status": "added"
+    },
+    {
+     "folder": "GGX_Mech Potemkin",
+     "status": "added"
+    },
+    {
+     "folder": "GGX_Millia",
+     "status": "added"
+    },
+    {
+     "folder": "GGX_Millia EX",
+     "status": "added"
+    },
+    {
+     "folder": "GGX_Order Sol",
+     "status": "added"
+    },
+    {
+     "folder": "GGX_Potemkin EX",
+     "status": "added"
+    },
+    {
+     "folder": "GGX_Robo Ky",
+     "status": "added"
+    },
+    {
+     "folder": "GGX_Slayer EX",
+     "status": "added"
+    },
+    {
+     "folder": "GGX_Sol",
+     "status": "added"
+    },
+    {
+     "folder": "GGX_Sol EX",
+     "status": "added"
+    },
+    {
+     "folder": "GGX_Testament",
+     "status": "added"
+    },
+    {
+     "folder": "GGX_Venom EX",
+     "status": "added"
+    },
+    {
+     "folder": "GGX_Zappa",
+     "status": "added"
+    },
+    {
+     "folder": "HNK_Jagi",
+     "status": "added"
+    },
+    {
+     "folder": "HNK_Juda",
+     "status": "added"
+    },
+    {
+     "folder": "HNK_Kenshiro",
+     "status": "added"
+    },
+    {
+     "folder": "HNK_Mr Heart",
+     "status": "added"
+    },
+    {
+     "folder": "HNK_Raoh",
+     "status": "added"
+    },
+    {
+     "folder": "HNK_Shin",
+     "status": "added"
+    },
+    {
+     "folder": "HNK_Thouther",
+     "status": "added"
+    },
+    {
+     "folder": "HNK_Toki",
+     "status": "added"
+    },
+    {
+     "folder": "JOJ_Alessi",
+     "status": "added"
+    },
+    {
+     "folder": "JOJ_Avdol",
+     "status": "added"
+    },
+    {
+     "folder": "JOJ_Chaka",
+     "status": "added"
+    },
+    {
+     "folder": "JOJ_Death 13",
+     "status": "added"
+    },
+    {
+     "folder": "JOJ_Devo",
+     "status": "added"
+    },
+    {
+     "folder": "JOJ_Dio",
+     "status": "added"
+    },
+    {
+     "folder": "JOJ_Dio-Shadow",
+     "status": "added"
+    },
+    {
+     "folder": "JOJ_Enya",
+     "status": "added"
+    },
+    {
+     "folder": "JOJ_Gray Fly",
+     "status": "added"
+    },
+    {
+     "folder": "JOJ_Hol Horse",
+     "status": "added"
+    },
+    {
+     "folder": "JOJ_Joseph",
+     "status": "added"
+    },
+    {
+     "folder": "JOJ_Joseph 2",
+     "status": "added"
+    },
+    {
+     "folder": "JOJ_Jotaro",
+     "status": "added"
+    },
+    {
+     "folder": "JOJ_Judgement",
+     "status": "added"
+    },
+    {
+     "folder": "JOJ_Kakyoin",
+     "status": "added"
+    },
+    {
+     "folder": "JOJ_Khan",
+     "status": "added"
+    },
+    {
+     "folder": "JOJ_Mariah",
+     "status": "added"
+    },
+    {
+     "folder": "JOJ_Midler",
+     "status": "added"
+    },
+    {
+     "folder": "JOJ_Petshop",
+     "status": "added"
+    },
+    {
+     "folder": "JOJ_Polnareff",
+     "status": "added"
+    },
+    {
+     "folder": "JOJ_Polnareff-Black",
+     "status": "added"
+    },
+    {
+     "folder": "JOJ_Rubber",
+     "status": "added"
+    },
+    {
+     "folder": "JOJ_The World",
+     "status": "added"
+    },
+    {
+     "folder": "JOJ_Vanilla",
+     "status": "added"
+    },
+    {
+     "folder": "KOF_Adel",
+     "status": "added"
+    },
+    {
+     "folder": "KOF_Adel-God",
+     "status": "added"
+    },
+    {
+     "folder": "KOF_Amanda",
+     "status": "added"
+    },
+    {
+     "folder": "KOF_Andy",
+     "status": "added"
+    },
+    {
+     "folder": "KOF_Andy EX",
+     "status": "added"
+    },
+    {
+     "folder": "KOF_Angel",
+     "status": "added"
+    },
+    {
+     "folder": "KOF_Athena",
+     "status": "added"
+    },
+    {
+     "folder": "KOF_Athena 2",
+     "status": "added"
+    },
+    {
+     "folder": "KOF_Athena-Dark",
+     "status": "added"
+    },
+    {
+     "folder": "KOF_Athena-Master",
+     "status": "added"
+    },
+    {
+     "folder": "KOF_Athena-Morph",
+     "status": "added"
+    },
+    {
+     "folder": "KOF_Athena-Shin",
+     "status": "added"
+    },
+    {
+     "folder": "KOF_Bao",
+     "status": "added"
+    },
+    {
+     "folder": "KOF_Benimaru",
+     "status": "added"
+    },
+    {
+     "folder": "KOF_Benimaru EX",
+     "status": "added"
+    },
+    {
+     "folder": "KOF_Billy",
+     "status": "added"
+    },
+    {
+     "folder": "KOF_Brian",
+     "status": "added"
+    },
+    {
+     "folder": "KOF_Chang",
+     "status": "added"
+    },
+    {
+     "folder": "KOF_Chin",
+     "status": "added"
+    },
+    {
+     "folder": "KOF_Chizuru EX",
+     "status": "added"
+    },
+    {
+     "folder": "KOF_Choi",
+     "status": "added"
+    },
+    {
+     "folder": "KOF_Chris",
+     "status": "added"
+    },
+    {
+     "folder": "KOF_Chris-Orochi",
+     "status": "added"
+    },
+    {
+     "folder": "KOF_Clark",
+     "status": "added"
+    },
+    {
+     "folder": "KOF_Daimon EX",
+     "status": "added"
+    },
+    {
+     "folder": "KOF_Duo Lon",
+     "status": "added"
+    },
+    {
+     "folder": "KOF_Foxy",
+     "status": "added"
+    },
+    {
+     "folder": "KOF_Gato",
+     "status": "added"
+    },
+    {
+     "folder": "KOF_Geese EX",
+     "status": "added"
+    },
+    {
+     "folder": "KOF_Geese-Fury",
+     "status": "added"
+    },
+    {
+     "folder": "KOF_Geese-Neo",
+     "status": "added"
+    },
+    {
+     "folder": "KOF_Geese-Nightmare",
+     "status": "added"
+    },
+    {
+     "folder": "KOF_Goenitz",
+     "status": "added"
+    },
+    {
+     "folder": "KOF_Goenitz EX",
+     "status": "added"
+    },
+    {
+     "folder": "KOF_Griffon",
+     "status": "added"
+    },
+    {
+     "folder": "KOF_Heavy D",
+     "status": "added"
+    },
+    {
+     "folder": "KOF_Heidern",
+     "status": "added"
+    },
+    {
+     "folder": "KOF_Hinako",
+     "status": "added"
+    },
+    {
+     "folder": "KOF_Igniz",
+     "status": "added"
+    },
+    {
+     "folder": "KOF_Iori",
+     "status": "added"
+    },
+    {
+     "folder": "KOF_Iori 2",
+     "status": "added"
+    },
+    {
+     "folder": "KOF_Iori 3",
+     "status": "added"
+    },
+    {
+     "folder": "KOF_Iori EX",
+     "status": "added"
+    },
+    {
+     "folder": "KOF_Iori-Orochi",
+     "status": "added"
+    },
+    {
+     "folder": "KOF_Jhun",
+     "status": "added"
+    },
+    {
+     "folder": "KOF_Joe-Demon",
+     "status": "added"
+    },
+    {
+     "folder": "KOF_K'",
+     "status": "added"
+    },
+    {
+     "folder": "KOF_K' EX",
+     "status": "added"
+    }
+   ]
+  },
+  "SvC Ultimate MUGEN Roster -1084 Slots- by@XDeathwingSilenceX.rar": {
+   "listed": 156,
+   "attempted": 156,
+   "added": 108,
+   "skipped": 48,
+   "skip_codes": {
+    "host_quota_refused": 46,
+    "missing_required_air": 1,
+    "no_usable_action": 1
+   },
+   "packs": [
+    {
+     "folder": "!so_mexican HR",
+     "status": "added"
+    },
+    {
+     "folder": "- Extravaganza -",
+     "status": "skipped",
+     "code": "missing_required_air",
+     "reason": "missing required file(s) .air; observed archive extensions: act, bat, cc, cns, def, ico, inc, ini, mp3, sff, snd, st, txt",
+     "evidence": {
+      "missing": [
+       ".air"
+      ],
+      "observed_extensions": [
+       "act",
+       "bat",
+       "cc",
+       "cns",
+       "def",
+       "ico",
+       "inc",
+       "ini",
+       "mp3",
+       "sff",
+       "snd",
+       "st",
+       "txt"
+      ],
+      "listing": "tools/mugen_inventory.json / drive listing scope"
+     }
+    },
+    {
+     "folder": "00dudley",
+     "status": "added"
+    },
+    {
+     "folder": "0D_Duke",
+     "status": "added"
+    },
+    {
+     "folder": "0D_Roy_Wilson",
+     "status": "added"
+    },
+    {
+     "folder": "119way-Lin",
+     "status": "added"
+    },
+    {
+     "folder": "119way-mario",
+     "status": "added"
+    },
+    {
+     "folder": "2B-Kyo",
+     "status": "added"
+    },
+    {
+     "folder": "@tohno-KAMEN",
+     "status": "added"
+    },
+    {
+     "folder": "A-Utsuho",
+     "status": "added"
+    },
+    {
+     "folder": "A.B.A",
+     "status": "added"
+    },
+    {
+     "folder": "AKOF-Angel",
+     "status": "added"
+    },
+    {
+     "folder": "ALUCARD1",
+     "status": "added"
+    },
+    {
+     "folder": "AMBUSH",
+     "status": "skipped",
+     "code": "no_usable_action",
+     "reason": "AIR/CNS conversion leaves 11 fallback pose row(s) (back, block, hp, hurt, jump, kick, ko, lp, taunt, walk, win) with no usable animated frames: back: no CNS state mapping for back; AIR candidate action(s) [21, 20, 0] have no usable frames; block: no CNS state mapping for block; AIR candidate action(s) [150, 151, 152, 40] have no usable frames; hp: no CNS Statedef for hp state(s) [210, 215, 211, 216, 205, 212, 213]; AIR has no candidate action from [210, 215, 205, 410, 420, 440]; hurt: no CNS state mapping for hurt; AIR candidate action(s) [5000, 5001, 5002, 5030, 5010] have no usable frames; jump: no CNS state mapping for jump; AIR candidate action(s) [40, 41, 42, 43] have no usable frames; kick: no CNS Statedef for kick state(s) [220, 230, 231, 225, 235, 236, 240, 245, 246, 250, 430, 440]; AIR has no candidate action from [220, 230, 225, 235, 240, 250, 430, 440]; ko: no CNS state mapping for ko; AIR candidate action(s) [5100, 5101, 5110, 5120] have no usable frames; lp: no CNS Statedef for lp state(s) [200, 205, 211, 201, 202, 203]; AIR has no candidate action from [200, 205, 400, 430, 600]; taunt: no CNS Statedef for taunt state(s) [195]; AIR candidate action(s) [190] have no usable frames; walk: no CNS state mapping for walk; AIR candidate action(s) [20, 21, 0] have no usable frames; win: CNS Statedef [180, 190, 170] maps only to AIR actions [0] with no usable frames; AIR candidate action(s) [190] have no usable frames",
+     "evidence": {
+      "fallback_reasons": {
+       "walk": "no CNS state mapping for walk; AIR candidate action(s) [20, 21, 0] have no usable frames",
+       "back": "no CNS state mapping for back; AIR candidate action(s) [21, 20, 0] have no usable frames",
+       "jump": "no CNS state mapping for jump; AIR candidate action(s) [40, 41, 42, 43] have no usable frames",
+       "lp": "no CNS Statedef for lp state(s) [200, 205, 211, 201, 202, 203]; AIR has no candidate action from [200, 205, 400, 430, 600]",
+       "hp": "no CNS Statedef for hp state(s) [210, 215, 211, 216, 205, 212, 213]; AIR has no candidate action from [210, 215, 205, 410, 420, 440]",
+       "kick": "no CNS Statedef for kick state(s) [220, 230, 231, 225, 235, 236, 240, 245, 246, 250, 430, 440]; AIR has no candidate action from [220, 230, 225, 235, 240, 250, 430, 440]",
+       "block": "no CNS state mapping for block; AIR candidate action(s) [150, 151, 152, 40] have no usable frames",
+       "hurt": "no CNS state mapping for hurt; AIR candidate action(s) [5000, 5001, 5002, 5030, 5010] have no usable frames",
+       "ko": "no CNS state mapping for ko; AIR candidate action(s) [5100, 5101, 5110, 5120] have no usable frames",
+       "win": "CNS Statedef [180, 190, 170] maps only to AIR actions [0] with no usable frames; AIR candidate action(s) [190] have no usable frames",
+       "taunt": "no CNS Statedef for taunt state(s) [195]; AIR candidate action(s) [190] have no usable frames"
+      }
+     }
+    },
+    {
+     "folder": "ANJI",
+     "status": "added"
+    },
+    {
+     "folder": "AQN",
+     "status": "added"
+    },
+    {
+     "folder": "AXL",
+     "status": "added"
+    },
+    {
+     "folder": "A_Abe",
+     "status": "added"
+    },
+    {
+     "folder": "A_Shiori",
+     "status": "added"
+    },
+    {
+     "folder": "A_Vlov_1.0",
+     "status": "added"
+    },
+    {
+     "folder": "Abe",
+     "status": "added"
+    },
+    {
+     "folder": "AboboKOF",
+     "status": "added"
+    },
+    {
+     "folder": "Accelerator",
+     "status": "added"
+    },
+    {
+     "folder": "Akatsuki",
+     "status": "added"
+    },
+    {
+     "folder": "Akiha",
+     "status": "added"
+    },
+    {
+     "folder": "Akiha Tohno",
+     "status": "added"
+    },
+    {
+     "folder": "Akiko Minase",
+     "status": "added"
+    },
+    {
+     "folder": "Akira Yuki",
+     "status": "added"
+    },
+    {
+     "folder": "Ako_SE",
+     "status": "added"
+    },
+    {
+     "folder": "Akuma",
+     "status": "added"
+    },
+    {
+     "folder": "Akuma Gouki",
+     "status": "added"
+    },
+    {
+     "folder": "Akuma2",
+     "status": "added"
+    },
+    {
+     "folder": "Akuma[Dragoon316]",
+     "status": "added"
+    },
+    {
+     "folder": "Akuma_SZ",
+     "status": "added"
+    },
+    {
+     "folder": "Alex",
+     "status": "added"
+    },
+    {
+     "folder": "AlexA",
+     "status": "added"
+    },
+    {
+     "folder": "Alexander_Anderson",
+     "status": "added"
+    },
+    {
+     "folder": "Alice_RP",
+     "status": "added"
+    },
+    {
+     "folder": "Alucard",
+     "status": "added"
+    },
+    {
+     "folder": "Alucard2",
+     "status": "added"
+    },
+    {
+     "folder": "Anderson",
+     "status": "added"
+    },
+    {
+     "folder": "Andy",
+     "status": "added"
+    },
+    {
+     "folder": "Andy2",
+     "status": "added"
+    },
+    {
+     "folder": "Anime Leo",
+     "status": "added"
+    },
+    {
+     "folder": "Annu",
+     "status": "added"
+    },
+    {
+     "folder": "Aragon",
+     "status": "added"
+    },
+    {
+     "folder": "Archangel",
+     "status": "added"
+    },
+    {
+     "folder": "Arcueid",
+     "status": "added"
+    },
+    {
+     "folder": "Arcueid Brunestud",
+     "status": "added"
+    },
+    {
+     "folder": "Arrange_Ayu",
+     "status": "added"
+    },
+    {
+     "folder": "Arrange_Kano",
+     "status": "added"
+    },
+    {
+     "folder": "Arrange_Marisa",
+     "status": "added"
+    },
+    {
+     "folder": "Arrange_Mishio",
+     "status": "added"
+    },
+    {
+     "folder": "Arrange_Misuzu",
+     "status": "added"
+    },
+    {
+     "folder": "Arrange_Remilia",
+     "status": "added"
+    },
+    {
+     "folder": "Arrange_Shiori",
+     "status": "added"
+    },
+    {
+     "folder": "Arrange_Unknown",
+     "status": "added"
+    },
+    {
+     "folder": "Asuna_SE",
+     "status": "added"
+    },
+    {
+     "folder": "Asuna_SE(Kimono)",
+     "status": "added"
+    },
+    {
+     "folder": "Athena_WP",
+     "status": "added"
+    },
+    {
+     "folder": "BAIKEN",
+     "status": "skipped",
+     "code": "host_quota_refused",
+     "reason": "Google Drive refused archive extraction request HTTP 200 'Google Drive - Quota exceeded' for bytes=1610735377-1614929680 after 160 attempt(s); observed 2040 byte HTML refusal, no pack files obtained",
+     "evidence": {
+      "http_status": 200,
+      "title": "Google Drive - Quota exceeded",
+      "bytes": 2040,
+      "sha256": "2e27f9d24e826ab6cffb07c8e004298ab0ea7aebc16c35b3cd8b1dbd30c863ca",
+      "request_range": "bytes=1610735377-1614929680",
+      "offset": 1610735377,
+      "length": 4194304,
+      "attempts": 160,
+      "first_observed_utc": "2026-12-15T23:03:06Z",
+      "last_observed_utc": "2026-12-15T23:03:06Z",
+      "archive_bytes": 25490766375,
+      "listing_scope": "tools/mugen_archives.json"
+     }
+    },
+    {
+     "folder": "BAOM",
+     "status": "added"
+    },
+    {
+     "folder": "BEW_Karin",
+     "status": "skipped",
+     "code": "host_quota_refused",
+     "reason": "Google Drive refused archive extraction request HTTP 200 'Google Drive - Quota exceeded' for bytes=1848243877-1848244600 after 160 attempt(s); observed 2040 byte HTML refusal, no pack files obtained",
+     "evidence": {
+      "http_status": 200,
+      "title": "Google Drive - Quota exceeded",
+      "bytes": 2040,
+      "sha256": "5079ecc6ba31fd44e23632f10ff57a78b529e2a12762b69ed44dd9392d9aca33",
+      "request_range": "bytes=1848243877-1848244600",
+      "offset": 1848243877,
+      "length": 724,
+      "attempts": 160,
+      "first_observed_utc": "2026-12-15T23:03:32Z",
+      "last_observed_utc": "2026-12-15T23:03:32Z",
+      "archive_bytes": 25490766375,
+      "listing_scope": "tools/mugen_archives.json"
+     }
+    },
+    {
+     "folder": "BR riku2(hilton garden)",
+     "status": "skipped",
+     "code": "host_quota_refused",
+     "reason": "Google Drive refused archive extraction request HTTP 200 'Google Drive - Quota exceeded' for bytes=2138974874-2138977217 after 160 attempt(s); observed 2040 byte HTML refusal, no pack files obtained",
+     "evidence": {
+      "http_status": 200,
+      "title": "Google Drive - Quota exceeded",
+      "bytes": 2040,
+      "sha256": "87a4cd980428a5d4bbc45dab529fa904e7a6ed1dcc58422402faf9a73cf74d7d",
+      "request_range": "bytes=2138974874-2138977217",
+      "offset": 2138974874,
+      "length": 2344,
+      "attempts": 160,
+      "first_observed_utc": "2026-12-15T23:03:04Z",
+      "last_observed_utc": "2026-12-15T23:03:04Z",
+      "archive_bytes": 25490766375,
+      "listing_scope": "tools/mugen_archives.json"
+     }
+    },
+    {
+     "folder": "BRIDGET",
+     "status": "skipped",
+     "code": "host_quota_refused",
+     "reason": "Google Drive refused archive extraction request HTTP 200 'Google Drive - Quota exceeded' for bytes=0-7 after 160 attempt(s); observed 2040 byte HTML refusal, no pack files obtained",
+     "evidence": {
+      "http_status": 200,
+      "title": "Google Drive - Quota exceeded",
+      "bytes": 2040,
+      "sha256": "d935a4ca96f335b12509ad2da7911f301e5a3f8f45782e8bfaf9b69cada602ca",
+      "request_range": "bytes=0-7",
+      "offset": 0,
+      "length": 8,
+      "attempts": 160,
+      "first_observed_utc": "2026-12-15T23:05:52Z",
+      "last_observed_utc": "2026-12-15T23:05:52Z",
+      "archive_bytes": 25490766375,
+      "listing_scope": "tools/mugen_archives.json"
+     }
+    },
+    {
+     "folder": "Babidi",
+     "status": "skipped",
+     "code": "host_quota_refused",
+     "reason": "Google Drive refused archive extraction request HTTP 200 'Google Drive - Quota exceeded' for bytes=1574782240-1575804986 after 160 attempt(s); observed 2040 byte HTML refusal, no pack files obtained",
+     "evidence": {
+      "http_status": 200,
+      "title": "Google Drive - Quota exceeded",
+      "bytes": 2040,
+      "sha256": "45b80eeba97f020cb7a2cbd3d2649dc6cfef90d82259716ae20d4655d390a90d",
+      "request_range": "bytes=1574782240-1575804986",
+      "offset": 1574782240,
+      "length": 1022747,
+      "attempts": 160,
+      "first_observed_utc": "2026-12-15T23:02:48Z",
+      "last_observed_utc": "2026-12-15T23:02:48Z",
+      "archive_bytes": 25490766375,
+      "listing_scope": "tools/mugen_archives.json"
+     }
+    },
+    {
+     "folder": "Balance SSJ4Vegeta",
+     "status": "added"
+    },
+    {
+     "folder": "Balrog",
+     "status": "added"
+    },
+    {
+     "folder": "Baraka",
+     "status": "skipped",
+     "code": "host_quota_refused",
+     "reason": "Google Drive refused archive extraction request HTTP 200 'Google Drive - Quota exceeded' for bytes=1695379986-1695382855 after 160 attempt(s); observed 2040 byte HTML refusal, no pack files obtained",
+     "evidence": {
+      "http_status": 200,
+      "title": "Google Drive - Quota exceeded",
+      "bytes": 2040,
+      "sha256": "2db1c46c5d130ae49d27969433017a6af83bdc995922625518718cabc3947628",
+      "request_range": "bytes=1695379986-1695382855",
+      "offset": 1695379986,
+      "length": 2870,
+      "attempts": 160,
+      "first_observed_utc": "2026-12-15T23:03:00Z",
+      "last_observed_utc": "2026-12-15T23:03:00Z",
+      "archive_bytes": 25490766375,
+      "listing_scope": "tools/mugen_archives.json"
+     }
+    },
+    {
+     "folder": "Batsu",
+     "status": "skipped",
+     "code": "host_quota_refused",
+     "reason": "Google Drive refused archive extraction request HTTP 200 'Google Drive - Quota exceeded' for bytes=1748578477-1750625854 after 160 attempt(s); observed 2040 byte HTML refusal, no pack files obtained",
+     "evidence": {
+      "http_status": 200,
+      "title": "Google Drive - Quota exceeded",
+      "bytes": 2040,
+      "sha256": "c6f92352fd0963d79f3bdfd9ccddb64fd83bf406214ae9ce825b48079d1d6781",
+      "request_range": "bytes=1748578477-1750625854",
+      "offset": 1748578477,
+      "length": 2047378,
+      "attempts": 160,
+      "first_observed_utc": "2026-12-15T23:02:58Z",
+      "last_observed_utc": "2026-12-15T23:02:58Z",
+      "archive_bytes": 25490766375,
+      "listing_scope": "tools/mugen_archives.json"
+     }
+    },
+    {
+     "folder": "Batsu_MEMO",
+     "status": "skipped",
+     "code": "host_quota_refused",
+     "reason": "Google Drive refused archive extraction request HTTP 200 'Google Drive - Quota exceeded' for bytes=1757855595-1757861049 after 160 attempt(s); observed 2040 byte HTML refusal, no pack files obtained",
+     "evidence": {
+      "http_status": 200,
+      "title": "Google Drive - Quota exceeded",
+      "bytes": 2040,
+      "sha256": "f6eca95303bcb2ab27ecc8b5a8330503a371c887bdb8bb18631adabb89d35dd8",
+      "request_range": "bytes=1757855595-1757861049",
+      "offset": 1757855595,
+      "length": 5455,
+      "attempts": 160,
+      "first_observed_utc": "2026-12-15T23:03:04Z",
+      "last_observed_utc": "2026-12-15T23:03:04Z",
+      "archive_bytes": 25490766375,
+      "listing_scope": "tools/mugen_archives.json"
+     }
+    },
+    {
+     "folder": "Beerus",
+     "status": "skipped",
+     "code": "host_quota_refused",
+     "reason": "Google Drive refused archive extraction request HTTP 200 'Google Drive - Quota exceeded' for bytes=1788922900-1788923648 after 160 attempt(s); observed 2040 byte HTML refusal, no pack files obtained",
+     "evidence": {
+      "http_status": 200,
+      "title": "Google Drive - Quota exceeded",
+      "bytes": 2040,
+      "sha256": "4303fcc426ae1362c713f4757314b273a97a34fe8a35e6f36d1c67283fde5fac",
+      "request_range": "bytes=1788922900-1788923648",
+      "offset": 1788922900,
+      "length": 749,
+      "attempts": 160,
+      "first_observed_utc": "2026-12-15T23:03:01Z",
+      "last_observed_utc": "2026-12-15T23:03:01Z",
+      "archive_bytes": 25490766375,
+      "listing_scope": "tools/mugen_archives.json"
+     }
+    },
+    {
+     "folder": "Benimaru",
+     "status": "skipped",
+     "code": "host_quota_refused",
+     "reason": "Google Drive refused archive extraction request HTTP 200 'Google Drive - Quota exceeded' for bytes=1796679788-1796680466 after 160 attempt(s); observed 2040 byte HTML refusal, no pack files obtained",
+     "evidence": {
+      "http_status": 200,
+      "title": "Google Drive - Quota exceeded",
+      "bytes": 2040,
+      "sha256": "52238c762ca1ca34ed9513d11f1790a7c2cc9cd8ccc35dc2b5963e58a75829db",
+      "request_range": "bytes=1796679788-1796680466",
+      "offset": 1796679788,
+      "length": 679,
+      "attempts": 160,
+      "first_observed_utc": "2026-12-15T23:03:00Z",
+      "last_observed_utc": "2026-12-15T23:03:00Z",
+      "archive_bytes": 25490766375,
+      "listing_scope": "tools/mugen_archives.json"
+     }
+    },
+    {
+     "folder": "Benimaru2",
+     "status": "skipped",
+     "code": "host_quota_refused",
+     "reason": "Google Drive refused archive extraction request HTTP 200 'Google Drive - Quota exceeded' for bytes=1801164511-1801164841 after 160 attempt(s); observed 2040 byte HTML refusal, no pack files obtained",
+     "evidence": {
+      "http_status": 200,
+      "title": "Google Drive - Quota exceeded",
+      "bytes": 2040,
+      "sha256": "37691bece537a7ebf1927ee00be0a106a53659283b8dd8c2c395847a96090c22",
+      "request_range": "bytes=1801164511-1801164841",
+      "offset": 1801164511,
+      "length": 331,
+      "attempts": 160,
+      "first_observed_utc": "2026-12-15T23:03:03Z",
+      "last_observed_utc": "2026-12-15T23:03:03Z",
+      "archive_bytes": 25490766375,
+      "listing_scope": "tools/mugen_archives.json"
+     }
+    },
+    {
+     "folder": "Berserk-Rugal",
+     "status": "skipped",
+     "code": "host_quota_refused",
+     "reason": "Google Drive refused archive extraction request HTTP 200 'Google Drive - Quota exceeded' for bytes=1809244697-1813439000 after 160 attempt(s); observed 2040 byte HTML refusal, no pack files obtained",
+     "evidence": {
+      "http_status": 200,
+      "title": "Google Drive - Quota exceeded",
+      "bytes": 2040,
+      "sha256": "6012fa16a872a2aeb54d1a6bd649bba7dbd4c17c859d24aafc9093a0b2793691",
+      "request_range": "bytes=1809244697-1813439000",
+      "offset": 1809244697,
+      "length": 4194304,
+      "attempts": 160,
+      "first_observed_utc": "2026-12-15T23:02:55Z",
+      "last_observed_utc": "2026-12-15T23:02:55Z",
+      "archive_bytes": 25490766375,
+      "listing_scope": "tools/mugen_archives.json"
+     }
+    },
+    {
+     "folder": "Berserker_Misaki",
+     "status": "skipped",
+     "code": "host_quota_refused",
+     "reason": "Google Drive refused archive extraction request HTTP 200 'Google Drive - Quota exceeded' for bytes=1825697995-1825709635 after 160 attempt(s); observed 2040 byte HTML refusal, no pack files obtained",
+     "evidence": {
+      "http_status": 200,
+      "title": "Google Drive - Quota exceeded",
+      "bytes": 2040,
+      "sha256": "67feb74f553e4702837ab5b9075e1ea48f4f7a663213d1f9649ef7a332edd2ad",
+      "request_range": "bytes=1825697995-1825709635",
+      "offset": 1825697995,
+      "length": 11641,
+      "attempts": 160,
+      "first_observed_utc": "2026-12-15T23:03:03Z",
+      "last_observed_utc": "2026-12-15T23:03:03Z",
+      "archive_bytes": 25490766375,
+      "listing_scope": "tools/mugen_archives.json"
+     }
+    },
+    {
+     "folder": "Billy",
+     "status": "skipped",
+     "code": "host_quota_refused",
+     "reason": "Google Drive refused archive extraction request HTTP 200 'Google Drive - Quota exceeded' for bytes=1903124980-1907316758 after 160 attempt(s); observed 2040 byte HTML refusal, no pack files obtained",
+     "evidence": {
+      "http_status": 200,
+      "title": "Google Drive - Quota exceeded",
+      "bytes": 2040,
+      "sha256": "c3320359831ab5655ac191df431c322485c6e8b6965cc2cc0536132c6c2b9a8a",
+      "request_range": "bytes=1903124980-1907316758",
+      "offset": 1903124980,
+      "length": 4191779,
+      "attempts": 160,
+      "first_observed_utc": "2026-12-15T23:02:59Z",
+      "last_observed_utc": "2026-12-15T23:02:59Z",
+      "archive_bytes": 25490766375,
+      "listing_scope": "tools/mugen_archives.json"
+     }
+    },
+    {
+     "folder": "Birdie",
+     "status": "skipped",
+     "code": "host_quota_refused",
+     "reason": "Google Drive refused archive extraction request HTTP 200 'Google Drive - Quota exceeded' for bytes=1954370675-1954371206 after 160 attempt(s); observed 2040 byte HTML refusal, no pack files obtained",
+     "evidence": {
+      "http_status": 200,
+      "title": "Google Drive - Quota exceeded",
+      "bytes": 2040,
+      "sha256": "dbee41a399e6dbfd08a14971a733a6270c9ab181fd79ee5ef6db6d443af3e6d7",
+      "request_range": "bytes=1954370675-1954371206",
+      "offset": 1954370675,
+      "length": 532,
+      "attempts": 160,
+      "first_observed_utc": "2026-12-15T23:03:07Z",
+      "last_observed_utc": "2026-12-15T23:03:07Z",
+      "archive_bytes": 25490766375,
+      "listing_scope": "tools/mugen_archives.json"
+     }
+    },
+    {
+     "folder": "Birdie2",
+     "status": "skipped",
+     "code": "host_quota_refused",
+     "reason": "Google Drive refused archive extraction request HTTP 200 'Google Drive - Quota exceeded' for bytes=1955148296-1959342599 after 160 attempt(s); observed 2040 byte HTML refusal, no pack files obtained",
+     "evidence": {
+      "http_status": 200,
+      "title": "Google Drive - Quota exceeded",
+      "bytes": 2040,
+      "sha256": "d3bfef35ceba5c813cee03b44c8ed1406e4ffd1ad1575de274708f8685e98df2",
+      "request_range": "bytes=1955148296-1959342599",
+      "offset": 1955148296,
+      "length": 4194304,
+      "attempts": 160,
+      "first_observed_utc": "2026-12-15T23:03:00Z",
+      "last_observed_utc": "2026-12-15T23:03:00Z",
+      "archive_bytes": 25490766375,
+      "listing_scope": "tools/mugen_archives.json"
+     }
+    },
+    {
+     "folder": "Bison",
+     "status": "skipped",
+     "code": "host_quota_refused",
+     "reason": "Google Drive refused archive extraction request HTTP 200 'Google Drive - Quota exceeded' for bytes=1962118214-1962118585 after 160 attempt(s); observed 2040 byte HTML refusal, no pack files obtained",
+     "evidence": {
+      "http_status": 200,
+      "title": "Google Drive - Quota exceeded",
+      "bytes": 2040,
+      "sha256": "a55128d4b5580aacba21ef95634a320963565a16ed58b29cf52b385c0164e651",
+      "request_range": "bytes=1962118214-1962118585",
+      "offset": 1962118214,
+      "length": 372,
+      "attempts": 160,
+      "first_observed_utc": "2026-12-15T23:03:08Z",
+      "last_observed_utc": "2026-12-15T23:03:08Z",
+      "archive_bytes": 25490766375,
+      "listing_scope": "tools/mugen_archives.json"
+     }
+    },
+    {
+     "folder": "BlackPrincess_Tohka",
+     "status": "skipped",
+     "code": "host_quota_refused",
+     "reason": "Google Drive refused archive extraction request HTTP 200 'Google Drive - Quota exceeded' for bytes=1979203673-1983397976 after 160 attempt(s); observed 2040 byte HTML refusal, no pack files obtained",
+     "evidence": {
+      "http_status": 200,
+      "title": "Google Drive - Quota exceeded",
+      "bytes": 2040,
+      "sha256": "8dbe8ec8e6f659cb30a2da4f85ac395d0ee8d5c88bff0f4cc598cca344d96550",
+      "request_range": "bytes=1979203673-1983397976",
+      "offset": 1979203673,
+      "length": 4194304,
+      "attempts": 160,
+      "first_observed_utc": "2026-12-15T23:02:55Z",
+      "last_observed_utc": "2026-12-15T23:02:55Z",
+      "archive_bytes": 25490766375,
+      "listing_scope": "tools/mugen_archives.json"
+     }
+    },
+    {
+     "folder": "Blanka2",
+     "status": "skipped",
+     "code": "host_quota_refused",
+     "reason": "Google Drive refused archive extraction request HTTP 200 'Google Drive - Quota exceeded' for bytes=2008045841-2008046082 after 160 attempt(s); observed 2040 byte HTML refusal, no pack files obtained",
+     "evidence": {
+      "http_status": 200,
+      "title": "Google Drive - Quota exceeded",
+      "bytes": 2040,
+      "sha256": "dce10ddc64d29731c6c9a099905c3de1a321026e7331dfbc5183a46179f171db",
+      "request_range": "bytes=2008045841-2008046082",
+      "offset": 2008045841,
+      "length": 242,
+      "attempts": 160,
+      "first_observed_utc": "2026-12-15T23:03:07Z",
+      "last_observed_utc": "2026-12-15T23:03:07Z",
+      "archive_bytes": 25490766375,
+      "listing_scope": "tools/mugen_archives.json"
+     }
+    },
+    {
+     "folder": "Blanka[HyakkiGouryuu&MHZ]",
+     "status": "skipped",
+     "code": "host_quota_refused",
+     "reason": "Google Drive refused archive extraction request HTTP 200 'Google Drive - Quota exceeded' for bytes=2020260573-2020263361 after 160 attempt(s); observed 2040 byte HTML refusal, no pack files obtained",
+     "evidence": {
+      "http_status": 200,
+      "title": "Google Drive - Quota exceeded",
+      "bytes": 2040,
+      "sha256": "b57d7d8e08665bb61a9e378632e87b45fd8c5c44c0393cbe047c6f846a0fd823",
+      "request_range": "bytes=2020260573-2020263361",
+      "offset": 2020260573,
+      "length": 2789,
+      "attempts": 160,
+      "first_observed_utc": "2026-12-15T23:03:05Z",
+      "last_observed_utc": "2026-12-15T23:03:05Z",
+      "archive_bytes": 25490766375,
+      "listing_scope": "tools/mugen_archives.json"
+     }
+    },
+    {
+     "folder": "Bloo-1",
+     "status": "skipped",
+     "code": "host_quota_refused",
+     "reason": "Google Drive refused archive extraction request HTTP 200 'Google Drive - Quota exceeded' for bytes=2028776903-2028777760 after 160 attempt(s); observed 2040 byte HTML refusal, no pack files obtained",
+     "evidence": {
+      "http_status": 200,
+      "title": "Google Drive - Quota exceeded",
+      "bytes": 2040,
+      "sha256": "c08373e094c5f5d91587e50fe865e8a25e30e0667d26c9b5ac01a91a501a09e4",
+      "request_range": "bytes=2028776903-2028777760",
+      "offset": 2028776903,
+      "length": 858,
+      "attempts": 160,
+      "first_observed_utc": "2026-12-15T23:03:08Z",
+      "last_observed_utc": "2026-12-15T23:03:08Z",
+      "archive_bytes": 25490766375,
+      "listing_scope": "tools/mugen_archives.json"
+     }
+    },
+    {
+     "folder": "BloodSurge-Corpse",
+     "status": "skipped",
+     "code": "host_quota_refused",
+     "reason": "Google Drive refused archive extraction request HTTP 200 'Google Drive - Quota exceeded' for bytes=2050519709-2050520028 after 160 attempt(s); observed 2040 byte HTML refusal, no pack files obtained",
+     "evidence": {
+      "http_status": 200,
+      "title": "Google Drive - Quota exceeded",
+      "bytes": 2040,
+      "sha256": "155eb9b4ab47b34d4574e2431b08f9b820be532da487e9e4da98c5a7da5d181f",
+      "request_range": "bytes=2050519709-2050520028",
+      "offset": 2050519709,
+      "length": 320,
+      "attempts": 160,
+      "first_observed_utc": "2026-12-15T23:03:05Z",
+      "last_observed_utc": "2026-12-15T23:03:05Z",
+      "archive_bytes": 25490766375,
+      "listing_scope": "tools/mugen_archives.json"
+     }
+    },
+    {
+     "folder": "Blue Shinning Times",
+     "status": "skipped",
+     "code": "host_quota_refused",
+     "reason": "Google Drive refused archive extraction request HTTP 200 'Google Drive - Quota exceeded' for bytes=2062133932-2062138119 after 160 attempt(s); observed 2040 byte HTML refusal, no pack files obtained",
+     "evidence": {
+      "http_status": 200,
+      "title": "Google Drive - Quota exceeded",
+      "bytes": 2040,
+      "sha256": "5d1ad078e8a75af3d8a10a53d3fe75f724316a925e420fcdc740aab6786d7626",
+      "request_range": "bytes=2062133932-2062138119",
+      "offset": 2062133932,
+      "length": 4188,
+      "attempts": 160,
+      "first_observed_utc": "2026-12-15T23:03:00Z",
+      "last_observed_utc": "2026-12-15T23:03:00Z",
+      "archive_bytes": 25490766375,
+      "listing_scope": "tools/mugen_archives.json"
+     }
+    },
+    {
+     "folder": "Bob Wilson",
+     "status": "skipped",
+     "code": "host_quota_refused",
+     "reason": "Google Drive refused archive extraction request HTTP 200 'Google Drive - Quota exceeded' for bytes=2119835426-2119835964 after 160 attempt(s); observed 2040 byte HTML refusal, no pack files obtained",
+     "evidence": {
+      "http_status": 200,
+      "title": "Google Drive - Quota exceeded",
+      "bytes": 2040,
+      "sha256": "8c35c4a36a0125c36d9d2d9e5191fc07662d274f9f5e36502691bb890bdfdb34",
+      "request_range": "bytes=2119835426-2119835964",
+      "offset": 2119835426,
+      "length": 539,
+      "attempts": 160,
+      "first_observed_utc": "2026-12-15T23:03:11Z",
+      "last_observed_utc": "2026-12-15T23:03:11Z",
+      "archive_bytes": 25490766375,
+      "listing_scope": "tools/mugen_archives.json"
+     }
+    },
+    {
+     "folder": "Boss Gustab M",
+     "status": "skipped",
+     "code": "host_quota_refused",
+     "reason": "Google Drive refused archive extraction request HTTP 200 'Google Drive - Quota exceeded' for bytes=2126033937-2126041046 after 160 attempt(s); observed 2040 byte HTML refusal, no pack files obtained",
+     "evidence": {
+      "http_status": 200,
+      "title": "Google Drive - Quota exceeded",
+      "bytes": 2040,
+      "sha256": "650b80afc14f682c879cfaeaf8f1fdfd8734568d95a697abfe3a37ee6ccef53f",
+      "request_range": "bytes=2126033937-2126041046",
+      "offset": 2126033937,
+      "length": 7110,
+      "attempts": 160,
+      "first_observed_utc": "2026-12-15T23:02:58Z",
+      "last_observed_utc": "2026-12-15T23:02:58Z",
+      "archive_bytes": 25490766375,
+      "listing_scope": "tools/mugen_archives.json"
+     }
+    },
+    {
+     "folder": "Brian-um",
+     "status": "skipped",
+     "code": "host_quota_refused",
+     "reason": "Google Drive refused archive extraction request HTTP 200 'Google Drive - Quota exceeded' for bytes=2140020514-2140031114 after 160 attempt(s); observed 2040 byte HTML refusal, no pack files obtained",
+     "evidence": {
+      "http_status": 200,
+      "title": "Google Drive - Quota exceeded",
+      "bytes": 2040,
+      "sha256": "854cbb5cedf5893918c565a31a545fd70c8b778c70f288e05c6fa12022683ee1",
+      "request_range": "bytes=2140020514-2140031114",
+      "offset": 2140020514,
+      "length": 10601,
+      "attempts": 160,
+      "first_observed_utc": "2026-12-15T23:03:05Z",
+      "last_observed_utc": "2026-12-15T23:03:05Z",
+      "archive_bytes": 25490766375,
+      "listing_scope": "tools/mugen_archives.json"
+     }
+    },
+    {
+     "folder": "Broly",
+     "status": "skipped",
+     "code": "host_quota_refused",
+     "reason": "Google Drive refused archive extraction request HTTP 200 'Google Drive - Quota exceeded' for bytes=0-7 after 160 attempt(s); observed 2040 byte HTML refusal, no pack files obtained",
+     "evidence": {
+      "http_status": 200,
+      "title": "Google Drive - Quota exceeded",
+      "bytes": 2040,
+      "sha256": "ee9e4fdea3fbe5a762ff07b09caedc1ff0d8e98c795ea5f4f4b0911448dfb442",
+      "request_range": "bytes=0-7",
+      "offset": 0,
+      "length": 8,
+      "attempts": 160,
+      "first_observed_utc": "2026-12-15T23:05:52Z",
+      "last_observed_utc": "2026-12-15T23:05:52Z",
+      "archive_bytes": 25490766375,
+      "listing_scope": "tools/mugen_archives.json"
+     }
+    },
+    {
+     "folder": "BuuKid",
+     "status": "skipped",
+     "code": "host_quota_refused",
+     "reason": "Google Drive refused archive extraction request HTTP 200 'Google Drive - Quota exceeded' for bytes=0-7 after 160 attempt(s); observed 2040 byte HTML refusal, no pack files obtained",
+     "evidence": {
+      "http_status": 200,
+      "title": "Google Drive - Quota exceeded",
+      "bytes": 2040,
+      "sha256": "deaf32d92c8c17a96f1384c093fa642f8299f1b108a721d33802519728a6d329",
+      "request_range": "bytes=0-7",
+      "offset": 0,
+      "length": 8,
+      "attempts": 160,
+      "first_observed_utc": "2026-12-15T23:05:55Z",
+      "last_observed_utc": "2026-12-15T23:05:55Z",
+      "archive_bytes": 25490766375,
+      "listing_scope": "tools/mugen_archives.json"
+     }
+    },
+    {
+     "folder": "BuuMajin",
+     "status": "skipped",
+     "code": "host_quota_refused",
+     "reason": "Google Drive refused archive extraction request HTTP 200 'Google Drive - Quota exceeded' for bytes=0-7 after 160 attempt(s); observed 2040 byte HTML refusal, no pack files obtained",
+     "evidence": {
+      "http_status": 200,
+      "title": "Google Drive - Quota exceeded",
+      "bytes": 2040,
+      "sha256": "dfbcdba880416008357f38e5f13a9aded53dca869db0149f7c80b7904b19c10f",
+      "request_range": "bytes=0-7",
+      "offset": 0,
+      "length": 8,
+      "attempts": 160,
+      "first_observed_utc": "2026-12-15T23:05:55Z",
+      "last_observed_utc": "2026-12-15T23:05:55Z",
+      "archive_bytes": 25490766375,
+      "listing_scope": "tools/mugen_archives.json"
+     }
+    },
+    {
+     "folder": "BuuSuper",
+     "status": "skipped",
+     "code": "host_quota_refused",
+     "reason": "Google Drive refused archive extraction request HTTP 200 'Google Drive - Quota exceeded' for bytes=0-7 after 160 attempt(s); observed 2040 byte HTML refusal, no pack files obtained",
+     "evidence": {
+      "http_status": 200,
+      "title": "Google Drive - Quota exceeded",
+      "bytes": 2040,
+      "sha256": "37d0ed99795b435fe4c00e779bb9f546ee3ecaaacc9a3b58c4695b5690a7beab",
+      "request_range": "bytes=0-7",
+      "offset": 0,
+      "length": 8,
+      "attempts": 160,
+      "first_observed_utc": "2026-12-15T23:05:59Z",
+      "last_observed_utc": "2026-12-15T23:05:59Z",
+      "archive_bytes": 25490766375,
+      "listing_scope": "tools/mugen_archives.json"
+     }
+    },
+    {
+     "folder": "a-mizuchi-kofa",
+     "status": "added"
+    },
+    {
+     "folder": "a0sak",
+     "status": "added"
+    },
+    {
+     "folder": "abobo",
+     "status": "added"
+    },
+    {
+     "folder": "ada-wong-kofa",
+     "status": "added"
+    },
+    {
+     "folder": "adel-boss-kofa",
+     "status": "added"
+    },
+    {
+     "folder": "adel-boss2-kofa",
+     "status": "added"
+    },
+    {
+     "folder": "adon",
+     "status": "added"
+    },
+    {
+     "folder": "adon2",
+     "status": "added"
+    },
+    {
+     "folder": "agni-kofa",
+     "status": "added"
+    },
+    {
+     "folder": "agrail-kofa",
+     "status": "added"
+    },
+    {
+     "folder": "aika-kofa",
+     "status": "added"
+    },
+    {
+     "folder": "aika-mk-kofa",
+     "status": "added"
+    },
+    {
+     "folder": "akiha-yagami-kofa",
+     "status": "added"
+    },
+    {
+     "folder": "akusanagi-kofa",
+     "status": "added"
+    },
+    {
+     "folder": "alice-carrol-kofa",
+     "status": "added"
+    },
+    {
+     "folder": "alou-kofa",
+     "status": "added"
+    },
+    {
+     "folder": "alphax-kofa",
+     "status": "added"
+    },
+    {
+     "folder": "aner-kofa",
+     "status": "added"
+    },
+    {
+     "folder": "aner-rolange-kofa",
+     "status": "added"
+    },
+    {
+     "folder": "angelique-kofa",
+     "status": "added"
+    },
+    {
+     "folder": "angry-joe-kofa",
+     "status": "added"
+    },
+    {
+     "folder": "anji-kofa",
+     "status": "added"
+    },
+    {
+     "folder": "another-iori-kofa",
+     "status": "added"
+    },
+    {
+     "folder": "another-k'-kofa",
+     "status": "added"
+    },
+    {
+     "folder": "another-k'-mi-kofa",
+     "status": "added"
+    },
+    {
+     "folder": "another-kim-kofa",
+     "status": "added"
+    },
+    {
+     "folder": "another-kyo-kofa",
+     "status": "added"
+    },
+    {
+     "folder": "apollo-kofa",
+     "status": "added"
+    },
+    {
+     "folder": "ash-kofa",
+     "status": "added"
+    },
+    {
+     "folder": "ash-williams-kofa",
+     "status": "added"
+    },
+    {
+     "folder": "asuka-kofa",
+     "status": "added"
+    },
+    {
+     "folder": "asura-rugal-kofa",
+     "status": "added"
+    },
+    {
+     "folder": "at-kofa",
+     "status": "skipped",
+     "code": "host_quota_refused",
+     "reason": "Google Drive refused archive extraction request HTTP 200 'Google Drive - Quota exceeded' for bytes=1244859873-1244860503 after 160 attempt(s); observed 2040 byte HTML refusal, no pack files obtained",
+     "evidence": {
+      "http_status": 200,
+      "title": "Google Drive - Quota exceeded",
+      "bytes": 2040,
+      "sha256": "5e8efb8723e698a1f24318c663340ed44fd110fc197604751ae0d0280bcc9378",
+      "request_range": "bytes=1244859873-1244860503",
+      "offset": 1244859873,
+      "length": 631,
+      "attempts": 160,
+      "first_observed_utc": "2026-12-15T23:03:01Z",
+      "last_observed_utc": "2026-12-15T23:03:01Z",
+      "archive_bytes": 25490766375,
+      "listing_scope": "tools/mugen_archives.json"
+     }
+    },
+    {
+     "folder": "atesa-kofa",
+     "status": "added"
+    },
+    {
+     "folder": "atesa2-kofa",
+     "status": "added"
+    },
+    {
+     "folder": "athena-aio-kofa",
+     "status": "added"
+    },
+    {
+     "folder": "athena-heidern-kofa",
+     "status": "added"
+    },
+    {
+     "folder": "athena-kofa",
+     "status": "skipped",
+     "code": "host_quota_refused",
+     "reason": "Google Drive refused archive extraction request HTTP 200 'Google Drive - Quota exceeded' for bytes=1358075727-1358087786 after 160 attempt(s); observed 2040 byte HTML refusal, no pack files obtained",
+     "evidence": {
+      "http_status": 200,
+      "title": "Google Drive - Quota exceeded",
+      "bytes": 2040,
+      "sha256": "97bfba611cf44fbb82897b0100a185eb71ad6bb724b1a47f311ecf0e857a478e",
+      "request_range": "bytes=1358075727-1358087786",
+      "offset": 1358075727,
+      "length": 12060,
+      "attempts": 160,
+      "first_observed_utc": "2026-12-15T23:02:50Z",
+      "last_observed_utc": "2026-12-15T23:02:50Z",
+      "archive_bytes": 25490766375,
+      "listing_scope": "tools/mugen_archives.json"
+     }
+    },
+    {
+     "folder": "august-kofa",
+     "status": "added"
+    },
+    {
+     "folder": "august2-kofa",
+     "status": "added"
+    },
+    {
+     "folder": "aura-crucifix-kofa",
+     "status": "added"
+    },
+    {
+     "folder": "aura-kofa",
+     "status": "added"
+    },
+    {
+     "folder": "axel_stone",
+     "status": "added"
+    },
+    {
+     "folder": "azel-kofa",
+     "status": "added"
+    },
+    {
+     "folder": "b-rugal-kofa",
+     "status": "added"
+    },
+    {
+     "folder": "bad-megaman-kofa",
+     "status": "skipped",
+     "code": "host_quota_refused",
+     "reason": "Google Drive refused archive extraction request HTTP 200 'Google Drive - Quota exceeded' for bytes=1600256000-1600257846 after 160 attempt(s); observed 2040 byte HTML refusal, no pack files obtained",
+     "evidence": {
+      "http_status": 200,
+      "title": "Google Drive - Quota exceeded",
+      "bytes": 2040,
+      "sha256": "aa24b7cee3c1aaca33fda0ee5fcc7e3d8bc236b0b3104255ebca7b27e67d2d30",
+      "request_range": "bytes=1600256000-1600257846",
+      "offset": 1600256000,
+      "length": 1847,
+      "attempts": 160,
+      "first_observed_utc": "2026-12-15T23:03:00Z",
+      "last_observed_utc": "2026-12-15T23:03:00Z",
+      "archive_bytes": 25490766375,
+      "listing_scope": "tools/mugen_archives.json"
+     }
+    },
+    {
+     "folder": "baki-kofa",
+     "status": "added"
+    },
+    {
+     "folder": "balto-kofa",
+     "status": "added"
+    },
+    {
+     "folder": "baroness-kofa",
+     "status": "skipped",
+     "code": "host_quota_refused",
+     "reason": "Google Drive refused archive extraction request HTTP 200 'Google Drive - Quota exceeded' for bytes=1699759121-1699759360 after 160 attempt(s); observed 2040 byte HTML refusal, no pack files obtained",
+     "evidence": {
+      "http_status": 200,
+      "title": "Google Drive - Quota exceeded",
+      "bytes": 2040,
+      "sha256": "1992294fce25deacca6d1b666848ac1de35f36fd0b72db98ff42a37c04027b7a",
+      "request_range": "bytes=1699759121-1699759360",
+      "offset": 1699759121,
+      "length": 240,
+      "attempts": 160,
+      "first_observed_utc": "2026-12-15T23:02:57Z",
+      "last_observed_utc": "2026-12-15T23:02:57Z",
+      "archive_bytes": 25490766375,
+      "listing_scope": "tools/mugen_archives.json"
+     }
+    },
+    {
+     "folder": "basara-kofa",
+     "status": "added"
+    },
+    {
+     "folder": "bash",
+     "status": "skipped",
+     "code": "host_quota_refused",
+     "reason": "Google Drive refused archive extraction request HTTP 200 'Google Drive - Quota exceeded' for bytes=1713201140-1713217658 after 160 attempt(s); observed 2040 byte HTML refusal, no pack files obtained",
+     "evidence": {
+      "http_status": 200,
+      "title": "Google Drive - Quota exceeded",
+      "bytes": 2040,
+      "sha256": "6cae0b913edc632d69ca1dfa10ac6a6d8d73797e641231e6bc60fde27500b5df",
+      "request_range": "bytes=1713201140-1713217658",
+      "offset": 1713201140,
+      "length": 16519,
+      "attempts": 160,
+      "first_observed_utc": "2026-12-15T23:03:01Z",
+      "last_observed_utc": "2026-12-15T23:03:01Z",
+      "archive_bytes": 25490766375,
+      "listing_scope": "tools/mugen_archives.json"
+     }
+    },
+    {
+     "folder": "batman-kofa",
+     "status": "skipped",
+     "code": "host_quota_refused",
+     "reason": "Google Drive refused archive extraction request HTTP 200 'Google Drive - Quota exceeded' for bytes=1723717958-1723718502 after 160 attempt(s); observed 2040 byte HTML refusal, no pack files obtained",
+     "evidence": {
+      "http_status": 200,
+      "title": "Google Drive - Quota exceeded",
+      "bytes": 2040,
+      "sha256": "e6cf4a0a0f36d93f1c8b123c19e14f0256c8624ac02349997be05ff30f2fa0db",
+      "request_range": "bytes=1723717958-1723718502",
+      "offset": 1723717958,
+      "length": 545,
+      "attempts": 160,
+      "first_observed_utc": "2026-12-15T23:03:05Z",
+      "last_observed_utc": "2026-12-15T23:03:05Z",
+      "archive_bytes": 25490766375,
+      "listing_scope": "tools/mugen_archives.json"
+     }
+    },
+    {
+     "folder": "battle-suit-kofa",
+     "status": "added"
+    },
+    {
+     "folder": "bebum-ryo-kofa",
+     "status": "skipped",
+     "code": "host_quota_refused",
+     "reason": "Google Drive refused archive extraction request HTTP 200 'Google Drive - Quota exceeded' for bytes=1775238736-1775243920 after 160 attempt(s); observed 2040 byte HTML refusal, no pack files obtained",
+     "evidence": {
+      "http_status": 200,
+      "title": "Google Drive - Quota exceeded",
+      "bytes": 2040,
+      "sha256": "6171097b06212357aa71f57c54d99dcb60957eeb3d1598b743f6f27016d5d9d4",
+      "request_range": "bytes=1775238736-1775243920",
+      "offset": 1775238736,
+      "length": 5185,
+      "attempts": 160,
+      "first_observed_utc": "2026-12-15T23:02:52Z",
+      "last_observed_utc": "2026-12-15T23:02:52Z",
+      "archive_bytes": 25490766375,
+      "listing_scope": "tools/mugen_archives.json"
+     }
+    },
+    {
+     "folder": "billy-classic-kofa",
+     "status": "skipped",
+     "code": "host_quota_refused",
+     "reason": "Google Drive refused archive extraction request HTTP 200 'Google Drive - Quota exceeded' for bytes=1912603740-1912604006 after 160 attempt(s); observed 2040 byte HTML refusal, no pack files obtained",
+     "evidence": {
+      "http_status": 200,
+      "title": "Google Drive - Quota exceeded",
+      "bytes": 2040,
+      "sha256": "7ad48d8913c6632bbb48a9f612449a98f1b13a4a07934d23ad010062c294f782",
+      "request_range": "bytes=1912603740-1912604006",
+      "offset": 1912603740,
+      "length": 267,
+      "attempts": 160,
+      "first_observed_utc": "2026-12-15T23:03:06Z",
+      "last_observed_utc": "2026-12-15T23:03:06Z",
+      "archive_bytes": 25490766375,
+      "listing_scope": "tools/mugen_archives.json"
+     }
+    },
+    {
+     "folder": "bio-element-kofa",
+     "status": "skipped",
+     "code": "host_quota_refused",
+     "reason": "Google Drive refused archive extraction request HTTP 200 'Google Drive - Quota exceeded' for bytes=1924658243-1924665762 after 160 attempt(s); observed 2040 byte HTML refusal, no pack files obtained",
+     "evidence": {
+      "http_status": 200,
+      "title": "Google Drive - Quota exceeded",
+      "bytes": 2040,
+      "sha256": "a45744c9724a2d5f92aaeb66eedecf97e104c7b5e9f98b620fc286cd02190944",
+      "request_range": "bytes=1924658243-1924665762",
+      "offset": 1924658243,
+      "length": 7520,
+      "attempts": 160,
+      "first_observed_utc": "2026-12-15T23:03:08Z",
+      "last_observed_utc": "2026-12-15T23:03:08Z",
+      "archive_bytes": 25490766375,
+      "listing_scope": "tools/mugen_archives.json"
+     }
+    },
+    {
+     "folder": "bio-element2-kofa",
+     "status": "skipped",
+     "code": "host_quota_refused",
+     "reason": "Google Drive refused archive extraction request HTTP 200 'Google Drive - Quota exceeded' for bytes=1945787006-1945808270 after 160 attempt(s); observed 2040 byte HTML refusal, no pack files obtained",
+     "evidence": {
+      "http_status": 200,
+      "title": "Google Drive - Quota exceeded",
+      "bytes": 2040,
+      "sha256": "72d9236f9c5359bd3cf80e2bc22418e8c018da5efb78e8e4f28604eea2ff267b",
+      "request_range": "bytes=1945787006-1945808270",
+      "offset": 1945787006,
+      "length": 21265,
+      "attempts": 160,
+      "first_observed_utc": "2026-12-15T23:03:00Z",
+      "last_observed_utc": "2026-12-15T23:03:00Z",
+      "archive_bytes": 25490766375,
+      "listing_scope": "tools/mugen_archives.json"
+     }
+    },
+    {
+     "folder": "blanka",
+     "status": "skipped",
+     "code": "host_quota_refused",
+     "reason": "Google Drive refused archive extraction request HTTP 200 'Google Drive - Quota exceeded' for bytes=2006617671-2006618125 after 160 attempt(s); observed 2040 byte HTML refusal, no pack files obtained",
+     "evidence": {
+      "http_status": 200,
+      "title": "Google Drive - Quota exceeded",
+      "bytes": 2040,
+      "sha256": "fa5af9928a741dcc47acb546c02fe96764b146ab898873b6a377e58e50c3c85d",
+      "request_range": "bytes=2006617671-2006618125",
+      "offset": 2006617671,
+      "length": 455,
+      "attempts": 160,
+      "first_observed_utc": "2026-12-15T23:02:58Z",
+      "last_observed_utc": "2026-12-15T23:02:58Z",
+      "archive_bytes": 25490766375,
+      "listing_scope": "tools/mugen_archives.json"
+     }
+    },
+    {
+     "folder": "blaze",
+     "status": "skipped",
+     "code": "host_quota_refused",
+     "reason": "Google Drive refused archive extraction request HTTP 200 'Google Drive - Quota exceeded' for bytes=2021314695-2021318322 after 160 attempt(s); observed 2040 byte HTML refusal, no pack files obtained",
+     "evidence": {
+      "http_status": 200,
+      "title": "Google Drive - Quota exceeded",
+      "bytes": 2040,
+      "sha256": "898e86e7da57e7136bb92923c3ccedf087285a023f5883e63bd2c79cf51efc4b",
+      "request_range": "bytes=2021314695-2021318322",
+      "offset": 2021314695,
+      "length": 3628,
+      "attempts": 160,
+      "first_observed_utc": "2026-12-15T23:03:05Z",
+      "last_observed_utc": "2026-12-15T23:03:05Z",
+      "archive_bytes": 25490766375,
+      "listing_scope": "tools/mugen_archives.json"
+     }
+    },
+    {
+     "folder": "bloo",
+     "status": "skipped",
+     "code": "host_quota_refused",
+     "reason": "Google Drive refused archive extraction request HTTP 200 'Google Drive - Quota exceeded' for bytes=2027635389-2027703090 after 160 attempt(s); observed 2040 byte HTML refusal, no pack files obtained",
+     "evidence": {
+      "http_status": 200,
+      "title": "Google Drive - Quota exceeded",
+      "bytes": 2040,
+      "sha256": "460c2602b79ad17d806df93b74cb893cc0e64cdea3c61a4979d47e0f50ee9b80",
+      "request_range": "bytes=2027635389-2027703090",
+      "offset": 2027635389,
+      "length": 67702,
+      "attempts": 160,
+      "first_observed_utc": "2026-12-15T23:03:05Z",
+      "last_observed_utc": "2026-12-15T23:03:05Z",
+      "archive_bytes": 25490766375,
+      "listing_scope": "tools/mugen_archives.json"
+     }
+    },
+    {
+     "folder": "bloo-kofa",
+     "status": "skipped",
+     "code": "host_quota_refused",
+     "reason": "Google Drive refused archive extraction request HTTP 200 'Google Drive - Quota exceeded' for bytes=2039699704-2039700554 after 160 attempt(s); observed 2040 byte HTML refusal, no pack files obtained",
+     "evidence": {
+      "http_status": 200,
+      "title": "Google Drive - Quota exceeded",
+      "bytes": 2040,
+      "sha256": "d3d7ff5861ce0fbbb91c91750ea8e921ac21cc4d81b97c299bd2071b19b54d3d",
+      "request_range": "bytes=2039699704-2039700554",
+      "offset": 2039699704,
+      "length": 851,
+      "attempts": 160,
+      "first_observed_utc": "2026-12-15T23:03:09Z",
+      "last_observed_utc": "2026-12-15T23:03:09Z",
+      "archive_bytes": 25490766375,
+      "listing_scope": "tools/mugen_archives.json"
+     }
+    },
+    {
+     "folder": "bowser_smw",
+     "status": "skipped",
+     "code": "host_quota_refused",
+     "reason": "Google Drive refused archive extraction request HTTP 200 'Google Drive - Quota exceeded' for bytes=2131545333-2132877464 after 160 attempt(s); observed 2040 byte HTML refusal, no pack files obtained",
+     "evidence": {
+      "http_status": 200,
+      "title": "Google Drive - Quota exceeded",
+      "bytes": 2040,
+      "sha256": "3dce9dd9f6722a03c3282de9cee4f570de058de17d77c254fd160fae75a92061",
+      "request_range": "bytes=2131545333-2132877464",
+      "offset": 2131545333,
+      "length": 1332132,
+      "attempts": 160,
+      "first_observed_utc": "2026-12-15T23:02:57Z",
+      "last_observed_utc": "2026-12-15T23:02:57Z",
+      "archive_bytes": 25490766375,
+      "listing_scope": "tools/mugen_archives.json"
+     }
+    },
+    {
+     "folder": "brickman-kofa",
+     "status": "skipped",
+     "code": "host_quota_refused",
+     "reason": "Google Drive refused archive extraction request HTTP 200 'Google Drive - Quota exceeded' for bytes=0-7 after 160 attempt(s); observed 2040 byte HTML refusal, no pack files obtained",
+     "evidence": {
+      "http_status": 200,
+      "title": "Google Drive - Quota exceeded",
+      "bytes": 2040,
+      "sha256": "5f25de8f08cf4a7ad9dc399cf122aa2a1c5bcf6ca6bdd94d295043cc785777bf",
+      "request_range": "bytes=0-7",
+      "offset": 0,
+      "length": 8,
+      "attempts": 160,
+      "first_observed_utc": "2026-12-15T23:05:48Z",
+      "last_observed_utc": "2026-12-15T23:05:48Z",
+      "archive_bytes": 25490766375,
+      "listing_scope": "tools/mugen_archives.json"
+     }
+    }
+   ],
+   "listing": {
+    "total_bytes": 25490766375,
+    "listed_files": 5142,
+    "next_off": 2285827888,
+    "host_error": {
+     "offset": 2285827888,
+     "length": 16384,
+     "request_range": "bytes=2285827888-2285844271",
+     "status": 200,
+     "content_type": "text/html; charset=utf-8",
+     "bytes": 2040,
+     "sha256": "c290ac2412ffe60a0fd2a3f463bac9f6a60bc9408641755bc4e687b1dcf4af37",
+     "title": "Google Drive - Quota exceeded",
+     "message": "Google Drive - Quota exceeded Sorry, you can&#39;t view or download this file at this time. Too many users have viewed or downloaded this file recently. Please try accessing the file again later. If the file you are trying to access is particularly large or is shared with many people, it may take up to 24 hours to be able to view or download the file. If you still can't access a file after 24 hours, contact your domain administrator.",
+     "observed_utc": "2026-12-15T23:35:22Z",
+     "next_off": 2285827888,
+     "archive_bytes": 25490766375,
+     "attempts": 20,
+     "attempt_records": [
+      {
+       "offset": 2285827888,
+       "length": 16384,
+       "request_range": "bytes=2285827888-2285844271",
+       "status": 200,
+       "content_type": "text/html; charset=utf-8",
+       "bytes": 2040,
+       "sha256": "bc163e5d42dab3a4b2e2e7557997ff92ae76a858deee617742a52a18d25b8f29",
+       "title": "Google Drive - Quota exceeded",
+       "message": "Google Drive - Quota exceeded Sorry, you can&#39;t view or download this file at this time. Too many users have viewed or downloaded this file recently. Please try accessing the file again later. If the file you are trying to access is particularly large or is shared with many people, it may take up to 24 hours to be able to view or download the file. If you still can't access a file after 24 hours, contact your domain administrator.",
+       "observed_utc": "2026-12-15T23:29:21Z"
+      },
+      {
+       "offset": 2285827888,
+       "length": 16384,
+       "request_range": "bytes=2285827888-2285844271",
+       "status": 200,
+       "content_type": "text/html; charset=utf-8",
+       "bytes": 2040,
+       "sha256": "2d26a8ff3a7e1f577277da1bdf3ef5704d267309b9c7214c046e95d3943dee0a",
+       "title": "Google Drive - Quota exceeded",
+       "message": "Google Drive - Quota exceeded Sorry, you can&#39;t view or download this file at this time. Too many users have viewed or downloaded this file recently. Please try accessing the file again later. If the file you are trying to access is particularly large or is shared with many people, it may take up to 24 hours to be able to view or download the file. If you still can't access a file after 24 hours, contact your domain administrator.",
+       "observed_utc": "2026-12-15T23:29:23Z"
+      },
+      {
+       "offset": 2285827888,
+       "length": 16384,
+       "request_range": "bytes=2285827888-2285844271",
+       "status": 200,
+       "content_type": "text/html; charset=utf-8",
+       "bytes": 2040,
+       "sha256": "97e30b22e8c3543f9d7c74644f4356253f643999ed5913970393fb2cab95dce1",
+       "title": "Google Drive - Quota exceeded",
+       "message": "Google Drive - Quota exceeded Sorry, you can&#39;t view or download this file at this time. Too many users have viewed or downloaded this file recently. Please try accessing the file again later. If the file you are trying to access is particularly large or is shared with many people, it may take up to 24 hours to be able to view or download the file. If you still can't access a file after 24 hours, contact your domain administrator.",
+       "observed_utc": "2026-12-15T23:29:25Z"
+      },
+      {
+       "offset": 2285827888,
+       "length": 16384,
+       "request_range": "bytes=2285827888-2285844271",
+       "status": 200,
+       "content_type": "text/html; charset=utf-8",
+       "bytes": 2040,
+       "sha256": "a5ccfc1577b1a2766611047cd4c5eb42aada7b25deacf7e385c31f01cf872afc",
+       "title": "Google Drive - Quota exceeded",
+       "message": "Google Drive - Quota exceeded Sorry, you can&#39;t view or download this file at this time. Too many users have viewed or downloaded this file recently. Please try accessing the file again later. If the file you are trying to access is particularly large or is shared with many people, it may take up to 24 hours to be able to view or download the file. If you still can't access a file after 24 hours, contact your domain administrator.",
+       "observed_utc": "2026-12-15T23:29:29Z"
+      },
+      {
+       "offset": 2285827888,
+       "length": 16384,
+       "request_range": "bytes=2285827888-2285844271",
+       "status": 200,
+       "content_type": "text/html; charset=utf-8",
+       "bytes": 2040,
+       "sha256": "210434684b44d4b9198c167e45fa5231b71342ee11033b1eac058fb5ecee49ce",
+       "title": "Google Drive - Quota exceeded",
+       "message": "Google Drive - Quota exceeded Sorry, you can&#39;t view or download this file at this time. Too many users have viewed or downloaded this file recently. Please try accessing the file again later. If the file you are trying to access is particularly large or is shared with many people, it may take up to 24 hours to be able to view or download the file. If you still can't access a file after 24 hours, contact your domain administrator.",
+       "observed_utc": "2026-12-15T23:29:36Z"
+      },
+      {
+       "offset": 2285827888,
+       "length": 16384,
+       "request_range": "bytes=2285827888-2285844271",
+       "status": 200,
+       "content_type": "text/html; charset=utf-8",
+       "bytes": 2040,
+       "sha256": "c538d4482e47b73db405919e3f8e8511d09f3a0fc12f49bd441546febbad1e62",
+       "title": "Google Drive - Quota exceeded",
+       "message": "Google Drive - Quota exceeded Sorry, you can&#39;t view or download this file at this time. Too many users have viewed or downloaded this file recently. Please try accessing the file again later. If the file you are trying to access is particularly large or is shared with many people, it may take up to 24 hours to be able to view or download the file. If you still can't access a file after 24 hours, contact your domain administrator.",
+       "observed_utc": "2026-12-15T23:29:47Z"
+      },
+      {
+       "offset": 2285827888,
+       "length": 16384,
+       "request_range": "bytes=2285827888-2285844271",
+       "status": 200,
+       "content_type": "text/html; charset=utf-8",
+       "bytes": 2040,
+       "sha256": "33a6de271fb5199bb6717b327f85e475f184c72df7077a0b29be4389a625fc97",
+       "title": "Google Drive - Quota exceeded",
+       "message": "Google Drive - Quota exceeded Sorry, you can&#39;t view or download this file at this time. Too many users have viewed or downloaded this file recently. Please try accessing the file again later. If the file you are trying to access is particularly large or is shared with many people, it may take up to 24 hours to be able to view or download the file. If you still can't access a file after 24 hours, contact your domain administrator.",
+       "observed_utc": "2026-12-15T23:30:06Z"
+      },
+      {
+       "offset": 2285827888,
+       "length": 16384,
+       "request_range": "bytes=2285827888-2285844271",
+       "status": 200,
+       "content_type": "text/html; charset=utf-8",
+       "bytes": 2040,
+       "sha256": "f3e90d5c00f52e94764f800f6547d02254c5ff541f5dc9542759c17a3c477ce7",
+       "title": "Google Drive - Quota exceeded",
+       "message": "Google Drive - Quota exceeded Sorry, you can&#39;t view or download this file at this time. Too many users have viewed or downloaded this file recently. Please try accessing the file again later. If the file you are trying to access is particularly large or is shared with many people, it may take up to 24 hours to be able to view or download the file. If you still can't access a file after 24 hours, contact your domain administrator.",
+       "observed_utc": "2026-12-15T23:30:32Z"
+      },
+      {
+       "offset": 2285827888,
+       "length": 16384,
+       "request_range": "bytes=2285827888-2285844271",
+       "status": 200,
+       "content_type": "text/html; charset=utf-8",
+       "bytes": 2040,
+       "sha256": "40ed1778152aee7f16ae3a8046c311f0dbed2d69f1e76ef1cb175546b573e4f8",
+       "title": "Google Drive - Quota exceeded",
+       "message": "Google Drive - Quota exceeded Sorry, you can&#39;t view or download this file at this time. Too many users have viewed or downloaded this file recently. Please try accessing the file again later. If the file you are trying to access is particularly large or is shared with many people, it may take up to 24 hours to be able to view or download the file. If you still can't access a file after 24 hours, contact your domain administrator.",
+       "observed_utc": "2026-12-15T23:30:58Z"
+      },
+      {
+       "offset": 2285827888,
+       "length": 16384,
+       "request_range": "bytes=2285827888-2285844271",
+       "status": 200,
+       "content_type": "text/html; charset=utf-8",
+       "bytes": 2040,
+       "sha256": "34e67ae408a8983f54683e02fee0375752fe9f276dd00523d0980d7413a41d05",
+       "title": "Google Drive - Quota exceeded",
+       "message": "Google Drive - Quota exceeded Sorry, you can&#39;t view or download this file at this time. Too many users have viewed or downloaded this file recently. Please try accessing the file again later. If the file you are trying to access is particularly large or is shared with many people, it may take up to 24 hours to be able to view or download the file. If you still can't access a file after 24 hours, contact your domain administrator.",
+       "observed_utc": "2026-12-15T23:31:24Z"
+      },
+      {
+       "offset": 2285827888,
+       "length": 16384,
+       "request_range": "bytes=2285827888-2285844271",
+       "status": 200,
+       "content_type": "text/html; charset=utf-8",
+       "bytes": 2040,
+       "sha256": "7fe46cb6dd705dfa1b227096eb6cd545a552c84b860176493caadc88a8d1acf7",
+       "title": "Google Drive - Quota exceeded",
+       "message": "Google Drive - Quota exceeded Sorry, you can&#39;t view or download this file at this time. Too many users have viewed or downloaded this file recently. Please try accessing the file again later. If the file you are trying to access is particularly large or is shared with many people, it may take up to 24 hours to be able to view or download the file. If you still can't access a file after 24 hours, contact your domain administrator.",
+       "observed_utc": "2026-12-15T23:31:50Z"
+      },
+      {
+       "offset": 2285827888,
+       "length": 16384,
+       "request_range": "bytes=2285827888-2285844271",
+       "status": 200,
+       "content_type": "text/html; charset=utf-8",
+       "bytes": 2040,
+       "sha256": "d8df4e680ee3588f0adce54035757cc292f2c7fbe13b0bbffb48a71d8a8cb346",
+       "title": "Google Drive - Quota exceeded",
+       "message": "Google Drive - Quota exceeded Sorry, you can&#39;t view or download this file at this time. Too many users have viewed or downloaded this file recently. Please try accessing the file again later. If the file you are trying to access is particularly large or is shared with many people, it may take up to 24 hours to be able to view or download the file. If you still can't access a file after 24 hours, contact your domain administrator.",
+       "observed_utc": "2026-12-15T23:32:16Z"
+      },
+      {
+       "offset": 2285827888,
+       "length": 16384,
+       "request_range": "bytes=2285827888-2285844271",
+       "status": 200,
+       "content_type": "text/html; charset=utf-8",
+       "bytes": 2040,
+       "sha256": "3d2b29965e4242760d1bcf025c83e7c038b326c8c514347ac3bdcf5666b860cd",
+       "title": "Google Drive - Quota exceeded",
+       "message": "Google Drive - Quota exceeded Sorry, you can&#39;t view or download this file at this time. Too many users have viewed or downloaded this file recently. Please try accessing the file again later. If the file you are trying to access is particularly large or is shared with many people, it may take up to 24 hours to be able to view or download the file. If you still can't access a file after 24 hours, contact your domain administrator.",
+       "observed_utc": "2026-12-15T23:32:41Z"
+      },
+      {
+       "offset": 2285827888,
+       "length": 16384,
+       "request_range": "bytes=2285827888-2285844271",
+       "status": 200,
+       "content_type": "text/html; charset=utf-8",
+       "bytes": 2040,
+       "sha256": "c9354454dd4334e539e08a4fc4949907193be5b4076d8a851c26d51b89cd63c5",
+       "title": "Google Drive - Quota exceeded",
+       "message": "Google Drive - Quota exceeded Sorry, you can&#39;t view or download this file at this time. Too many users have viewed or downloaded this file recently. Please try accessing the file again later. If the file you are trying to access is particularly large or is shared with many people, it may take up to 24 hours to be able to view or download the file. If you still can't access a file after 24 hours, contact your domain administrator.",
+       "observed_utc": "2026-12-15T23:33:07Z"
+      },
+      {
+       "offset": 2285827888,
+       "length": 16384,
+       "request_range": "bytes=2285827888-2285844271",
+       "status": 200,
+       "content_type": "text/html; charset=utf-8",
+       "bytes": 2040,
+       "sha256": "d88b55523a5df2193002f12331ba64a594b1e064e7a6b3d4b38b3fac0e877f54",
+       "title": "Google Drive - Quota exceeded",
+       "message": "Google Drive - Quota exceeded Sorry, you can&#39;t view or download this file at this time. Too many users have viewed or downloaded this file recently. Please try accessing the file again later. If the file you are trying to access is particularly large or is shared with many people, it may take up to 24 hours to be able to view or download the file. If you still can't access a file after 24 hours, contact your domain administrator.",
+       "observed_utc": "2026-12-15T23:33:33Z"
+      },
+      {
+       "offset": 2285827888,
+       "length": 16384,
+       "request_range": "bytes=2285827888-2285844271",
+       "status": 200,
+       "content_type": "text/html; charset=utf-8",
+       "bytes": 2040,
+       "sha256": "fc74683b4b310302a2527dfc751d05308e2a1254dee6930674f53941a32472c6",
+       "title": "Google Drive - Quota exceeded",
+       "message": "Google Drive - Quota exceeded Sorry, you can&#39;t view or download this file at this time. Too many users have viewed or downloaded this file recently. Please try accessing the file again later. If the file you are trying to access is particularly large or is shared with many people, it may take up to 24 hours to be able to view or download the file. If you still can't access a file after 24 hours, contact your domain administrator.",
+       "observed_utc": "2026-12-15T23:33:59Z"
+      },
+      {
+       "offset": 2285827888,
+       "length": 16384,
+       "request_range": "bytes=2285827888-2285844271",
+       "status": 200,
+       "content_type": "text/html; charset=utf-8",
+       "bytes": 2040,
+       "sha256": "160ee2703eb77a89f84f13bab835c55eaa9e6ce1837d17a8485ebb4db535d3ec",
+       "title": "Google Drive - Quota exceeded",
+       "message": "Google Drive - Quota exceeded Sorry, you can&#39;t view or download this file at this time. Too many users have viewed or downloaded this file recently. Please try accessing the file again later. If the file you are trying to access is particularly large or is shared with many people, it may take up to 24 hours to be able to view or download the file. If you still can't access a file after 24 hours, contact your domain administrator.",
+       "observed_utc": "2026-12-15T23:34:25Z"
+      },
+      {
+       "offset": 2285827888,
+       "length": 16384,
+       "request_range": "bytes=2285827888-2285844271",
+       "status": 200,
+       "content_type": "text/html; charset=utf-8",
+       "bytes": 2040,
+       "sha256": "6af00f1de7eef0dcf48e94ec9231e716ec5dee3432a8cd796a90081d873f8f83",
+       "title": "Google Drive - Quota exceeded",
+       "message": "Google Drive - Quota exceeded Sorry, you can&#39;t view or download this file at this time. Too many users have viewed or downloaded this file recently. Please try accessing the file again later. If the file you are trying to access is particularly large or is shared with many people, it may take up to 24 hours to be able to view or download the file. If you still can't access a file after 24 hours, contact your domain administrator.",
+       "observed_utc": "2026-12-15T23:34:51Z"
+      },
+      {
+       "offset": 2285827888,
+       "length": 16384,
+       "request_range": "bytes=2285827888-2285844271",
+       "status": 200,
+       "content_type": "text/html; charset=utf-8",
+       "bytes": 2040,
+       "sha256": "76fc4fd64451adcb1be681b97ee392b2b9a44a3a2de0c984f282a062bb0708c3",
+       "title": "Google Drive - Quota exceeded",
+       "message": "Google Drive - Quota exceeded Sorry, you can&#39;t view or download this file at this time. Too many users have viewed or downloaded this file recently. Please try accessing the file again later. If the file you are trying to access is particularly large or is shared with many people, it may take up to 24 hours to be able to view or download the file. If you still can't access a file after 24 hours, contact your domain administrator.",
+       "observed_utc": "2026-12-15T23:35:17Z"
+      },
+      {
+       "offset": 2285827888,
+       "length": 16384,
+       "request_range": "bytes=2285827888-2285844271",
+       "status": 200,
+       "content_type": "text/html; charset=utf-8",
+       "bytes": 2040,
+       "sha256": "c290ac2412ffe60a0fd2a3f463bac9f6a60bc9408641755bc4e687b1dcf4af37",
+       "title": "Google Drive - Quota exceeded",
+       "message": "Google Drive - Quota exceeded Sorry, you can&#39;t view or download this file at this time. Too many users have viewed or downloaded this file recently. Please try accessing the file again later. If the file you are trying to access is particularly large or is shared with many people, it may take up to 24 hours to be able to view or download the file. If you still can't access a file after 24 hours, contact your domain administrator.",
+       "observed_utc": "2026-12-15T23:35:22Z"
+      }
+     ],
+     "first_observed_utc": "2026-12-15T23:29:21Z",
+     "last_observed_utc": "2026-12-15T23:35:22Z",
+     "window_seconds": 360.0,
+     "window_complete": true
+    }
+   }
+  }
+ },
+ "totals": {
+  "listed": 811,
+  "attempted": 811,
+  "added": 761,
+  "skipped": 50
+ }
+}

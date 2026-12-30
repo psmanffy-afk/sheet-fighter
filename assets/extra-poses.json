@@ -1,0 +1,15 @@
+{
+  "intro": {
+    "base": "win"
+  },
+  "crouch": {
+    "base": "block",
+    "maxFrames": 1
+  },
+  "run": {
+    "base": "walk",
+    "maxFrames": 4,
+    "fps": 20,
+    "loop": true
+  }
+}

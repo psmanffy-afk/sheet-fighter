@@ -1,0 +1,57 @@
+{
+ "note": "Extracted from the KOF TM Special Ver Final screenpack archive. The archive has no playable characters.",
+ "source": "KOF TM Special Ver Final (KOF TM Special Version Screenpack, M.U.G.E.N 1.1)",
+ "stage": {
+  "manifest": "stage/vanish.json",
+  "images": 20
+ },
+ "ui": {
+  "title": "ui/title.png",
+  "select": "ui/select.png",
+  "barFillP1": "ui/bar-fill-p1.png",
+  "barFillP2": "ui/bar-fill-p2.png"
+ },
+ "story": {
+  "loading": "story/loading.png",
+  "logo": "story/future-is-now.png",
+  "ending": "story/ending-cathedral.png",
+  "historyHall": "story/history-hall.png",
+  "endingBad": "story/ending-bad-city.png",
+  "creditsSkyline": "story/credits-skyline.png",
+  "yukinoMemorial": "story/yukino-memorial.png"
+ },
+ "files": [
+  "stage/cloud.png",
+  "stage/ember-0.png",
+  "stage/ember-1.png",
+  "stage/ember-2.png",
+  "stage/feather-0.png",
+  "stage/feather-1.png",
+  "stage/feather-2.png",
+  "stage/feather-3.png",
+  "stage/feather-4.png",
+  "stage/feather-5.png",
+  "stage/feather-6.png",
+  "stage/feather-7.png",
+  "stage/feather-8.png",
+  "stage/feather-9.png",
+  "stage/foreground.png",
+  "stage/graveyard.png",
+  "stage/mote-0.png",
+  "stage/mote-1.png",
+  "stage/mote-2.png",
+  "stage/ruins.png",
+  "stage/vanish.json",
+  "story/credits-skyline.png",
+  "story/ending-bad-city.png",
+  "story/ending-cathedral.png",
+  "story/future-is-now.png",
+  "story/history-hall.png",
+  "story/loading.png",
+  "story/yukino-memorial.png",
+  "ui/bar-fill-p1.png",
+  "ui/bar-fill-p2.png",
+  "ui/select.png",
+  "ui/title.png"
+ ]
+}

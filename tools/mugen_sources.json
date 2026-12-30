@@ -1,0 +1,5297 @@
+[
+ {
+  "id": "mugen-kof-k-ultimate",
+  "name": "K' ULTIMATE",
+  "folder": "KOF_K'-Ultimate",
+  "archive": "put in chars\u00b2.rar"
+ },
+ {
+  "id": "mugen-kof-k9999",
+  "name": "K9999 MUGEN",
+  "folder": "KOF_K9999",
+  "archive": "put in chars\u00b2.rar"
+ },
+ {
+  "id": "mugen-kof-kasumi",
+  "name": "KASUMI MUGEN",
+  "folder": "KOF_Kasumi",
+  "archive": "put in chars\u00b2.rar"
+ },
+ {
+  "id": "mugen-kof-kensou",
+  "name": "KENSOU MUGEN",
+  "folder": "KOF_Kensou",
+  "archive": "put in chars\u00b2.rar"
+ },
+ {
+  "id": "mugen-kof-kim",
+  "name": "KIM MUGEN",
+  "folder": "KOF_Kim",
+  "archive": "put in chars\u00b2.rar"
+ },
+ {
+  "id": "mugen-kof-king",
+  "name": "KING MUGEN",
+  "folder": "KOF_King",
+  "archive": "put in chars\u00b2.rar"
+ },
+ {
+  "id": "mugen-kof-krizalid",
+  "name": "KRIZALID MUGEN",
+  "folder": "KOF_Krizalid",
+  "archive": "put in chars\u00b2.rar"
+ },
+ {
+  "id": "mugen-kof-krizalid-2",
+  "name": "KRIZALID 2 MUGEN",
+  "folder": "KOF_Krizalid 2",
+  "archive": "put in chars\u00b2.rar"
+ },
+ {
+  "id": "mugen-kof-kula",
+  "name": "KULA MUGEN",
+  "folder": "KOF_Kula",
+  "archive": "put in chars\u00b2.rar"
+ },
+ {
+  "id": "mugen-kof-kyo",
+  "name": "KYO MUGEN",
+  "folder": "KOF_Kyo",
+  "archive": "put in chars\u00b2.rar"
+ },
+ {
+  "id": "mugen-kof-kyo-2",
+  "name": "KYO 2 MUGEN",
+  "folder": "KOF_Kyo 2",
+  "archive": "put in chars\u00b2.rar"
+ },
+ {
+  "id": "mugen-kof-kyo-3",
+  "name": "KYO 3 MUGEN",
+  "folder": "KOF_Kyo 3",
+  "archive": "put in chars\u00b2.rar"
+ },
+ {
+  "id": "mugen-kof-kyo-4",
+  "name": "KYO 4 MUGEN",
+  "folder": "KOF_Kyo 4",
+  "archive": "put in chars\u00b2.rar"
+ },
+ {
+  "id": "mugen-kof-kyo-ex",
+  "name": "KYO EX MUGEN",
+  "folder": "KOF_Kyo EX",
+  "archive": "put in chars\u00b2.rar"
+ },
+ {
+  "id": "mugen-kof-kyo-dark",
+  "name": "DARK KYO MUGEN",
+  "folder": "KOF_Kyo-Dark",
+  "archive": "put in chars\u00b2.rar"
+ },
+ {
+  "id": "mugen-kof-kyo-evil",
+  "name": "EVIL KYO MUGEN",
+  "folder": "KOF_Kyo-Evil",
+  "archive": "put in chars\u00b2.rar"
+ },
+ {
+  "id": "mugen-kof-leona",
+  "name": "LEONA MUGEN",
+  "folder": "KOF_Leona",
+  "archive": "put in chars\u00b2.rar"
+ },
+ {
+  "id": "mugen-kof-leona-orochi",
+  "name": "OROCHI LEONA MUGEN",
+  "folder": "KOF_Leona-Orochi",
+  "archive": "put in chars\u00b2.rar"
+ },
+ {
+  "id": "mugen-kof-lien-2",
+  "name": "LIEN 2 MUGEN",
+  "folder": "KOF_Lien 2",
+  "archive": "put in chars\u00b2.rar"
+ },
+ {
+  "id": "mugen-kof-lin",
+  "name": "LIN MUGEN",
+  "folder": "KOF_Lin",
+  "archive": "put in chars\u00b2.rar"
+ },
+ {
+  "id": "mugen-kof-lucky",
+  "name": "LUCKY MUGEN",
+  "folder": "KOF_Lucky",
+  "archive": "put in chars\u00b2.rar"
+ },
+ {
+  "id": "mugen-kof-mai-ex",
+  "name": "MAI EX MUGEN",
+  "folder": "KOF_Mai EX",
+  "archive": "put in chars\u00b2.rar"
+ },
+ {
+  "id": "mugen-kof-mai-dark",
+  "name": "DARK MAI MUGEN",
+  "folder": "KOF_Mai-Dark",
+  "archive": "put in chars\u00b2.rar"
+ },
+ {
+  "id": "mugen-kof-malin",
+  "name": "MALIN MUGEN",
+  "folder": "KOF_Malin",
+  "archive": "put in chars\u00b2.rar"
+ },
+ {
+  "id": "mugen-kof-mary",
+  "name": "BLUE MARY MUGEN",
+  "folder": "KOF_Mary",
+  "archive": "put in chars\u00b2.rar"
+ },
+ {
+  "id": "mugen-kof-mature",
+  "name": "MATURE MUGEN",
+  "folder": "KOF_Mature",
+  "archive": "put in chars\u00b2.rar"
+ },
+ {
+  "id": "mugen-kof-maxima",
+  "name": "MAXIMA MUGEN",
+  "folder": "KOF_Maxima",
+  "archive": "put in chars\u00b2.rar"
+ },
+ {
+  "id": "mugen-kof-may-lee",
+  "name": "MAY LEE MUGEN",
+  "folder": "KOF_May Lee",
+  "archive": "put in chars\u00b2.rar"
+ },
+ {
+  "id": "mugen-kof-mizuchi-orochi",
+  "name": "OROCHI MIZUCHI MUGEN",
+  "folder": "KOF_Mizuchi-Orochi",
+  "archive": "put in chars\u00b2.rar"
+ },
+ {
+  "id": "mugen-kof-mr-big",
+  "name": "MR. BIG MUGEN",
+  "folder": "KOF_Mr Big",
+  "archive": "put in chars\u00b2.rar"
+ },
+ {
+  "id": "mugen-kof-mukai",
+  "name": "MUKAI MUGEN",
+  "folder": "KOF_Mukai",
+  "archive": "put in chars\u00b2.rar"
+ },
+ {
+  "id": "mugen-kof-orochi",
+  "name": "OROCHI MUGEN",
+  "folder": "KOF_Orochi",
+  "archive": "put in chars\u00b2.rar"
+ },
+ {
+  "id": "mugen-kof-ryo",
+  "name": "RYO MUGEN",
+  "folder": "KOF_Ryo",
+  "series": "KOF",
+  "archive": "put in chars\u00b2.rar"
+ },
+ {
+  "id": "mugen-kof-robert",
+  "name": "ROBERT MUGEN",
+  "folder": "KOF_Robert",
+  "series": "KOF",
+  "archive": "put in chars\u00b2.rar"
+ },
+ {
+  "id": "mugen-kof-terry",
+  "name": "TERRY MUGEN",
+  "folder": "KOF_Terry",
+  "series": "KOF",
+  "archive": "put in chars\u00b2.rar"
+ },
+ {
+  "id": "mugen-kof-yuri",
+  "name": "YURI MUGEN",
+  "folder": "KOF_Yuri",
+  "series": "KOF",
+  "archive": "put in chars\u00b2.rar"
+ },
+ {
+  "id": "mugen-kof-takuma",
+  "name": "TAKUMA MUGEN",
+  "folder": "KOF_Takuma",
+  "series": "KOF",
+  "archive": "put in chars\u00b2.rar"
+ },
+ {
+  "id": "mugen-kof-vanessa",
+  "name": "VANESSA MUGEN",
+  "folder": "KOF_Vanessa",
+  "series": "KOF",
+  "archive": "put in chars\u00b2.rar"
+ },
+ {
+  "id": "mugen-kof-xiangfei",
+  "name": "XIANGFEI MUGEN",
+  "folder": "KOF_Xiangfei",
+  "series": "KOF",
+  "archive": "put in chars\u00b2.rar"
+ },
+ {
+  "id": "mugen-kof-shingo",
+  "name": "SHINGO MUGEN",
+  "folder": "KOF_Shingo",
+  "series": "KOF",
+  "archive": "put in chars\u00b2.rar"
+ },
+ {
+  "id": "mugen-kof-shermie",
+  "name": "SHERMIE MUGEN",
+  "folder": "KOF_Shermie",
+  "series": "KOF",
+  "archive": "put in chars\u00b2.rar"
+ },
+ {
+  "id": "mugen-kof-yashiro",
+  "name": "YASHIRO MUGEN",
+  "folder": "KOF_Yashiro",
+  "series": "KOF",
+  "archive": "put in chars\u00b2.rar"
+ },
+ {
+  "id": "mugen-kof-vice",
+  "name": "VICE MUGEN",
+  "folder": "KOF_Vice",
+  "series": "KOF",
+  "archive": "put in chars\u00b2.rar"
+ },
+ {
+  "id": "mugen-kof-ralf",
+  "name": "RALF MUGEN",
+  "folder": "KOF_Ralf",
+  "series": "KOF",
+  "archive": "put in chars\u00b2.rar"
+ },
+ {
+  "id": "mugen-mvc-black-cat",
+  "name": "BLACK CAT MUGEN",
+  "folder": "MVC_Black Cat",
+  "series": "MVC",
+  "archive": "put in chars\u00b2.rar"
+ },
+ {
+  "id": "mugen-mvc-phoenix",
+  "name": "PHOENIX MUGEN",
+  "folder": "MVC_Phoenix",
+  "series": "MVC",
+  "archive": "put in chars\u00b2.rar"
+ },
+ {
+  "id": "mugen-mvc-strider-hien",
+  "name": "STRIDER HIEN MUGEN",
+  "folder": "MVC_Strider Hien",
+  "series": "MVC",
+  "archive": "put in chars\u00b2.rar"
+ },
+ {
+  "id": "mugen-mvc-magneto",
+  "name": "MAGNETO MUGEN",
+  "folder": "MVC_Magneto",
+  "series": "MVC",
+  "archive": "put in chars\u00b2.rar"
+ },
+ {
+  "id": "mugen-mvc-servbot",
+  "name": "SERVBOT MUGEN",
+  "folder": "MVC_Servbot",
+  "series": "MVC",
+  "archive": "put in chars\u00b2.rar"
+ },
+ {
+  "id": "mugen-mvc-lilith",
+  "name": "LILITH MUGEN",
+  "folder": "MVC_Lilith",
+  "series": "MVC",
+  "archive": "put in chars\u00b2.rar"
+ },
+ {
+  "id": "mugen-mvc-roll",
+  "name": "ROLL MUGEN",
+  "folder": "MVC_Roll",
+  "series": "MVC",
+  "archive": "put in chars\u00b2.rar"
+ },
+ {
+  "id": "mugen-mvc-war-machine",
+  "name": "WAR MACHINE MUGEN",
+  "folder": "MVC_War Machine",
+  "series": "MVC",
+  "archive": "put in chars\u00b2.rar"
+ },
+ {
+  "id": "mugen-mvc-carnage",
+  "name": "CARNAGE MUGEN",
+  "folder": "MVC_Carnage",
+  "series": "MVC",
+  "archive": "put in chars\u00b2.rar"
+ },
+ {
+  "id": "mugen-mvc-storm",
+  "name": "STORM MUGEN",
+  "folder": "MVC_Storm",
+  "series": "MVC",
+  "archive": "put in chars\u00b2.rar"
+ },
+ {
+  "id": "mugen-mvc-megaman-x",
+  "name": "MEGAMAN X MUGEN",
+  "folder": "MVC_Megaman X",
+  "series": "MVC",
+  "archive": "put in chars\u00b2.rar"
+ },
+ {
+  "id": "mugen-mvc-megaman",
+  "name": "MEGAMAN MUGEN",
+  "folder": "MVC_Megaman",
+  "series": "MVC",
+  "archive": "put in chars\u00b2.rar"
+ },
+ {
+  "id": "mugen-mvc-morrigan",
+  "name": "MORRIGAN MUGEN",
+  "folder": "MVC_Morrigan",
+  "series": "MVC",
+  "archive": "put in chars\u00b2.rar"
+ },
+ {
+  "id": "mugen-mvc-spiderman-black",
+  "name": "SPIDER-MAN BLACK MUGEN",
+  "folder": "MVC_Spiderman-Black",
+  "series": "MVC",
+  "archive": "put in chars\u00b2.rar"
+ },
+ {
+  "id": "mugen-mvd-batman",
+  "name": "BATMAN MUGEN",
+  "folder": "MVD_Batman",
+  "series": "MVD",
+  "archive": "put in chars\u00b2.rar"
+ },
+ {
+  "id": "mugen-mvd-ice",
+  "name": "ICE MUGEN",
+  "folder": "MVD_Ice",
+  "series": "MVD",
+  "archive": "put in chars\u00b2.rar"
+ },
+ {
+  "id": "mugen-mvd-nightwing",
+  "name": "NIGHTWING MUGEN",
+  "folder": "MVD_Nightwing",
+  "series": "MVD",
+  "archive": "put in chars\u00b2.rar"
+ },
+ {
+  "id": "mugen-mvd-flash",
+  "name": "FLASH MUGEN",
+  "folder": "MVD_Flash",
+  "series": "MVD",
+  "archive": "put in chars\u00b2.rar"
+ },
+ {
+  "id": "mugen-lb-kaede",
+  "name": "KAEDE MUGEN",
+  "folder": "LB_Kaede",
+  "series": "LB",
+  "archive": "put in chars\u00b2.rar"
+ },
+ {
+  "id": "mugen-lb-hibiki",
+  "name": "HIBIKI MUGEN",
+  "folder": "LB_Hibiki",
+  "series": "LB",
+  "archive": "put in chars\u00b2.rar"
+ },
+ {
+  "id": "mugen-lb-washizuka",
+  "name": "WASHIZUKA MUGEN",
+  "folder": "LB_Washizuka",
+  "series": "LB",
+  "archive": "put in chars\u00b2.rar"
+ },
+ {
+  "id": "mugen-lb-moriya",
+  "name": "MORIYA MUGEN",
+  "folder": "LB_Moriya",
+  "series": "LB",
+  "archive": "put in chars\u00b2.rar"
+ },
+ {
+  "id": "mugen-lb-yuki",
+  "name": "YUKI MUGEN",
+  "folder": "LB_Yuki",
+  "series": "LB",
+  "archive": "put in chars\u00b2.rar"
+ },
+ {
+  "id": "mugen-mk2d-sektor",
+  "name": "SEKTOR MUGEN",
+  "folder": "MK2D_Sektor",
+  "series": "MK2D",
+  "archive": "put in chars\u00b2.rar"
+ },
+ {
+  "id": "mugen-mk2d-subzero-2",
+  "name": "SUBZERO 2 MUGEN",
+  "folder": "MK2D_Subzero 2",
+  "series": "MK2D",
+  "archive": "put in chars\u00b2.rar"
+ },
+ {
+  "id": "mugen-motw-jenet",
+  "name": "JENET MUGEN",
+  "folder": "MOTW_Jenet",
+  "series": "MOTW",
+  "archive": "put in chars\u00b2.rar"
+ },
+ {
+  "id": "mugen-motw-freeman",
+  "name": "FREEMAN MUGEN",
+  "folder": "MOTW_Freeman",
+  "series": "MOTW",
+  "archive": "put in chars\u00b2.rar"
+ },
+ {
+  "id": "mugen-mb-mech-hisui",
+  "name": "MECH HISUI MUGEN",
+  "folder": "MB_Mech Hisui",
+  "series": "MB",
+  "archive": "put in chars\u00b2.rar"
+ },
+ {
+  "id": "mugen-mb-shiki-nanaya",
+  "name": "SHIKI NANAYA MUGEN",
+  "folder": "MB_Shiki Nanaya",
+  "series": "MB",
+  "archive": "put in chars\u00b2.rar"
+ },
+ {
+  "id": "mugen-cvs-gai",
+  "name": "GAI MUGEN",
+  "folder": "CVS_Gai",
+  "series": "CVS",
+  "archive": "chars.rar"
+ },
+ {
+  "id": "mugen-joj-gray-fly",
+  "name": "GRAY FLY MUGEN",
+  "folder": "JOJ_Gray Fly",
+  "series": "JOJ",
+  "archive": "chars.rar"
+ },
+ {
+  "id": "mugen-ff7-aeris",
+  "name": "AERIS MUGEN",
+  "folder": "FF7_Aeris",
+  "series": "FF7",
+  "archive": "chars.rar"
+ },
+ {
+  "id": "mugen-joj-enya",
+  "name": "ENYA MUGEN",
+  "folder": "JOJ_Enya",
+  "series": "JOJ",
+  "archive": "chars.rar"
+ },
+ {
+  "id": "mugen-joj-the-world",
+  "name": "THE WORLD MUGEN",
+  "folder": "JOJ_The World",
+  "series": "JOJ",
+  "archive": "chars.rar"
+ },
+ {
+  "id": "mugen-joj-judgement",
+  "name": "JUDGEMENT MUGEN",
+  "folder": "JOJ_Judgement",
+  "series": "JOJ",
+  "archive": "chars.rar"
+ },
+ {
+  "id": "mugen-joj-polnareff",
+  "name": "POLNAREFF MUGEN",
+  "folder": "JOJ_Polnareff",
+  "series": "JOJ",
+  "archive": "chars.rar"
+ },
+ {
+  "id": "mugen-joj-midler",
+  "name": "MIDLER MUGEN",
+  "folder": "JOJ_Midler",
+  "series": "JOJ",
+  "archive": "chars.rar"
+ },
+ {
+  "id": "mugen-joj-joseph",
+  "name": "JOSEPH MUGEN",
+  "folder": "JOJ_Joseph",
+  "series": "JOJ",
+  "archive": "chars.rar"
+ },
+ {
+  "id": "mugen-ds-morrigan",
+  "name": "MORRIGAN (DS) MUGEN",
+  "folder": "DS_Morrigan",
+  "series": "DS",
+  "archive": "chars.rar"
+ },
+ {
+  "id": "mugen-ds-sasquatch",
+  "name": "SASQUATCH MUGEN",
+  "folder": "DS_Sasquatch",
+  "series": "DS",
+  "archive": "chars.rar"
+ },
+ {
+  "id": "mugen-joj-mariah",
+  "name": "MARIAH MUGEN",
+  "folder": "JOJ_Mariah",
+  "series": "JOJ",
+  "archive": "chars.rar"
+ },
+ {
+  "id": "mugen-joj-khan",
+  "name": "KHAN MUGEN",
+  "folder": "JOJ_Khan",
+  "series": "JOJ",
+  "archive": "chars.rar"
+ },
+ {
+  "id": "mugen-ds-queen-bee",
+  "name": "QUEEN BEE MUGEN",
+  "folder": "DS_Queen Bee",
+  "series": "DS",
+  "archive": "chars.rar"
+ },
+ {
+  "id": "mugen-joj-alessi",
+  "name": "ALESSI MUGEN",
+  "folder": "JOJ_Alessi",
+  "series": "JOJ",
+  "archive": "chars.rar"
+ },
+ {
+  "id": "mugen-cvsx-blaze",
+  "name": "BLAZE MUGEN",
+  "folder": "CVSX_Blaze",
+  "series": "CVSX",
+  "archive": "chars.rar"
+ },
+ {
+  "id": "mugen-ggx-baldhead",
+  "name": "BALDHEAD MUGEN",
+  "folder": "GGX_Baldhead",
+  "series": "GGX",
+  "archive": "chars.rar"
+ },
+ {
+  "id": "mugen-joj-petshop",
+  "name": "PETSHOP MUGEN",
+  "folder": "JOJ_Petshop",
+  "series": "JOJ",
+  "archive": "chars.rar"
+ },
+ {
+  "id": "mugen-kof-amanda",
+  "name": "AMANDA MUGEN",
+  "folder": "KOF_Amanda",
+  "series": "KOF",
+  "archive": "chars.rar"
+ },
+ {
+  "id": "mugen-joj-avdol",
+  "name": "AVDOL MUGEN",
+  "folder": "JOJ_Avdol",
+  "series": "JOJ",
+  "archive": "chars.rar"
+ },
+ {
+  "id": "mugen-dbz-broli",
+  "name": "BROLI MUGEN",
+  "folder": "DBZ_Broli",
+  "series": "DBZ",
+  "archive": "chars.rar"
+ },
+ {
+  "id": "mugen-joj-chaka",
+  "name": "CHAKA MUGEN",
+  "folder": "JOJ_Chaka",
+  "series": "JOJ",
+  "archive": "chars.rar"
+ },
+ {
+  "id": "mugen-dbz-dr-gero",
+  "name": "DR. GERO MUGEN",
+  "folder": "DBZ_Dr. Gero",
+  "series": "DBZ",
+  "archive": "chars.rar"
+ },
+ {
+  "id": "mugen-ds-felicia",
+  "name": "FELICIA MUGEN",
+  "folder": "DS_Felicia",
+  "series": "DS",
+  "archive": "chars.rar"
+ },
+ {
+  "id": "mugen-kof-jhun",
+  "name": "JHUN MUGEN",
+  "folder": "KOF_Jhun",
+  "series": "KOF",
+  "archive": "chars.rar"
+ },
+ {
+  "id": "mugen-bbb-senna",
+  "name": "SENNA MUGEN",
+  "folder": "BBB_Senna",
+  "series": "BBB",
+  "archive": "chars.rar"
+ },
+ {
+  "id": "mugen-joj-rubber",
+  "name": "RUBBER MUGEN",
+  "folder": "JOJ_Rubber",
+  "series": "JOJ",
+  "archive": "chars.rar"
+ },
+ {
+  "id": "mugen-kof-hinako",
+  "name": "HINAKO MUGEN",
+  "folder": "KOF_Hinako",
+  "series": "KOF",
+  "archive": "chars.rar"
+ },
+ {
+  "id": "mugen-cvs-ryo",
+  "name": "RYO (CVS) MUGEN",
+  "folder": "CVS_Ryo",
+  "series": "CVS",
+  "archive": "chars.rar"
+ },
+ {
+  "id": "mugen-dbz-krillin",
+  "name": "KRILLIN MUGEN",
+  "folder": "DBZ_Krillin",
+  "series": "DBZ",
+  "archive": "chars.rar"
+ },
+ {
+  "id": "mugen-dbz-mr-satan",
+  "name": "MR. SATAN MUGEN",
+  "folder": "DBZ_Mr. Satan",
+  "series": "DBZ",
+  "archive": "chars.rar"
+ },
+ {
+  "id": "mugen-ds-anakaris",
+  "name": "ANAKARIS MUGEN",
+  "folder": "DS_Anakaris",
+  "series": "DS",
+  "archive": "chars.rar"
+ },
+ {
+  "id": "mugen-kof-brian",
+  "name": "BRIAN MUGEN",
+  "folder": "KOF_Brian",
+  "series": "KOF",
+  "archive": "chars.rar"
+ },
+ {
+  "id": "mugen-cvs-kim",
+  "name": "KIM (CVS) MUGEN",
+  "folder": "CVS_Kim",
+  "series": "CVS",
+  "archive": "chars.rar"
+ },
+ {
+  "id": "mugen-dbz-android-16",
+  "name": "ANDROID 16 MUGEN",
+  "folder": "DBZ_Android 16",
+  "series": "DBZ",
+  "archive": "chars.rar"
+ },
+ {
+  "id": "mugen-kof-adel",
+  "name": "ADEL MUGEN",
+  "folder": "KOF_Adel",
+  "series": "KOF",
+  "archive": "chars.rar"
+ },
+ {
+  "id": "mugen-cvs-ryu-angel",
+  "name": "RYU-ANGEL MUGEN",
+  "folder": "CVS_Ryu-Angel",
+  "series": "CVS",
+  "archive": "chars.rar"
+ },
+ {
+  "id": "mugen-ds-victor",
+  "name": "VICTOR MUGEN",
+  "folder": "DS_Victor",
+  "series": "DS",
+  "archive": "chars.rar"
+ },
+ {
+  "id": "mugen-kof-k-ex",
+  "name": "K' EX MUGEN",
+  "folder": "KOF_K' EX",
+  "series": "KOF",
+  "archive": "chars.rar"
+ },
+ {
+  "id": "mugen-ds-huitzil",
+  "name": "HUITZIL MUGEN",
+  "folder": "DS_Huitzil",
+  "series": "DS",
+  "archive": "chars.rar"
+ },
+ {
+  "id": "mugen-kof-bao",
+  "name": "BAO MUGEN",
+  "folder": "KOF_Bao",
+  "series": "KOF",
+  "archive": "chars.rar"
+ },
+ {
+  "id": "mugen-kof-athena-dark",
+  "name": "ATHENA-DARK MUGEN",
+  "folder": "KOF_Athena-Dark",
+  "series": "KOF",
+  "archive": "chars.rar"
+ },
+ {
+  "id": "mugen-kof-daimon-ex",
+  "name": "DAIMON EX MUGEN",
+  "folder": "KOF_Daimon EX",
+  "series": "KOF",
+  "archive": "chars.rar"
+ },
+ {
+  "id": "mugen-kof-heavy-d",
+  "name": "HEAVY D MUGEN",
+  "folder": "KOF_Heavy D",
+  "series": "KOF",
+  "archive": "chars.rar"
+ },
+ {
+  "id": "mugen-ds-rikuo",
+  "name": "RIKUO MUGEN",
+  "folder": "DS_Rikuo",
+  "series": "DS",
+  "archive": "chars.rar"
+ },
+ {
+  "id": "mugen-kof-goenitz",
+  "name": "GOENITZ MUGEN",
+  "folder": "KOF_Goenitz",
+  "series": "KOF",
+  "archive": "chars.rar"
+ },
+ {
+  "id": "mugen-dbz-piccolo",
+  "name": "PICCOLO MUGEN",
+  "folder": "DBZ_Piccolo",
+  "series": "DBZ",
+  "archive": "chars.rar"
+ },
+ {
+  "id": "mugen-dbz-vegeta",
+  "name": "VEGETA MUGEN",
+  "folder": "DBZ_Vegeta",
+  "series": "DBZ",
+  "archive": "chars.rar"
+ },
+ {
+  "id": "mugen-brk-saizo",
+  "name": "SAIZO MUGEN",
+  "folder": "BRK_Saizo",
+  "series": "BRK",
+  "archive": "chars.rar"
+ },
+ {
+  "id": "mugen-ds-lilith",
+  "name": "LILITH (DS) MUGEN",
+  "folder": "DS_Lilith",
+  "series": "DS",
+  "archive": "chars.rar"
+ },
+ {
+  "id": "mugen-joj-hol-horse",
+  "name": "HOL HORSE MUGEN",
+  "folder": "JOJ_Hol Horse",
+  "series": "JOJ",
+  "archive": "chars.rar"
+ },
+ {
+  "id": "mugen-cvs-queen-bee",
+  "name": "QUEEN BEE (CVS) MUGEN",
+  "folder": "CVS_Queen Bee",
+  "series": "CVS",
+  "archive": "chars.rar"
+ },
+ {
+  "id": "mugen-ds-morrigan-2",
+  "name": "MORRIGAN 2 MUGEN",
+  "folder": "DS_Morrigan 2",
+  "series": "DS",
+  "archive": "chars.rar"
+ },
+ {
+  "id": "mugen-dbz-trunks",
+  "name": "TRUNKS MUGEN",
+  "folder": "DBZ_Trunks",
+  "series": "DBZ",
+  "archive": "chars.rar"
+ },
+ {
+  "id": "mugen-joj-devo",
+  "name": "DEVO MUGEN",
+  "folder": "JOJ_Devo",
+  "series": "JOJ",
+  "archive": "chars.rar"
+ },
+ {
+  "id": "mugen-ds-talbain",
+  "name": "TALBAIN MUGEN",
+  "folder": "DS_Talbain",
+  "series": "DS",
+  "archive": "chars.rar"
+ },
+ {
+  "id": "mugen-dbz-ginyu",
+  "name": "GINYU MUGEN",
+  "folder": "DBZ_Ginyu",
+  "series": "DBZ",
+  "archive": "chars.rar"
+ },
+ {
+  "id": "mugen-cvs-mai",
+  "name": "MAI MUGEN",
+  "folder": "CVS_Mai",
+  "series": "CVS",
+  "archive": "chars.rar"
+ },
+ {
+  "id": "mugen-ds-jedah",
+  "name": "JEDAH MUGEN",
+  "folder": "DS_Jedah",
+  "series": "DS",
+  "archive": "chars.rar"
+ },
+ {
+  "id": "mugen-dbz-goku-ss",
+  "name": "GOKU-SS MUGEN",
+  "folder": "DBZ_Goku-SS",
+  "series": "DBZ",
+  "archive": "chars.rar"
+ },
+ {
+  "id": "mugen-joj-polnareff-black",
+  "name": "POLNAREFF-BLACK MUGEN",
+  "folder": "JOJ_Polnareff-Black",
+  "series": "JOJ",
+  "archive": "chars.rar"
+ },
+ {
+  "id": "mugen-ggx-mech-potemkin",
+  "name": "MECH POTEMKIN MUGEN",
+  "folder": "GGX_Mech Potemkin",
+  "series": "GGX",
+  "archive": "chars.rar"
+ },
+ {
+  "id": "mugen-kof-chang",
+  "name": "CHANG MUGEN",
+  "folder": "KOF_Chang",
+  "series": "KOF",
+  "archive": "chars.rar"
+ },
+ {
+  "id": "mugen-dbz-goku",
+  "name": "GOKU MUGEN",
+  "folder": "DBZ_Goku",
+  "series": "DBZ",
+  "archive": "chars.rar"
+ },
+ {
+  "id": "mugen-kof-benimaru-ex",
+  "name": "BENIMARU EX MUGEN",
+  "folder": "KOF_Benimaru EX",
+  "series": "KOF",
+  "archive": "chars.rar"
+ },
+ {
+  "id": "mugen-kof-benimaru",
+  "name": "BENIMARU MUGEN",
+  "folder": "KOF_Benimaru",
+  "series": "KOF",
+  "archive": "chars.rar"
+ },
+ {
+  "id": "mugen-kof-clark",
+  "name": "CLARK MUGEN",
+  "folder": "KOF_Clark",
+  "series": "KOF",
+  "archive": "chars.rar"
+ },
+ {
+  "id": "mugen-joj-death-13",
+  "name": "DEATH 13 MUGEN",
+  "folder": "JOJ_Death 13",
+  "series": "JOJ",
+  "archive": "chars.rar"
+ },
+ {
+  "id": "mugen-ds-lord-raptor",
+  "name": "LORD RAPTOR MUGEN",
+  "folder": "DS_Lord Raptor",
+  "series": "DS",
+  "archive": "chars.rar"
+ },
+ {
+  "id": "mugen-cvs-joe-nega",
+  "name": "JOE-NEGA MUGEN",
+  "folder": "CVS_Joe-Nega",
+  "series": "CVS",
+  "archive": "chars.rar"
+ },
+ {
+  "id": "mugen-dbz-gohan",
+  "name": "GOHAN MUGEN",
+  "folder": "DBZ_Gohan",
+  "series": "DBZ",
+  "archive": "chars.rar"
+ },
+ {
+  "id": "mugen-dbz-frieza",
+  "name": "FRIEZA MUGEN",
+  "folder": "DBZ_Frieza",
+  "series": "DBZ",
+  "archive": "chars.rar"
+ },
+ {
+  "id": "mugen-kof-joe-demon",
+  "name": "JOE-DEMON MUGEN",
+  "folder": "KOF_Joe-Demon",
+  "series": "KOF",
+  "archive": "chars.rar"
+ },
+ {
+  "id": "mugen-ds-rikuo-2",
+  "name": "RIKUO 2 MUGEN",
+  "folder": "DS_Rikuo 2",
+  "series": "DS",
+  "archive": "chars.rar"
+ },
+ {
+  "id": "mugen-kof-andy",
+  "name": "ANDY MUGEN",
+  "folder": "KOF_Andy",
+  "series": "KOF",
+  "archive": "chars.rar"
+ },
+ {
+  "id": "mugen-joj-dio-shadow",
+  "name": "DIO-SHADOW MUGEN",
+  "folder": "JOJ_Dio-Shadow",
+  "series": "JOJ",
+  "archive": "chars.rar"
+ },
+ {
+  "id": "mugen-kof-heidern",
+  "name": "HEIDERN MUGEN",
+  "folder": "KOF_Heidern",
+  "series": "KOF",
+  "archive": "chars.rar"
+ },
+ {
+  "id": "mugen-dbz-burter",
+  "name": "BURTER MUGEN",
+  "folder": "DBZ_Burter",
+  "series": "DBZ",
+  "archive": "chars.rar"
+ },
+ {
+  "id": "mugen-ds-sasquatch-ex",
+  "name": "SASQUATCH EX MUGEN",
+  "folder": "DS_Sasquatch EX",
+  "series": "DS",
+  "archive": "chars.rar"
+ },
+ {
+  "id": "mugen-dbz-super-buu",
+  "name": "SUPER BUU MUGEN",
+  "folder": "DBZ_Super Buu",
+  "series": "DBZ",
+  "archive": "chars.rar"
+ },
+ {
+  "id": "mugen-joj-kakyoin",
+  "name": "KAKYOIN MUGEN",
+  "folder": "JOJ_Kakyoin",
+  "series": "JOJ",
+  "archive": "chars.rar"
+ },
+ {
+  "id": "mugen-dbz-cell-perfect",
+  "name": "CELL-PERFECT MUGEN",
+  "folder": "DBZ_Cell-Perfect",
+  "series": "DBZ",
+  "archive": "chars.rar"
+ },
+ {
+  "id": "mugen-cvs-rugal-ex",
+  "name": "RUGAL EX MUGEN",
+  "folder": "CVS_Rugal EX",
+  "series": "CVS",
+  "archive": "chars.rar"
+ },
+ {
+  "id": "mugen-kof-foxy",
+  "name": "FOXY MUGEN",
+  "folder": "KOF_Foxy",
+  "series": "KOF",
+  "archive": "chars.rar"
+ },
+ {
+  "id": "mugen-ggx-judgement",
+  "name": "JUDGEMENT (GGX) MUGEN",
+  "folder": "GGX_Judgement",
+  "series": "GGX",
+  "archive": "chars.rar"
+ },
+ {
+  "id": "mugen-cvs-joe",
+  "name": "JOE MUGEN",
+  "folder": "CVS_Joe",
+  "series": "CVS",
+  "archive": "chars.rar"
+ },
+ {
+  "id": "mugen-ds-bishamon",
+  "name": "BISHAMON MUGEN",
+  "folder": "DS_Bishamon",
+  "series": "DS",
+  "archive": "chars.rar"
+ },
+ {
+  "id": "mugen-kof-athena-master",
+  "name": "ATHENA-MASTER MUGEN",
+  "folder": "KOF_Athena-Master",
+  "series": "KOF",
+  "archive": "chars.rar"
+ },
+ {
+  "id": "mugen-kof-iori",
+  "name": "IORI MUGEN",
+  "folder": "KOF_Iori",
+  "series": "KOF",
+  "archive": "chars.rar"
+ },
+ {
+  "id": "mugen-kof-iori-3",
+  "name": "IORI 3 MUGEN",
+  "folder": "KOF_Iori 3",
+  "series": "KOF",
+  "archive": "chars.rar"
+ },
+ {
+  "id": "mugen-brk-sho-asakura",
+  "name": "SHO ASAKURA MUGEN",
+  "folder": "BRK_Sho Asakura",
+  "series": "BRK",
+  "archive": "chars.rar"
+ },
+ {
+  "id": "mugen-ds-pyron",
+  "name": "PYRON MUGEN",
+  "folder": "DS_Pyron",
+  "series": "DS",
+  "archive": "chars.rar"
+ },
+ {
+  "id": "mugen-kof-angel",
+  "name": "ANGEL MUGEN",
+  "folder": "KOF_Angel",
+  "series": "KOF",
+  "archive": "chars.rar"
+ },
+ {
+  "id": "mugen-kof-duo-lon",
+  "name": "DUO LON MUGEN",
+  "folder": "KOF_Duo Lon",
+  "series": "KOF",
+  "archive": "chars.rar"
+ },
+ {
+  "id": "mugen-kof-choi",
+  "name": "CHOI MUGEN",
+  "folder": "KOF_Choi",
+  "series": "KOF",
+  "archive": "chars.rar"
+ },
+ {
+  "id": "mugen-kof-igniz",
+  "name": "IGNIZ MUGEN",
+  "folder": "KOF_Igniz",
+  "series": "KOF",
+  "archive": "chars.rar"
+ },
+ {
+  "id": "mugen-kof-billy",
+  "name": "BILLY MUGEN",
+  "folder": "KOF_Billy",
+  "series": "KOF",
+  "archive": "chars.rar"
+ },
+ {
+  "id": "mugen-ds-demitri",
+  "name": "DEMITRI MUGEN",
+  "folder": "DS_Demitri",
+  "series": "DS",
+  "archive": "chars.rar"
+ },
+ {
+  "id": "mugen-kof-k",
+  "name": "K' MUGEN",
+  "folder": "KOF_K'",
+  "series": "KOF",
+  "archive": "chars.rar"
+ },
+ {
+  "id": "mugen-kof-athena",
+  "name": "ATHENA MUGEN",
+  "folder": "KOF_Athena",
+  "series": "KOF",
+  "archive": "chars.rar"
+ },
+ {
+  "id": "mugen-joj-jotaro",
+  "name": "JOTARO MUGEN",
+  "folder": "JOJ_Jotaro",
+  "series": "JOJ",
+  "archive": "chars.rar"
+ },
+ {
+  "id": "mugen-kof-chizuru-ex",
+  "name": "CHIZURU EX MUGEN",
+  "folder": "KOF_Chizuru EX",
+  "series": "KOF",
+  "archive": "chars.rar"
+ },
+ {
+  "id": "mugen-kof-andy-ex",
+  "name": "ANDY EX MUGEN",
+  "folder": "KOF_Andy EX",
+  "series": "KOF",
+  "archive": "chars.rar"
+ },
+ {
+  "id": "mugen-cvs-iori-orochi",
+  "name": "IORI-OROCHI MUGEN",
+  "folder": "CVS_Iori-Orochi",
+  "series": "CVS",
+  "archive": "chars.rar"
+ },
+ {
+  "id": "mugen-cvs-chunli-2",
+  "name": "CHUNLI 2 MUGEN",
+  "folder": "CVS_Chunli 2",
+  "series": "CVS",
+  "archive": "chars.rar"
+ },
+ {
+  "id": "mugen-cvs-benimaru",
+  "name": "BENIMARU (CVS) MUGEN",
+  "folder": "CVS_Benimaru",
+  "series": "CVS",
+  "archive": "chars.rar"
+ },
+ {
+  "id": "mugen-dbz-android-18",
+  "name": "ANDROID 18 MUGEN",
+  "folder": "DBZ_Android 18",
+  "series": "DBZ",
+  "archive": "chars.rar"
+ },
+ {
+  "id": "mugen-joj-joseph-2",
+  "name": "JOSEPH 2 MUGEN",
+  "folder": "JOJ_Joseph 2",
+  "series": "JOJ",
+  "archive": "chars.rar"
+ },
+ {
+  "id": "mugen-kof-chris",
+  "name": "CHRIS MUGEN",
+  "folder": "KOF_Chris",
+  "series": "KOF",
+  "archive": "chars.rar"
+ },
+ {
+  "id": "mugen-cvs-nakoruru",
+  "name": "NAKORURU MUGEN",
+  "folder": "CVS_Nakoruru",
+  "series": "CVS",
+  "archive": "chars.rar"
+ },
+ {
+  "id": "mugen-kof-iori-ex",
+  "name": "IORI EX MUGEN",
+  "folder": "KOF_Iori EX",
+  "series": "KOF",
+  "archive": "chars.rar"
+ },
+ {
+  "id": "mugen-kof-athena-morph",
+  "name": "ATHENA-MORPH MUGEN",
+  "folder": "KOF_Athena-Morph",
+  "series": "KOF",
+  "archive": "chars.rar"
+ },
+ {
+  "id": "mugen-bbb-rouga",
+  "name": "ROUGA MUGEN",
+  "folder": "BBB_Rouga",
+  "series": "BBB",
+  "archive": "chars.rar"
+ },
+ {
+  "id": "mugen-kof-goenitz-ex",
+  "name": "GOENITZ EX MUGEN",
+  "folder": "KOF_Goenitz EX",
+  "series": "KOF",
+  "archive": "chars.rar"
+ },
+ {
+  "id": "mugen-kof-chin",
+  "name": "CHIN MUGEN",
+  "folder": "KOF_Chin",
+  "series": "KOF",
+  "archive": "chars.rar"
+ },
+ {
+  "id": "mugen-ds-donovan",
+  "name": "DONOVAN MUGEN",
+  "folder": "DS_Donovan",
+  "series": "DS",
+  "archive": "chars.rar"
+ },
+ {
+  "id": "mugen-bbb-burai",
+  "name": "BURAI MUGEN",
+  "folder": "BBB_Burai",
+  "series": "BBB",
+  "archive": "chars.rar"
+ },
+ {
+  "id": "mugen-cvs-haohmaru",
+  "name": "HAOHMARU MUGEN",
+  "folder": "CVS_Haohmaru",
+  "series": "CVS",
+  "archive": "chars.rar"
+ },
+ {
+  "id": "mugen-bbb-daigo",
+  "name": "DAIGO MUGEN",
+  "folder": "BBB_Daigo",
+  "series": "BBB",
+  "archive": "chars.rar"
+ },
+ {
+  "id": "mugen-cvs-vega",
+  "name": "VEGA MUGEN",
+  "folder": "CVS_Vega",
+  "series": "CVS",
+  "archive": "chars.rar"
+ },
+ {
+  "id": "mugen-kof-iori-orochi",
+  "name": "IORI-OROCHI (KOF) MUGEN",
+  "folder": "KOF_Iori-Orochi",
+  "series": "KOF",
+  "archive": "chars.rar"
+ },
+ {
+  "id": "mugen-kof-chris-orochi",
+  "name": "CHRIS-OROCHI MUGEN",
+  "folder": "KOF_Chris-Orochi",
+  "series": "KOF",
+  "archive": "chars.rar"
+ },
+ {
+  "id": "mugen-bbb-ren",
+  "name": "REN MUGEN",
+  "folder": "BBB_Ren",
+  "series": "BBB",
+  "archive": "chars.rar"
+ },
+ {
+  "id": "mugen-cvs-urien",
+  "name": "URIEN MUGEN",
+  "folder": "CVS_Urien",
+  "series": "CVS",
+  "archive": "chars.rar"
+ },
+ {
+  "id": "mugen-cvs-kyosuke-shin",
+  "name": "KYOSUKE-SHIN MUGEN",
+  "folder": "CVS_Kyosuke-Shin",
+  "series": "CVS",
+  "archive": "chars.rar"
+ },
+ {
+  "id": "mugen-ggx-chipp",
+  "name": "CHIPP MUGEN",
+  "folder": "GGX_Chipp",
+  "series": "GGX",
+  "archive": "chars.rar"
+ },
+ {
+  "id": "mugen-cvs-ken-sensei",
+  "name": "KEN-SENSEI MUGEN",
+  "folder": "CVS_Ken-Sensei",
+  "series": "CVS",
+  "archive": "chars.rar"
+ },
+ {
+  "id": "mugen-ggx-axl",
+  "name": "AXL MUGEN",
+  "folder": "GGX_Axl",
+  "series": "GGX",
+  "archive": "chars.rar"
+ },
+ {
+  "id": "mugen-cvs-ryu-riot",
+  "name": "RYU-RIOT MUGEN",
+  "folder": "CVS_Ryu-Riot",
+  "series": "CVS",
+  "archive": "chars.rar"
+ },
+ {
+  "id": "mugen-brk-dao-long",
+  "name": "DAO LONG MUGEN",
+  "folder": "BRK_Dao Long",
+  "series": "BRK",
+  "archive": "chars.rar"
+ },
+ {
+  "id": "mugen-ds-lilith-sg",
+  "name": "LILITH-SG MUGEN",
+  "folder": "DS_Lilith-SG",
+  "series": "DS",
+  "archive": "chars.rar"
+ },
+ {
+  "id": "mugen-bbb-kunagi",
+  "name": "KUNAGI MUGEN",
+  "folder": "BBB_Kunagi",
+  "series": "BBB",
+  "archive": "chars.rar"
+ },
+ {
+  "id": "mugen-kof-griffon",
+  "name": "GRIFFON MUGEN",
+  "folder": "KOF_Griffon",
+  "series": "KOF",
+  "archive": "chars.rar"
+ },
+ {
+  "id": "mugen-kof-geese-nightmare",
+  "name": "GEESE-NIGHTMARE MUGEN",
+  "folder": "KOF_Geese-Nightmare",
+  "series": "KOF",
+  "archive": "chars.rar"
+ },
+ {
+  "id": "mugen-kof-geese-neo",
+  "name": "GEESE-NEO MUGEN",
+  "folder": "KOF_Geese-Neo",
+  "series": "KOF",
+  "archive": "chars.rar"
+ },
+ {
+  "id": "mugen-kof-geese-fury",
+  "name": "GEESE-FURY MUGEN",
+  "folder": "KOF_Geese-Fury",
+  "series": "KOF",
+  "archive": "chars.rar"
+ },
+ {
+  "id": "mugen-kof-geese-ex",
+  "name": "GEESE EX MUGEN",
+  "folder": "KOF_Geese EX",
+  "series": "KOF",
+  "archive": "chars.rar"
+ },
+ {
+  "id": "mugen-bbb-kendo-kyudo",
+  "name": "KENDO & KYUDO MUGEN",
+  "folder": "BBB_Kendo & Kyudo",
+  "series": "BBB",
+  "archive": "chars.rar"
+ },
+ {
+  "id": "mugen-kof-gato",
+  "name": "GATO MUGEN",
+  "folder": "KOF_Gato",
+  "series": "KOF",
+  "archive": "chars.rar"
+ },
+ {
+  "id": "mugen-ggx-may",
+  "name": "MAY MUGEN",
+  "folder": "GGX_May",
+  "series": "GGX",
+  "archive": "chars.rar"
+ },
+ {
+  "id": "mugen-des-barns",
+  "name": "BARNS MUGEN",
+  "folder": "DES_Barns",
+  "series": "DES",
+  "archive": "chars.rar"
+ },
+ {
+  "id": "mugen-ah2-heart",
+  "name": "HEART MUGEN",
+  "folder": "AH2_Heart",
+  "series": "AH2",
+  "archive": "chars.rar"
+ },
+ {
+  "id": "mugen-cvs-ken-mad",
+  "name": "KEN-MAD MUGEN",
+  "folder": "CVS_Ken-Mad",
+  "series": "CVS",
+  "archive": "chars.rar"
+ },
+ {
+  "id": "mugen-cvs-kim-mvc",
+  "name": "KIM MVC MUGEN",
+  "folder": "CVS_Kim MVC",
+  "series": "CVS",
+  "archive": "chars.rar"
+ },
+ {
+  "id": "mugen-joj-vanilla",
+  "name": "VANILLA MUGEN",
+  "folder": "JOJ_Vanilla",
+  "series": "JOJ",
+  "archive": "chars.rar"
+ },
+ {
+  "id": "mugen-ah2-mildred",
+  "name": "MILDRED MUGEN",
+  "folder": "AH2_Mildred",
+  "series": "AH2",
+  "archive": "chars.rar"
+ },
+ {
+  "id": "mugen-kof-athena-shin",
+  "name": "ATHENA-SHIN MUGEN",
+  "folder": "KOF_Athena-Shin",
+  "series": "KOF",
+  "archive": "chars.rar"
+ },
+ {
+  "id": "mugen-joj-dio",
+  "name": "DIO MUGEN",
+  "folder": "JOJ_Dio",
+  "series": "JOJ",
+  "archive": "chars.rar"
+ },
+ {
+  "id": "mugen-cvs-ken-riot",
+  "name": "KEN-RIOT MUGEN",
+  "folder": "CVS_Ken-Riot",
+  "series": "CVS",
+  "archive": "chars.rar"
+ },
+ {
+  "id": "mugen-ds-hsien-ko",
+  "name": "HSIEN-KO MUGEN",
+  "folder": "DS_Hsien-ko",
+  "series": "DS",
+  "archive": "chars.rar"
+ },
+ {
+  "id": "mugen-svc-duke",
+  "name": "DUKE MUGEN",
+  "folder": "0D_Duke",
+  "series": "SvC",
+  "archive": "SvC Ultimate MUGEN Roster -1084 Slots- by@XDeathwingSilenceX.rar"
+ },
+ {
+  "id": "mugen-svc-roy-wilson",
+  "name": "ROY WILSON MUGEN",
+  "folder": "0D_Roy_Wilson",
+  "series": "SvC",
+  "archive": "SvC Ultimate MUGEN Roster -1084 Slots- by@XDeathwingSilenceX.rar"
+ },
+ {
+  "id": "mugen-svc-dudley",
+  "name": "DUDLEY MUGEN",
+  "folder": "00dudley",
+  "series": "SvC",
+  "archive": "SvC Ultimate MUGEN Roster -1084 Slots- by@XDeathwingSilenceX.rar"
+ },
+ {
+  "id": "mugen-svc-mexican-hr",
+  "name": "MEXICAN HR MUGEN",
+  "folder": "!so_mexican HR",
+  "series": "SvC",
+  "archive": "SvC Ultimate MUGEN Roster -1084 Slots- by@XDeathwingSilenceX.rar"
+ },
+ {
+  "id": "mugen-kof-orochi-dark",
+  "name": "OROCHI DARK MUGEN",
+  "folder": "KOF_Orochi-Dark",
+  "series": "KOF",
+  "archive": "put in chars\u00b2.rar"
+ },
+ {
+  "id": "mugen-kof-ramon",
+  "name": "RAMON MUGEN",
+  "folder": "KOF_Ramon",
+  "series": "KOF",
+  "archive": "put in chars\u00b2.rar"
+ },
+ {
+  "id": "mugen-kof-ramon-ex",
+  "name": "RAMON EX MUGEN",
+  "folder": "KOF_Ramon EX",
+  "series": "KOF",
+  "archive": "put in chars\u00b2.rar"
+ },
+ {
+  "id": "mugen-kof-rugal",
+  "name": "RUGAL MUGEN",
+  "folder": "KOF_Rugal",
+  "series": "KOF",
+  "archive": "put in chars\u00b2.rar"
+ },
+ {
+  "id": "mugen-kof-rugal-mech",
+  "name": "RUGAL MECH MUGEN",
+  "folder": "KOF_Rugal-Mech",
+  "series": "KOF",
+  "archive": "put in chars\u00b2.rar"
+ },
+ {
+  "id": "mugen-kof-rugal-omega",
+  "name": "RUGAL OMEGA MUGEN",
+  "folder": "KOF_Rugal-Omega",
+  "series": "KOF",
+  "archive": "put in chars\u00b2.rar"
+ },
+ {
+  "id": "mugen-kof-rugal-orochi",
+  "name": "RUGAL OROCHI MUGEN",
+  "folder": "KOF_Rugal-Orochi",
+  "series": "KOF",
+  "archive": "put in chars\u00b2.rar"
+ },
+ {
+  "id": "mugen-kof-rugal-shin",
+  "name": "RUGAL SHIN MUGEN",
+  "folder": "KOF_Rugal-Shin",
+  "series": "KOF",
+  "archive": "put in chars\u00b2.rar"
+ },
+ {
+  "id": "mugen-kof-seth",
+  "name": "SETH MUGEN",
+  "folder": "KOF_Seth",
+  "series": "KOF",
+  "archive": "put in chars\u00b2.rar"
+ },
+ {
+  "id": "mugen-kof-shen",
+  "name": "SHEN MUGEN",
+  "folder": "KOF_Shen",
+  "series": "KOF",
+  "archive": "put in chars\u00b2.rar"
+ },
+ {
+  "id": "mugen-kof-shermie-orochi",
+  "name": "SHERMIE OROCHI MUGEN",
+  "folder": "KOF_Shermie-Orochi",
+  "series": "KOF",
+  "archive": "put in chars\u00b2.rar"
+ },
+ {
+  "id": "mugen-kof-shingo-2",
+  "name": "SHINGO 2 MUGEN",
+  "folder": "KOF_Shingo 2",
+  "series": "KOF",
+  "archive": "put in chars\u00b2.rar"
+ },
+ {
+  "id": "mugen-kof-shingo-momoko",
+  "name": "SHINGO MOMOKO MUGEN",
+  "folder": "KOF_Shingo Momoko",
+  "series": "KOF",
+  "archive": "put in chars\u00b2.rar"
+ },
+ {
+  "id": "mugen-kof-takuma-ex",
+  "name": "TAKUMA EX MUGEN",
+  "folder": "KOF_Takuma EX",
+  "series": "KOF",
+  "archive": "put in chars\u00b2.rar"
+ },
+ {
+  "id": "mugen-kof-terry-ex",
+  "name": "TERRY EX MUGEN",
+  "folder": "KOF_Terry EX",
+  "series": "KOF",
+  "archive": "put in chars\u00b2.rar"
+ },
+ {
+  "id": "mugen-kof-todo-dark",
+  "name": "TODO DARK MUGEN",
+  "folder": "KOF_Todo-Dark",
+  "series": "KOF",
+  "archive": "put in chars\u00b2.rar"
+ },
+ {
+  "id": "mugen-kof-tung-fue-rue",
+  "name": "TUNG FUE RUE MUGEN",
+  "folder": "KOF_Tung Fue Rue",
+  "series": "KOF",
+  "archive": "put in chars\u00b2.rar"
+ },
+ {
+  "id": "mugen-kof-whip",
+  "name": "WHIP MUGEN",
+  "folder": "KOF_Whip",
+  "series": "KOF",
+  "archive": "put in chars\u00b2.rar"
+ },
+ {
+  "id": "mugen-kof-white",
+  "name": "WHITE MUGEN",
+  "folder": "KOF_White",
+  "series": "KOF",
+  "archive": "put in chars\u00b2.rar"
+ },
+ {
+  "id": "mugen-kof-yamazaki-ex",
+  "name": "YAMAZAKI EX MUGEN",
+  "folder": "KOF_Yamazaki EX",
+  "series": "KOF",
+  "archive": "put in chars\u00b2.rar"
+ },
+ {
+  "id": "mugen-kof-yashiro-ex",
+  "name": "YASHIRO EX MUGEN",
+  "folder": "KOF_Yashiro EX",
+  "series": "KOF",
+  "archive": "put in chars\u00b2.rar"
+ },
+ {
+  "id": "mugen-kof-yashiro-orochi",
+  "name": "YASHIRO OROCHI MUGEN",
+  "folder": "KOF_Yashiro-Orochi",
+  "series": "KOF",
+  "archive": "put in chars\u00b2.rar"
+ },
+ {
+  "id": "mugen-kof-zero",
+  "name": "ZERO MUGEN",
+  "folder": "KOF_Zero",
+  "series": "KOF",
+  "archive": "put in chars\u00b2.rar"
+ },
+ {
+  "id": "mugen-kof-zero-2",
+  "name": "ZERO 2 MUGEN",
+  "folder": "KOF_Zero 2",
+  "series": "KOF",
+  "archive": "put in chars\u00b2.rar"
+ },
+ {
+  "id": "mugen-kof-zero-ex",
+  "name": "ZERO EX MUGEN",
+  "folder": "KOF_Zero EX",
+  "series": "KOF",
+  "archive": "put in chars\u00b2.rar"
+ },
+ {
+  "id": "mugen-kof-zero-ultimate",
+  "name": "ZERO ULTIMATE MUGEN",
+  "folder": "KOF_Zero-Ultimate",
+  "series": "KOF",
+  "archive": "put in chars\u00b2.rar"
+ },
+ {
+  "id": "mugen-lb-akari",
+  "name": "AKARI MUGEN",
+  "folder": "LB_Akari",
+  "series": "LB",
+  "archive": "put in chars\u00b2.rar"
+ },
+ {
+  "id": "mugen-lb-amano",
+  "name": "AMANO MUGEN",
+  "folder": "LB_Amano",
+  "series": "LB",
+  "archive": "put in chars\u00b2.rar"
+ },
+ {
+  "id": "mugen-lb-juzo",
+  "name": "JUZO MUGEN",
+  "folder": "LB_Juzo",
+  "series": "LB",
+  "archive": "put in chars\u00b2.rar"
+ },
+ {
+  "id": "mugen-lb-juzo-ex",
+  "name": "JUZO EX MUGEN",
+  "folder": "LB_Juzo EX",
+  "series": "LB",
+  "archive": "put in chars\u00b2.rar"
+ },
+ {
+  "id": "mugen-lb-kaede-2",
+  "name": "KAEDE 2 MUGEN",
+  "folder": "LB_Kaede 2",
+  "series": "LB",
+  "archive": "put in chars\u00b2.rar"
+ },
+ {
+  "id": "mugen-lb-kaede-ex",
+  "name": "KAEDE EX MUGEN",
+  "folder": "LB_Kaede EX",
+  "series": "LB",
+  "archive": "put in chars\u00b2.rar"
+ },
+ {
+  "id": "mugen-lb-kaede-awakened",
+  "name": "KAEDE AWAKENED MUGEN",
+  "folder": "LB_Kaede-Awakened",
+  "series": "LB",
+  "archive": "put in chars\u00b2.rar"
+ },
+ {
+  "id": "mugen-lb-kagami",
+  "name": "KAGAMI MUGEN",
+  "folder": "LB_Kagami",
+  "series": "LB",
+  "archive": "put in chars\u00b2.rar"
+ },
+ {
+  "id": "mugen-lb-kojiroh",
+  "name": "KOJIROH MUGEN",
+  "folder": "LB_Kojiroh",
+  "series": "LB",
+  "archive": "put in chars\u00b2.rar"
+ },
+ {
+  "id": "mugen-lb-kouryu",
+  "name": "KOURYU MUGEN",
+  "folder": "LB_Kouryu",
+  "series": "LB",
+  "archive": "put in chars\u00b2.rar"
+ },
+ {
+  "id": "mugen-lb-lee",
+  "name": "LEE MUGEN",
+  "folder": "LB_Lee",
+  "series": "LB",
+  "archive": "put in chars\u00b2.rar"
+ },
+ {
+  "id": "mugen-lb-lee-dark",
+  "name": "LEE DARK MUGEN",
+  "folder": "LB_Lee-Dark",
+  "series": "LB",
+  "archive": "put in chars\u00b2.rar"
+ },
+ {
+  "id": "mugen-lb-moriya-ex",
+  "name": "MORIYA EX MUGEN",
+  "folder": "LB_Moriya EX",
+  "series": "LB",
+  "archive": "put in chars\u00b2.rar"
+ },
+ {
+  "id": "mugen-lb-musashi",
+  "name": "MUSASHI MUGEN",
+  "folder": "LB_Musashi",
+  "series": "LB",
+  "archive": "put in chars\u00b2.rar"
+ },
+ {
+  "id": "mugen-lb-okina",
+  "name": "OKINA MUGEN",
+  "folder": "LB_Okina",
+  "series": "LB",
+  "archive": "put in chars\u00b2.rar"
+ },
+ {
+  "id": "mugen-lb-setsuna",
+  "name": "SETSUNA MUGEN",
+  "folder": "LB_Setsuna",
+  "series": "LB",
+  "archive": "put in chars\u00b2.rar"
+ },
+ {
+  "id": "mugen-lb-shigen",
+  "name": "SHIGEN MUGEN",
+  "folder": "LB_Shigen",
+  "series": "LB",
+  "archive": "put in chars\u00b2.rar"
+ },
+ {
+  "id": "mugen-lb-shikyoh",
+  "name": "SHIKYOH MUGEN",
+  "folder": "LB_Shikyoh",
+  "series": "LB",
+  "archive": "put in chars\u00b2.rar"
+ },
+ {
+  "id": "mugen-lb-washizuka-ex",
+  "name": "WASHIZUKA EX MUGEN",
+  "folder": "LB_Washizuka EX",
+  "series": "LB",
+  "archive": "put in chars\u00b2.rar"
+ },
+ {
+  "id": "mugen-lb-zantetsu",
+  "name": "ZANTETSU MUGEN",
+  "folder": "LB_Zantetsu",
+  "series": "LB",
+  "archive": "put in chars\u00b2.rar"
+ },
+ {
+  "id": "mugen-mb-akaitsuki",
+  "name": "AKAITSUKI MUGEN",
+  "folder": "MB_Akaitsuki",
+  "series": "MB",
+  "archive": "put in chars\u00b2.rar"
+ },
+ {
+  "id": "mugen-mb-akiha",
+  "name": "AKIHA MUGEN",
+  "folder": "MB_Akiha",
+  "series": "MB",
+  "archive": "put in chars\u00b2.rar"
+ },
+ {
+  "id": "mugen-mb-chaos",
+  "name": "CHAOS MUGEN",
+  "folder": "MB_Chaos",
+  "series": "MB",
+  "archive": "put in chars\u00b2.rar"
+ },
+ {
+  "id": "mugen-mb-ciel",
+  "name": "CIEL MUGEN",
+  "folder": "MB_Ciel",
+  "series": "MB",
+  "archive": "put in chars\u00b2.rar"
+ },
+ {
+  "id": "mugen-mb-eleicia",
+  "name": "ELEICIA MUGEN",
+  "folder": "MB_Eleicia",
+  "series": "MB",
+  "archive": "put in chars\u00b2.rar"
+ },
+ {
+  "id": "mugen-mb-hisui",
+  "name": "HISUI MUGEN",
+  "folder": "MB_Hisui",
+  "series": "MB",
+  "archive": "put in chars\u00b2.rar"
+ },
+ {
+  "id": "mugen-mb-hisui-kohaku",
+  "name": "HISUI & KOHAKU MUGEN",
+  "folder": "MB_Hisui & Kohaku",
+  "series": "MB",
+  "archive": "put in chars\u00b2.rar"
+ },
+ {
+  "id": "mugen-mb-kishima",
+  "name": "KISHIMA MUGEN",
+  "folder": "MB_Kishima",
+  "series": "MB",
+  "archive": "put in chars\u00b2.rar"
+ },
+ {
+  "id": "mugen-mb-kohaku",
+  "name": "KOHAKU MUGEN",
+  "folder": "MB_Kohaku",
+  "series": "MB",
+  "archive": "put in chars\u00b2.rar"
+ },
+ {
+  "id": "mugen-mb-lady-aozaki",
+  "name": "LADY AOZAKI MUGEN",
+  "folder": "MB_Lady Aozaki",
+  "series": "MB",
+  "archive": "put in chars\u00b2.rar"
+ },
+ {
+  "id": "mugen-mb-len",
+  "name": "LEN MUGEN",
+  "folder": "MB_Len",
+  "series": "MB",
+  "archive": "put in chars\u00b2.rar"
+ },
+ {
+  "id": "mugen-mb-len-dark",
+  "name": "LEN DARK MUGEN",
+  "folder": "MB_Len-Dark",
+  "series": "MB",
+  "archive": "put in chars\u00b2.rar"
+ },
+ {
+  "id": "mugen-mb-miyako",
+  "name": "MIYAKO MUGEN",
+  "folder": "MB_Miyako",
+  "series": "MB",
+  "archive": "put in chars\u00b2.rar"
+ },
+ {
+  "id": "mugen-mb-neco-arc",
+  "name": "NECO ARC MUGEN",
+  "folder": "MB_Neco-Arc",
+  "series": "MB",
+  "archive": "put in chars\u00b2.rar"
+ },
+ {
+  "id": "mugen-mb-neco-arc-chaos",
+  "name": "NECO ARC CHAOS MUGEN",
+  "folder": "MB_Neco-Arc Chaos",
+  "series": "MB",
+  "archive": "put in chars\u00b2.rar"
+ },
+ {
+  "id": "mugen-mb-satsuki",
+  "name": "SATSUKI MUGEN",
+  "folder": "MB_Satsuki",
+  "series": "MB",
+  "archive": "put in chars\u00b2.rar"
+ },
+ {
+  "id": "mugen-mb-shiki-tohno",
+  "name": "SHIKI TOHNO MUGEN",
+  "folder": "MB_Shiki Tohno",
+  "series": "MB",
+  "archive": "put in chars\u00b2.rar"
+ },
+ {
+  "id": "mugen-mb-sion-atlasia",
+  "name": "SION ATLASIA MUGEN",
+  "folder": "MB_Sion Atlasia",
+  "series": "MB",
+  "archive": "put in chars\u00b2.rar"
+ },
+ {
+  "id": "mugen-mb-sion-tatari",
+  "name": "SION TATARI MUGEN",
+  "folder": "MB_Sion Tatari",
+  "series": "MB",
+  "archive": "put in chars\u00b2.rar"
+ },
+ {
+  "id": "mugen-mb-tohno-nanaya",
+  "name": "TOHNO & NANAYA MUGEN",
+  "folder": "MB_Tohno & Nanaya",
+  "series": "MB",
+  "archive": "put in chars\u00b2.rar"
+ },
+ {
+  "id": "mugen-mb-warakia",
+  "name": "WARAKIA MUGEN",
+  "folder": "MB_Warakia",
+  "series": "MB",
+  "archive": "put in chars\u00b2.rar"
+ },
+ {
+  "id": "mugen-mb-warcueid",
+  "name": "WARCUEID MUGEN",
+  "folder": "MB_Warcueid",
+  "series": "MB",
+  "archive": "put in chars\u00b2.rar"
+ },
+ {
+  "id": "mugen-mk2d-kano",
+  "name": "KANO MUGEN",
+  "folder": "MK2D_Kano",
+  "series": "MK2D",
+  "archive": "put in chars\u00b2.rar"
+ },
+ {
+  "id": "mugen-mk2d-scorpion",
+  "name": "SCORPION MUGEN",
+  "folder": "MK2D_Scorpion",
+  "series": "MK2D",
+  "archive": "put in chars\u00b2.rar"
+ },
+ {
+  "id": "mugen-mk2d-shang-tsung",
+  "name": "SHANG TSUNG MUGEN",
+  "folder": "MK2D_Shang Tsung",
+  "series": "MK2D",
+  "archive": "put in chars\u00b2.rar"
+ },
+ {
+  "id": "mugen-mk2d-subzero",
+  "name": "SUBZERO MUGEN",
+  "folder": "MK2D_Subzero",
+  "series": "MK2D",
+  "archive": "put in chars\u00b2.rar"
+ },
+ {
+  "id": "mugen-motw-gato",
+  "name": "MOTW GATO MUGEN",
+  "folder": "MOTW_Gato",
+  "series": "MOTW",
+  "archive": "put in chars\u00b2.rar"
+ },
+ {
+  "id": "mugen-motw-grant",
+  "name": "GRANT MUGEN",
+  "folder": "MOTW_Grant",
+  "series": "MOTW",
+  "archive": "put in chars\u00b2.rar"
+ },
+ {
+  "id": "mugen-motw-grant-ex",
+  "name": "GRANT EX MUGEN",
+  "folder": "MOTW_Grant EX",
+  "series": "MOTW",
+  "archive": "put in chars\u00b2.rar"
+ },
+ {
+  "id": "mugen-motw-griffon",
+  "name": "MOTW GRIFFON MUGEN",
+  "folder": "MOTW_Griffon",
+  "series": "MOTW",
+  "archive": "put in chars\u00b2.rar"
+ },
+ {
+  "id": "mugen-motw-hokutomaru",
+  "name": "HOKUTOMARU MUGEN",
+  "folder": "MOTW_Hokutomaru",
+  "series": "MOTW",
+  "archive": "put in chars\u00b2.rar"
+ },
+ {
+  "id": "mugen-motw-kain",
+  "name": "KAIN MUGEN",
+  "folder": "MOTW_Kain",
+  "series": "MOTW",
+  "archive": "put in chars\u00b2.rar"
+ },
+ {
+  "id": "mugen-motw-kain-2",
+  "name": "KAIN 2 MUGEN",
+  "folder": "MOTW_Kain 2",
+  "series": "MOTW",
+  "archive": "put in chars\u00b2.rar"
+ },
+ {
+  "id": "mugen-motw-kevin",
+  "name": "KEVIN MUGEN",
+  "folder": "MOTW_Kevin",
+  "series": "MOTW",
+  "archive": "put in chars\u00b2.rar"
+ },
+ {
+  "id": "mugen-motw-kim-dong-hwan",
+  "name": "KIM DONG HWAN MUGEN",
+  "folder": "MOTW_Kim Dong Hwan",
+  "series": "MOTW",
+  "archive": "put in chars\u00b2.rar"
+ },
+ {
+  "id": "mugen-motw-kim-jae-hoon",
+  "name": "KIM JAE HOON MUGEN",
+  "folder": "MOTW_Kim Jae Hoon",
+  "series": "MOTW",
+  "archive": "put in chars\u00b2.rar"
+ },
+ {
+  "id": "mugen-motw-marco",
+  "name": "MARCO MUGEN",
+  "folder": "MOTW_Marco",
+  "series": "MOTW",
+  "archive": "put in chars\u00b2.rar"
+ },
+ {
+  "id": "mugen-motw-rock",
+  "name": "ROCK MUGEN",
+  "folder": "MOTW_Rock",
+  "series": "MOTW",
+  "archive": "put in chars\u00b2.rar"
+ },
+ {
+  "id": "mugen-motw-terry",
+  "name": "MOTW TERRY MUGEN",
+  "folder": "MOTW_Terry",
+  "series": "MOTW",
+  "archive": "put in chars\u00b2.rar"
+ },
+ {
+  "id": "mugen-mvc-akuma",
+  "name": "AKUMA MUGEN",
+  "folder": "MVC_Akuma",
+  "series": "MVC",
+  "archive": "put in chars\u00b2.rar"
+ },
+ {
+  "id": "mugen-mvc-akuma-ex",
+  "name": "AKUMA EX MUGEN",
+  "folder": "MVC_Akuma EX",
+  "series": "MVC",
+  "archive": "put in chars\u00b2.rar"
+ },
+ {
+  "id": "mugen-mvc-akuma-cyber-2",
+  "name": "AKUMA CYBER 2 MUGEN",
+  "folder": "MVC_Akuma-Cyber 2",
+  "series": "MVC",
+  "archive": "put in chars\u00b2.rar"
+ },
+ {
+  "id": "mugen-mvc-akuma-ogre",
+  "name": "AKUMA OGRE MUGEN",
+  "folder": "MVC_Akuma-Ogre",
+  "series": "MVC",
+  "archive": "put in chars\u00b2.rar"
+ },
+ {
+  "id": "mugen-mvc-akuma-shin",
+  "name": "AKUMA SHIN MUGEN",
+  "folder": "MVC_Akuma-Shin",
+  "series": "MVC",
+  "archive": "put in chars\u00b2.rar"
+ },
+ {
+  "id": "mugen-mvc-akuma-shin-ex",
+  "name": "AKUMA SHIN EX MUGEN",
+  "folder": "MVC_Akuma-Shin EX",
+  "series": "MVC",
+  "archive": "put in chars\u00b2.rar"
+ },
+ {
+  "id": "mugen-mvc-amingo",
+  "name": "AMINGO MUGEN",
+  "folder": "MVC_Amingo",
+  "series": "MVC",
+  "archive": "put in chars\u00b2.rar"
+ },
+ {
+  "id": "mugen-mvc-anakaris",
+  "name": "MVC ANAKARIS MUGEN",
+  "folder": "MVC_Anakaris",
+  "series": "MVC",
+  "archive": "put in chars\u00b2.rar"
+ },
+ {
+  "id": "mugen-mvc-anita",
+  "name": "ANITA MUGEN",
+  "folder": "MVC_Anita",
+  "series": "MVC",
+  "archive": "put in chars\u00b2.rar"
+ },
+ {
+  "id": "mugen-mvc-arthur",
+  "name": "ARTHUR MUGEN",
+  "folder": "MVC_Arthur",
+  "series": "MVC",
+  "archive": "put in chars\u00b2.rar"
+ },
+ {
+  "id": "mugen-mvc-b-b-hood",
+  "name": "B.B. HOOD MUGEN",
+  "folder": "MVC_B.B. Hood",
+  "series": "MVC",
+  "archive": "put in chars\u00b2.rar"
+ },
+ {
+  "id": "mugen-mvc-banshee",
+  "name": "BANSHEE MUGEN",
+  "folder": "MVC_Banshee",
+  "series": "MVC",
+  "archive": "put in chars\u00b2.rar"
+ },
+ {
+  "id": "mugen-mvc-bass",
+  "name": "BASS MUGEN",
+  "folder": "MVC_Bass",
+  "series": "MVC",
+  "archive": "put in chars\u00b2.rar"
+ },
+ {
+  "id": "mugen-mvc-beast",
+  "name": "BEAST MUGEN",
+  "folder": "MVC_Beast",
+  "series": "MVC",
+  "archive": "put in chars\u00b2.rar"
+ },
+ {
+  "id": "mugen-mvc-beast-2",
+  "name": "BEAST 2 MUGEN",
+  "folder": "MVC_Beast 2",
+  "series": "MVC",
+  "archive": "put in chars\u00b2.rar"
+ },
+ {
+  "id": "mugen-mvc-bishop",
+  "name": "BISHOP MUGEN",
+  "folder": "MVC_Bishop",
+  "series": "MVC",
+  "archive": "put in chars\u00b2.rar"
+ },
+ {
+  "id": "mugen-mvc-blackheart",
+  "name": "BLACKHEART MUGEN",
+  "folder": "MVC_Blackheart",
+  "series": "MVC",
+  "archive": "put in chars\u00b2.rar"
+ },
+ {
+  "id": "mugen-mvc-blanka",
+  "name": "BLANKA MUGEN",
+  "folder": "MVC_Blanka",
+  "series": "MVC",
+  "archive": "put in chars\u00b2.rar"
+ },
+ {
+  "id": "mugen-mvc-cable",
+  "name": "CABLE MUGEN",
+  "folder": "MVC_Cable",
+  "series": "MVC",
+  "archive": "put in chars\u00b2.rar"
+ },
+ {
+  "id": "mugen-mvc-cammy-mech",
+  "name": "CAMMY MECH MUGEN",
+  "folder": "MVC_Cammy-Mech",
+  "series": "MVC",
+  "archive": "put in chars\u00b2.rar"
+ },
+ {
+  "id": "mugen-mvc-cammy2",
+  "name": "CAMMY2 MUGEN",
+  "folder": "MVC_Cammy2",
+  "series": "MVC",
+  "archive": "put in chars\u00b2.rar"
+ },
+ {
+  "id": "mugen-mvc-capt-america",
+  "name": "CAPT AMERICA MUGEN",
+  "folder": "MVC_Capt America",
+  "series": "MVC",
+  "archive": "put in chars\u00b2.rar"
+ },
+ {
+  "id": "mugen-mvc-capt-america-ex",
+  "name": "CAPT AMERICA EX MUGEN",
+  "folder": "MVC_Capt America EX",
+  "series": "MVC",
+  "archive": "put in chars\u00b2.rar"
+ },
+ {
+  "id": "mugen-mvc-capt-commando",
+  "name": "CAPT COMMANDO MUGEN",
+  "folder": "MVC_Capt Commando",
+  "series": "MVC",
+  "archive": "put in chars\u00b2.rar"
+ },
+ {
+  "id": "mugen-mvc-capt-marvel",
+  "name": "CAPT. MARVEL MUGEN",
+  "folder": "MVC_Capt. Marvel",
+  "series": "MVC",
+  "archive": "put in chars\u00b2.rar"
+ },
+ {
+  "id": "mugen-mvc-charlie-2",
+  "name": "CHARLIE 2 MUGEN",
+  "folder": "MVC_Charlie 2",
+  "series": "MVC",
+  "archive": "put in chars\u00b2.rar"
+ },
+ {
+  "id": "mugen-mvc-chunli",
+  "name": "CHUNLI MUGEN",
+  "folder": "MVC_Chunli",
+  "series": "MVC",
+  "archive": "put in chars\u00b2.rar"
+ },
+ {
+  "id": "mugen-mvc-chunli-chaos",
+  "name": "CHUNLI CHAOS MUGEN",
+  "folder": "MVC_Chunli-Chaos",
+  "series": "MVC",
+  "archive": "put in chars\u00b2.rar"
+ },
+ {
+  "id": "mugen-mvc-chunli-dark",
+  "name": "CHUNLI DARK MUGEN",
+  "folder": "MVC_Chunli-Dark",
+  "series": "MVC",
+  "archive": "put in chars\u00b2.rar"
+ },
+ {
+  "id": "mugen-mvc-chunli-shadow",
+  "name": "CHUNLI SHADOW MUGEN",
+  "folder": "MVC_Chunli-Shadow",
+  "series": "MVC",
+  "archive": "put in chars\u00b2.rar"
+ },
+ {
+  "id": "mugen-mvc-cody",
+  "name": "CODY MUGEN",
+  "folder": "MVC_Cody",
+  "series": "MVC",
+  "archive": "put in chars\u00b2.rar"
+ },
+ {
+  "id": "mugen-mvc-colossus",
+  "name": "COLOSSUS MUGEN",
+  "folder": "MVC_Colossus",
+  "series": "MVC",
+  "archive": "put in chars\u00b2.rar"
+ },
+ {
+  "id": "mugen-mvc-crystal",
+  "name": "CRYSTAL MUGEN",
+  "folder": "MVC_Crystal",
+  "series": "MVC",
+  "archive": "put in chars\u00b2.rar"
+ },
+ {
+  "id": "mugen-mvc-cutman",
+  "name": "CUTMAN MUGEN",
+  "folder": "MVC_Cutman",
+  "series": "MVC",
+  "archive": "put in chars\u00b2.rar"
+ },
+ {
+  "id": "mugen-mvc-cyclops",
+  "name": "CYCLOPS MUGEN",
+  "folder": "MVC_Cyclops",
+  "series": "MVC",
+  "archive": "put in chars\u00b2.rar"
+ },
+ {
+  "id": "mugen-mvc-cyclops-ex",
+  "name": "CYCLOPS EX MUGEN",
+  "folder": "MVC_Cyclops EX",
+  "series": "MVC",
+  "archive": "put in chars\u00b2.rar"
+ },
+ {
+  "id": "mugen-mvc-dan-evil",
+  "name": "DAN EVIL MUGEN",
+  "folder": "MVC_Dan-Evil",
+  "series": "MVC",
+  "archive": "put in chars\u00b2.rar"
+ },
+ {
+  "id": "mugen-mvc-deadpool",
+  "name": "DEADPOOL MUGEN",
+  "folder": "MVC_Deadpool",
+  "series": "MVC",
+  "archive": "put in chars\u00b2.rar"
+ },
+ {
+  "id": "mugen-mvc-deejay",
+  "name": "DEEJAY MUGEN",
+  "folder": "MVC_Deejay",
+  "series": "MVC",
+  "archive": "put in chars\u00b2.rar"
+ },
+ {
+  "id": "mugen-mvc-dhalsim",
+  "name": "DHALSIM MUGEN",
+  "folder": "MVC_Dhalsim",
+  "series": "MVC",
+  "archive": "put in chars\u00b2.rar"
+ },
+ {
+  "id": "mugen-mvc-dhalsim-ex",
+  "name": "DHALSIM EX MUGEN",
+  "folder": "MVC_Dhalsim EX",
+  "series": "MVC",
+  "archive": "put in chars\u00b2.rar"
+ },
+ {
+  "id": "mugen-mvc-donovan",
+  "name": "MVC DONOVAN MUGEN",
+  "folder": "MVC_Donovan",
+  "series": "MVC",
+  "archive": "put in chars\u00b2.rar"
+ },
+ {
+  "id": "mugen-mvc-dr-doom",
+  "name": "DR. DOOM MUGEN",
+  "folder": "MVC_Dr. Doom",
+  "series": "MVC",
+  "archive": "put in chars\u00b2.rar"
+ },
+ {
+  "id": "mugen-mvc-elecman",
+  "name": "ELECMAN MUGEN",
+  "folder": "MVC_Elecman",
+  "series": "MVC",
+  "archive": "put in chars\u00b2.rar"
+ },
+ {
+  "id": "mugen-mvc-electro",
+  "name": "ELECTRO MUGEN",
+  "folder": "MVC_Electro",
+  "series": "MVC",
+  "archive": "put in chars\u00b2.rar"
+ },
+ {
+  "id": "mugen-mvc-felicia",
+  "name": "MVC FELICIA MUGEN",
+  "folder": "MVC_Felicia",
+  "series": "MVC",
+  "archive": "put in chars\u00b2.rar"
+ },
+ {
+  "id": "mugen-mvc-gambit",
+  "name": "GAMBIT MUGEN",
+  "folder": "MVC_Gambit",
+  "series": "MVC",
+  "archive": "put in chars\u00b2.rar"
+ },
+ {
+  "id": "mugen-mvc-ghost-rider",
+  "name": "GHOST RIDER MUGEN",
+  "folder": "MVC_Ghost Rider",
+  "series": "MVC",
+  "archive": "put in chars\u00b2.rar"
+ },
+ {
+  "id": "mugen-mvc-gladiator",
+  "name": "GLADIATOR MUGEN",
+  "folder": "MVC_Gladiator",
+  "series": "MVC",
+  "archive": "put in chars\u00b2.rar"
+ },
+ {
+  "id": "mugen-mvc-green-goblin",
+  "name": "GREEN GOBLIN MUGEN",
+  "folder": "MVC_Green Goblin",
+  "series": "MVC",
+  "archive": "put in chars\u00b2.rar"
+ },
+ {
+  "id": "mugen-mvc-guile",
+  "name": "GUILE MUGEN",
+  "folder": "MVC_Guile",
+  "series": "MVC",
+  "archive": "put in chars\u00b2.rar"
+ },
+ {
+  "id": "mugen-mvc-guile-2",
+  "name": "GUILE 2 MUGEN",
+  "folder": "MVC_Guile 2",
+  "series": "MVC",
+  "archive": "put in chars\u00b2.rar"
+ },
+ {
+  "id": "mugen-mvc-guile-ex",
+  "name": "GUILE EX MUGEN",
+  "folder": "MVC_Guile EX",
+  "series": "MVC",
+  "archive": "put in chars\u00b2.rar"
+ },
+ {
+  "id": "mugen-mvc-hayato",
+  "name": "HAYATO MUGEN",
+  "folder": "MVC_Hayato",
+  "series": "MVC",
+  "archive": "put in chars\u00b2.rar"
+ },
+ {
+  "id": "mugen-mvc-hayato-ex",
+  "name": "HAYATO EX MUGEN",
+  "folder": "MVC_Hayato EX",
+  "series": "MVC",
+  "archive": "put in chars\u00b2.rar"
+ },
+ {
+  "id": "mugen-mvc-hobgoblin",
+  "name": "HOBGOBLIN MUGEN",
+  "folder": "MVC_Hobgoblin",
+  "series": "MVC",
+  "archive": "put in chars\u00b2.rar"
+ },
+ {
+  "id": "mugen-mvc-huitzil",
+  "name": "MVC HUITZIL MUGEN",
+  "folder": "MVC_Huitzil",
+  "series": "MVC",
+  "archive": "put in chars\u00b2.rar"
+ },
+ {
+  "id": "mugen-mvc-hulk",
+  "name": "HULK MUGEN",
+  "folder": "MVC_Hulk",
+  "series": "MVC",
+  "archive": "put in chars\u00b2.rar"
+ },
+ {
+  "id": "mugen-mvc-hulk-ex",
+  "name": "HULK EX MUGEN",
+  "folder": "MVC_Hulk EX",
+  "series": "MVC",
+  "archive": "put in chars\u00b2.rar"
+ },
+ {
+  "id": "mugen-mvc-hulk-savage",
+  "name": "HULK SAVAGE MUGEN",
+  "folder": "MVC_Hulk-Savage",
+  "series": "MVC",
+  "archive": "put in chars\u00b2.rar"
+ },
+ {
+  "id": "mugen-mvc-hydroman",
+  "name": "HYDROMAN MUGEN",
+  "folder": "MVC_Hydroman",
+  "series": "MVC",
+  "archive": "put in chars\u00b2.rar"
+ },
+ {
+  "id": "mugen-mvc-iceman",
+  "name": "ICEMAN MUGEN",
+  "folder": "MVC_Iceman",
+  "series": "MVC",
+  "archive": "put in chars\u00b2.rar"
+ },
+ {
+  "id": "mugen-mvc-iceman-mm",
+  "name": "ICEMAN MM MUGEN",
+  "folder": "MVC_Iceman MM",
+  "series": "MVC",
+  "archive": "put in chars\u00b2.rar"
+ },
+ {
+  "id": "mugen-mvc-ironman",
+  "name": "IRONMAN MUGEN",
+  "folder": "MVC_Ironman",
+  "series": "MVC",
+  "archive": "put in chars\u00b2.rar"
+ },
+ {
+  "id": "mugen-mvc-ironman-2",
+  "name": "IRONMAN 2 MUGEN",
+  "folder": "MVC_Ironman 2",
+  "series": "MVC",
+  "archive": "put in chars\u00b2.rar"
+ },
+ {
+  "id": "mugen-mvc-jedah",
+  "name": "MVC JEDAH MUGEN",
+  "folder": "MVC_Jedah",
+  "series": "MVC",
+  "archive": "put in chars\u00b2.rar"
+ },
+ {
+  "id": "mugen-mvc-jill",
+  "name": "JILL MUGEN",
+  "folder": "MVC_Jill",
+  "series": "MVC",
+  "archive": "put in chars\u00b2.rar"
+ },
+ {
+  "id": "mugen-mvc-jin",
+  "name": "JIN MUGEN",
+  "folder": "MVC_Jin",
+  "series": "MVC",
+  "archive": "put in chars\u00b2.rar"
+ },
+ {
+  "id": "mugen-mvc-jin-shadow",
+  "name": "JIN SHADOW MUGEN",
+  "folder": "MVC_Jin-Shadow",
+  "series": "MVC",
+  "archive": "put in chars\u00b2.rar"
+ },
+ {
+  "id": "mugen-mvc-juggernaut",
+  "name": "JUGGERNAUT MUGEN",
+  "folder": "MVC_Juggernaut",
+  "series": "MVC",
+  "archive": "put in chars\u00b2.rar"
+ },
+ {
+  "id": "mugen-mvc-juggernaut-3",
+  "name": "JUGGERNAUT 3 MUGEN",
+  "folder": "MVC_Juggernaut 3",
+  "series": "MVC",
+  "archive": "put in chars\u00b2.rar"
+ },
+ {
+  "id": "mugen-mvc-ken",
+  "name": "KEN MUGEN",
+  "folder": "MVC_Ken",
+  "series": "MVC",
+  "archive": "put in chars\u00b2.rar"
+ },
+ {
+  "id": "mugen-mvc-ken-cyber",
+  "name": "KEN CYBER MUGEN",
+  "folder": "MVC_Ken-Cyber",
+  "series": "MVC",
+  "archive": "put in chars\u00b2.rar"
+ },
+ {
+  "id": "mugen-mvc-ken-demon",
+  "name": "KEN DEMON MUGEN",
+  "folder": "MVC_Ken-Demon",
+  "series": "MVC",
+  "archive": "put in chars\u00b2.rar"
+ },
+ {
+  "id": "mugen-mvc-ken-holy",
+  "name": "KEN HOLY MUGEN",
+  "folder": "MVC_Ken-Holy",
+  "series": "MVC",
+  "archive": "put in chars\u00b2.rar"
+ },
+ {
+  "id": "mugen-mvc-ken-shin",
+  "name": "KEN SHIN MUGEN",
+  "folder": "MVC_Ken-Shin",
+  "series": "MVC",
+  "archive": "put in chars\u00b2.rar"
+ },
+ {
+  "id": "mugen-mvc-ken-wild",
+  "name": "KEN WILD MUGEN",
+  "folder": "MVC_Ken-Wild",
+  "series": "MVC",
+  "archive": "put in chars\u00b2.rar"
+ },
+ {
+  "id": "mugen-mvc-kenji",
+  "name": "KENJI MUGEN",
+  "folder": "MVC_Kenji",
+  "series": "MVC",
+  "archive": "put in chars\u00b2.rar"
+ },
+ {
+  "id": "mugen-mvc-leo",
+  "name": "LEO MUGEN",
+  "folder": "MVC_Leo",
+  "series": "MVC",
+  "archive": "put in chars\u00b2.rar"
+ },
+ {
+  "id": "mugen-mvc-m-bison",
+  "name": "M BISON MUGEN",
+  "folder": "MVC_M Bison",
+  "series": "MVC",
+  "archive": "put in chars\u00b2.rar"
+ },
+ {
+  "id": "mugen-mvc-magnetman",
+  "name": "MAGNETMAN MUGEN",
+  "folder": "MVC_Magnetman",
+  "series": "MVC",
+  "archive": "put in chars\u00b2.rar"
+ },
+ {
+  "id": "mugen-mvc-marrow",
+  "name": "MARROW MUGEN",
+  "folder": "MVC_Marrow",
+  "series": "MVC",
+  "archive": "put in chars\u00b2.rar"
+ },
+ {
+  "id": "mugen-mvc-megaman-ex",
+  "name": "MEGAMAN EX MUGEN",
+  "folder": "MVC_Megaman EX",
+  "series": "MVC",
+  "archive": "put in chars\u00b2.rar"
+ },
+ {
+  "id": "mugen-mvc-metalman",
+  "name": "METALMAN MUGEN",
+  "folder": "MVC_Metalman",
+  "series": "MVC",
+  "archive": "put in chars\u00b2.rar"
+ },
+ {
+  "id": "mugen-mvc-mr-fantastic",
+  "name": "MR FANTASTIC MUGEN",
+  "folder": "MVC_Mr Fantastic",
+  "series": "MVC",
+  "archive": "put in chars\u00b2.rar"
+ },
+ {
+  "id": "mugen-mvc-ms-marvel",
+  "name": "MS MARVEL MUGEN",
+  "folder": "MVC_Ms Marvel",
+  "series": "MVC",
+  "archive": "put in chars\u00b2.rar"
+ },
+ {
+  "id": "mugen-mvc-omega-red",
+  "name": "OMEGA RED MUGEN",
+  "folder": "MVC_Omega Red",
+  "series": "MVC",
+  "archive": "put in chars\u00b2.rar"
+ },
+ {
+  "id": "mugen-mvc-onslaught-symbiote",
+  "name": "ONSLAUGHT SYMBIOTE MUGEN",
+  "folder": "MVC_Onslaught-Symbiote",
+  "series": "MVC",
+  "archive": "put in chars\u00b2.rar"
+ },
+ {
+  "id": "mugen-mvc-poison",
+  "name": "POISON MUGEN",
+  "folder": "MVC_Poison",
+  "series": "MVC",
+  "archive": "put in chars\u00b2.rar"
+ },
+ {
+  "id": "mugen-mvc-protoman",
+  "name": "PROTOMAN MUGEN",
+  "folder": "MVC_Protoman",
+  "series": "MVC",
+  "archive": "put in chars\u00b2.rar"
+ },
+ {
+  "id": "mugen-mvc-psylocke",
+  "name": "PSYLOCKE MUGEN",
+  "folder": "MVC_Psylocke",
+  "series": "MVC",
+  "archive": "put in chars\u00b2.rar"
+ },
+ {
+  "id": "mugen-mvc-rogue",
+  "name": "ROGUE MUGEN",
+  "folder": "MVC_Rogue",
+  "series": "MVC",
+  "archive": "put in chars\u00b2.rar"
+ },
+ {
+  "id": "mugen-mvc-rolento",
+  "name": "ROLENTO MUGEN",
+  "folder": "MVC_Rolento",
+  "series": "MVC",
+  "archive": "put in chars\u00b2.rar"
+ },
+ {
+  "id": "mugen-mvc-rose",
+  "name": "ROSE MUGEN",
+  "folder": "MVC_Rose",
+  "series": "MVC",
+  "archive": "put in chars\u00b2.rar"
+ },
+ {
+  "id": "mugen-mvc-ruby-heart",
+  "name": "RUBY HEART MUGEN",
+  "folder": "MVC_Ruby Heart",
+  "series": "MVC",
+  "archive": "put in chars\u00b2.rar"
+ },
+ {
+  "id": "mugen-mvc-ryu-ken",
+  "name": "RYU & KEN MUGEN",
+  "folder": "MVC_Ryu & Ken",
+  "series": "MVC",
+  "archive": "put in chars\u00b2.rar"
+ },
+ {
+  "id": "mugen-mvc-ryu-2",
+  "name": "RYU 2 MUGEN",
+  "folder": "MVC_Ryu 2",
+  "series": "MVC",
+  "archive": "put in chars\u00b2.rar"
+ },
+ {
+  "id": "mugen-mvc-ryu-demon",
+  "name": "RYU DEMON MUGEN",
+  "folder": "MVC_Ryu-Demon",
+  "series": "MVC",
+  "archive": "put in chars\u00b2.rar"
+ },
+ {
+  "id": "mugen-mvc-ryu-evil",
+  "name": "RYU EVIL MUGEN",
+  "folder": "MVC_Ryu-Evil",
+  "series": "MVC",
+  "archive": "put in chars\u00b2.rar"
+ },
+ {
+  "id": "mugen-mvc-ryu-evil-ex",
+  "name": "RYU EVIL EX MUGEN",
+  "folder": "MVC_Ryu-Evil EX",
+  "series": "MVC",
+  "archive": "put in chars\u00b2.rar"
+ },
+ {
+  "id": "mugen-mvc-sabretooth",
+  "name": "SABRETOOTH MUGEN",
+  "folder": "MVC_Sabretooth",
+  "series": "MVC",
+  "archive": "put in chars\u00b2.rar"
+ },
+ {
+  "id": "mugen-mvc-sagat",
+  "name": "SAGAT MUGEN",
+  "folder": "MVC_Sagat",
+  "series": "MVC",
+  "archive": "put in chars\u00b2.rar"
+ },
+ {
+  "id": "mugen-mvc-sagat-dark",
+  "name": "SAGAT DARK MUGEN",
+  "folder": "MVC_Sagat-Dark",
+  "series": "MVC",
+  "archive": "put in chars\u00b2.rar"
+ },
+ {
+  "id": "mugen-mvc-sagat-mech-1",
+  "name": "SAGAT MECH 1 MUGEN",
+  "folder": "MVC_Sagat-Mech 1",
+  "series": "MVC",
+  "archive": "put in chars\u00b2.rar"
+ },
+ {
+  "id": "mugen-mvc-sagat-mech-2",
+  "name": "SAGAT MECH 2 MUGEN",
+  "folder": "MVC_Sagat-Mech 2",
+  "series": "MVC",
+  "archive": "put in chars\u00b2.rar"
+ },
+ {
+  "id": "mugen-mvc-sakura",
+  "name": "SAKURA MUGEN",
+  "folder": "MVC_Sakura",
+  "series": "MVC",
+  "archive": "put in chars\u00b2.rar"
+ },
+ {
+  "id": "mugen-mvc-sakura-ex",
+  "name": "SAKURA EX MUGEN",
+  "folder": "MVC_Sakura EX",
+  "series": "MVC",
+  "archive": "put in chars\u00b2.rar"
+ },
+ {
+  "id": "mugen-mvc-sakura-dark",
+  "name": "SAKURA DARK MUGEN",
+  "folder": "MVC_Sakura-Dark",
+  "series": "MVC",
+  "archive": "put in chars\u00b2.rar"
+ },
+ {
+  "id": "mugen-mvc-sandman",
+  "name": "SANDMAN MUGEN",
+  "folder": "MVC_Sandman",
+  "series": "MVC",
+  "archive": "put in chars\u00b2.rar"
+ },
+ {
+  "id": "mugen-mvc-scorpion",
+  "name": "MVC SCORPION MUGEN",
+  "folder": "MVC_Scorpion",
+  "series": "MVC",
+  "archive": "put in chars\u00b2.rar"
+ },
+ {
+  "id": "mugen-mvc-sean",
+  "name": "SEAN MUGEN",
+  "folder": "MVC_Sean",
+  "series": "MVC",
+  "archive": "put in chars\u00b2.rar"
+ },
+ {
+  "id": "mugen-mvc-sentinel",
+  "name": "SENTINEL MUGEN",
+  "folder": "MVC_Sentinel",
+  "series": "MVC",
+  "archive": "put in chars\u00b2.rar"
+ },
+ {
+  "id": "mugen-mvc-sentinel-ex",
+  "name": "SENTINEL EX MUGEN",
+  "folder": "MVC_Sentinel EX",
+  "series": "MVC",
+  "archive": "put in chars\u00b2.rar"
+ },
+ {
+  "id": "mugen-mvc-servbot-ex",
+  "name": "SERVBOT EX MUGEN",
+  "folder": "MVC_Servbot EX",
+  "series": "MVC",
+  "archive": "put in chars\u00b2.rar"
+ },
+ {
+  "id": "mugen-mvc-shuma",
+  "name": "SHUMA MUGEN",
+  "folder": "MVC_Shuma",
+  "series": "MVC",
+  "archive": "put in chars\u00b2.rar"
+ },
+ {
+  "id": "mugen-mvc-shuma-ex",
+  "name": "SHUMA EX MUGEN",
+  "folder": "MVC_Shuma EX",
+  "series": "MVC",
+  "archive": "put in chars\u00b2.rar"
+ },
+ {
+  "id": "mugen-mvc-silver-samurai",
+  "name": "SILVER SAMURAI MUGEN",
+  "folder": "MVC_Silver Samurai",
+  "series": "MVC",
+  "archive": "put in chars\u00b2.rar"
+ },
+ {
+  "id": "mugen-mvc-sniper-joe",
+  "name": "SNIPER JOE MUGEN",
+  "folder": "MVC_Sniper Joe",
+  "series": "MVC",
+  "archive": "put in chars\u00b2.rar"
+ },
+ {
+  "id": "mugen-mvc-sonson",
+  "name": "SONSON MUGEN",
+  "folder": "MVC_Sonson",
+  "series": "MVC",
+  "archive": "put in chars\u00b2.rar"
+ },
+ {
+  "id": "mugen-mvc-sonson-ex",
+  "name": "SONSON EX MUGEN",
+  "folder": "MVC_Sonson EX",
+  "series": "MVC",
+  "archive": "put in chars\u00b2.rar"
+ },
+ {
+  "id": "mugen-mvc-spiderman",
+  "name": "SPIDERMAN MUGEN",
+  "folder": "MVC_Spiderman",
+  "series": "MVC",
+  "archive": "put in chars\u00b2.rar"
+ },
+ {
+  "id": "mugen-mvc-spiderman-2099",
+  "name": "SPIDERMAN 2099 MUGEN",
+  "folder": "MVC_Spiderman 2099",
+  "series": "MVC",
+  "archive": "put in chars\u00b2.rar"
+ },
+ {
+  "id": "mugen-mvc-spiderman-ex",
+  "name": "SPIDERMAN EX MUGEN",
+  "folder": "MVC_Spiderman EX",
+  "series": "MVC",
+  "archive": "put in chars\u00b2.rar"
+ },
+ {
+  "id": "mugen-mvc-spiral",
+  "name": "SPIRAL MUGEN",
+  "folder": "MVC_Spiral",
+  "series": "MVC",
+  "archive": "put in chars\u00b2.rar"
+ },
+ {
+  "id": "mugen-mvc-spiral-ex",
+  "name": "SPIRAL EX MUGEN",
+  "folder": "MVC_Spiral EX",
+  "series": "MVC",
+  "archive": "put in chars\u00b2.rar"
+ },
+ {
+  "id": "mugen-mvc-storm-ex",
+  "name": "STORM EX MUGEN",
+  "folder": "MVC_Storm EX",
+  "series": "MVC",
+  "archive": "put in chars\u00b2.rar"
+ },
+ {
+  "id": "mugen-mvc-strider-hiryu",
+  "name": "STRIDER HIRYU MUGEN",
+  "folder": "MVC_Strider Hiryu",
+  "series": "MVC",
+  "archive": "put in chars\u00b2.rar"
+ },
+ {
+  "id": "mugen-mvc-strider-hiryu-2",
+  "name": "STRIDER HIRYU 2 MUGEN",
+  "folder": "MVC_Strider Hiryu 2",
+  "series": "MVC",
+  "archive": "put in chars\u00b2.rar"
+ },
+ {
+  "id": "mugen-mvc-strider-hiryu-chaos",
+  "name": "STRIDER HIRYU CHAOS MUGEN",
+  "folder": "MVC_Strider Hiryu-Chaos",
+  "series": "MVC",
+  "archive": "put in chars\u00b2.rar"
+ },
+ {
+  "id": "mugen-mvc-strider-hiryu-dark",
+  "name": "STRIDER HIRYU DARK MUGEN",
+  "folder": "MVC_Strider Hiryu-Dark",
+  "series": "MVC",
+  "archive": "put in chars\u00b2.rar"
+ },
+ {
+  "id": "mugen-mvc-strider-hiryu-evil",
+  "name": "STRIDER HIRYU EVIL MUGEN",
+  "folder": "MVC_Strider Hiryu-Evil",
+  "series": "MVC",
+  "archive": "put in chars\u00b2.rar"
+ },
+ {
+  "id": "mugen-mvc-strider-hiryu-hyper",
+  "name": "STRIDER HIRYU HYPER MUGEN",
+  "folder": "MVC_Strider Hiryu-Hyper",
+  "series": "MVC",
+  "archive": "put in chars\u00b2.rar"
+ },
+ {
+  "id": "mugen-mvc-strong-guy",
+  "name": "STRONG GUY MUGEN",
+  "folder": "MVC_Strong Guy",
+  "series": "MVC",
+  "archive": "put in chars\u00b2.rar"
+ },
+ {
+  "id": "mugen-mvc-subzero",
+  "name": "MVC SUBZERO MUGEN",
+  "folder": "MVC_Subzero",
+  "series": "MVC",
+  "archive": "put in chars\u00b2.rar"
+ },
+ {
+  "id": "mugen-mvc-surfer",
+  "name": "SURFER MUGEN",
+  "folder": "MVC_Surfer",
+  "series": "MVC",
+  "archive": "put in chars\u00b2.rar"
+ },
+ {
+  "id": "mugen-mvc-t-hawk",
+  "name": "T HAWK MUGEN",
+  "folder": "MVC_T Hawk",
+  "series": "MVC",
+  "archive": "put in chars\u00b2.rar"
+ },
+ {
+  "id": "mugen-mvc-talbain",
+  "name": "MVC TALBAIN MUGEN",
+  "folder": "MVC_Talbain",
+  "series": "MVC",
+  "archive": "put in chars\u00b2.rar"
+ },
+ {
+  "id": "mugen-mvc-thanos",
+  "name": "THANOS MUGEN",
+  "folder": "MVC_Thanos",
+  "series": "MVC",
+  "archive": "put in chars\u00b2.rar"
+ },
+ {
+  "id": "mugen-mvc-thing",
+  "name": "THING MUGEN",
+  "folder": "MVC_Thing",
+  "series": "MVC",
+  "archive": "put in chars\u00b2.rar"
+ },
+ {
+  "id": "mugen-mvc-thor",
+  "name": "THOR MUGEN",
+  "folder": "MVC_Thor",
+  "series": "MVC",
+  "archive": "put in chars\u00b2.rar"
+ },
+ {
+  "id": "mugen-mvc-tron-bonne",
+  "name": "TRON BONNE MUGEN",
+  "folder": "MVC_Tron Bonne",
+  "series": "MVC",
+  "archive": "put in chars\u00b2.rar"
+ },
+ {
+  "id": "mugen-mvc-us-agent",
+  "name": "US AGENT MUGEN",
+  "folder": "MVC_US Agent",
+  "series": "MVC",
+  "archive": "put in chars\u00b2.rar"
+ },
+ {
+  "id": "mugen-mvc-vega-2",
+  "name": "VEGA 2 MUGEN",
+  "folder": "MVC_Vega 2",
+  "series": "MVC",
+  "archive": "put in chars\u00b2.rar"
+ },
+ {
+  "id": "mugen-mvc-vega-mech",
+  "name": "VEGA MECH MUGEN",
+  "folder": "MVC_Vega-Mech",
+  "series": "MVC",
+  "archive": "put in chars\u00b2.rar"
+ },
+ {
+  "id": "mugen-mvc-venom",
+  "name": "VENOM MUGEN",
+  "folder": "MVC_Venom",
+  "series": "MVC",
+  "archive": "put in chars\u00b2.rar"
+ },
+ {
+  "id": "mugen-mvc-venom-hyper",
+  "name": "VENOM HYPER MUGEN",
+  "folder": "MVC_Venom-Hyper",
+  "series": "MVC",
+  "archive": "put in chars\u00b2.rar"
+ },
+ {
+  "id": "mugen-mvc-vulture",
+  "name": "VULTURE MUGEN",
+  "folder": "MVC_Vulture",
+  "series": "MVC",
+  "archive": "put in chars\u00b2.rar"
+ },
+ {
+  "id": "mugen-mvc-war-machine-mega",
+  "name": "WAR MACHINE MEGA MUGEN",
+  "folder": "MVC_War Machine-Mega",
+  "series": "MVC",
+  "archive": "put in chars\u00b2.rar"
+ },
+ {
+  "id": "mugen-mvc-wolverine",
+  "name": "WOLVERINE MUGEN",
+  "folder": "MVC_Wolverine",
+  "series": "MVC",
+  "archive": "put in chars\u00b2.rar"
+ },
+ {
+  "id": "mugen-mvc-wolverine-2",
+  "name": "WOLVERINE 2 MUGEN",
+  "folder": "MVC_Wolverine 2",
+  "series": "MVC",
+  "archive": "put in chars\u00b2.rar"
+ },
+ {
+  "id": "mugen-mvc-wolverine-ex",
+  "name": "WOLVERINE EX MUGEN",
+  "folder": "MVC_Wolverine EX",
+  "series": "MVC",
+  "archive": "put in chars\u00b2.rar"
+ },
+ {
+  "id": "mugen-mvc-wolverine-ex-2",
+  "name": "WOLVERINE EX 2 MUGEN",
+  "folder": "MVC_Wolverine EX 2",
+  "series": "MVC",
+  "archive": "put in chars\u00b2.rar"
+ },
+ {
+  "id": "mugen-mvc-zangief",
+  "name": "ZANGIEF MUGEN",
+  "folder": "MVC_Zangief",
+  "series": "MVC",
+  "archive": "put in chars\u00b2.rar"
+ },
+ {
+  "id": "mugen-mvc-zangief-mech",
+  "name": "ZANGIEF MECH MUGEN",
+  "folder": "MVC_Zangief-Mech",
+  "series": "MVC",
+  "archive": "put in chars\u00b2.rar"
+ },
+ {
+  "id": "mugen-mvd-bane",
+  "name": "BANE MUGEN",
+  "folder": "MVD_Bane",
+  "series": "MVD",
+  "archive": "put in chars\u00b2.rar"
+ },
+ {
+  "id": "mugen-mvd-bizarro",
+  "name": "BIZARRO MUGEN",
+  "folder": "MVD_Bizarro",
+  "series": "MVD",
+  "archive": "put in chars\u00b2.rar"
+ },
+ {
+  "id": "mugen-mvd-darkseid",
+  "name": "DARKSEID MUGEN",
+  "folder": "MVD_Darkseid",
+  "series": "MVD",
+  "archive": "put in chars\u00b2.rar"
+ },
+ {
+  "id": "mugen-mvd-etrigan",
+  "name": "ETRIGAN MUGEN",
+  "folder": "MVD_Etrigan",
+  "series": "MVD",
+  "archive": "put in chars\u00b2.rar"
+ },
+ {
+  "id": "mugen-mvd-green-arrow",
+  "name": "GREEN ARROW MUGEN",
+  "folder": "MVD_Green Arrow",
+  "series": "MVD",
+  "archive": "put in chars\u00b2.rar"
+ },
+ {
+  "id": "mugen-mvd-green-lantern",
+  "name": "GREEN LANTERN MUGEN",
+  "folder": "MVD_Green Lantern",
+  "series": "MVD",
+  "archive": "put in chars\u00b2.rar"
+ },
+ {
+  "id": "mugen-mvd-guy-gardner",
+  "name": "GUY GARDNER MUGEN",
+  "folder": "MVD_Guy Gardner",
+  "series": "MVD",
+  "archive": "put in chars\u00b2.rar"
+ },
+ {
+  "id": "mugen-mvd-lobo",
+  "name": "LOBO MUGEN",
+  "folder": "MVD_Lobo",
+  "series": "MVD",
+  "archive": "put in chars\u00b2.rar"
+ },
+ {
+  "id": "mugen-mvd-luthor",
+  "name": "LUTHOR MUGEN",
+  "folder": "MVD_Luthor",
+  "series": "MVD",
+  "archive": "put in chars\u00b2.rar"
+ },
+ {
+  "id": "mugen-mvd-mongul",
+  "name": "MONGUL MUGEN",
+  "folder": "MVD_Mongul",
+  "series": "MVD",
+  "archive": "put in chars\u00b2.rar"
+ },
+ {
+  "id": "mugen-mvd-starfire",
+  "name": "STARFIRE MUGEN",
+  "folder": "MVD_Starfire",
+  "series": "MVD",
+  "archive": "put in chars\u00b2.rar"
+ },
+ {
+  "id": "mugen-mvd-superboy",
+  "name": "SUPERBOY MUGEN",
+  "folder": "MVD_Superboy",
+  "series": "MVD",
+  "archive": "put in chars\u00b2.rar"
+ },
+ {
+  "id": "mugen-mvd-superman",
+  "name": "SUPERMAN MUGEN",
+  "folder": "MVD_Superman",
+  "series": "MVD",
+  "archive": "put in chars\u00b2.rar"
+ },
+ {
+  "id": "mugen-mvd-wonder-woman-ex",
+  "name": "WONDER WOMAN EX MUGEN",
+  "folder": "MVD_Wonder Woman EX",
+  "series": "MVD",
+  "archive": "put in chars\u00b2.rar"
+ },
+ {
+  "id": "mugen-mvc-dan-2",
+  "name": "DAN 2 MUGEN",
+  "folder": "MvC_Dan 2",
+  "series": "MVC",
+  "archive": "put in chars\u00b2.rar"
+ },
+ {
+  "id": "mugen-ah2-fiona",
+  "name": "FIONA MUGEN",
+  "folder": "AH2_Fiona",
+  "series": "AH2",
+  "archive": "chars.rar"
+ },
+ {
+  "id": "mugen-ah2-kamui",
+  "name": "KAMUI MUGEN",
+  "folder": "AH2_Kamui",
+  "series": "AH2",
+  "archive": "chars.rar"
+ },
+ {
+  "id": "mugen-ah2-kira",
+  "name": "KIRA MUGEN",
+  "folder": "AH2_Kira",
+  "series": "AH2",
+  "archive": "chars.rar"
+ },
+ {
+  "id": "mugen-ah2-konoha",
+  "name": "KONOHA MUGEN",
+  "folder": "AH2_Konoha",
+  "series": "AH2",
+  "archive": "chars.rar"
+ },
+ {
+  "id": "mugen-ah2-lieselotte",
+  "name": "LIESELOTTE MUGEN",
+  "folder": "AH2_Lieselotte",
+  "series": "AH2",
+  "archive": "chars.rar"
+ },
+ {
+  "id": "mugen-ah2-lilica",
+  "name": "LILICA MUGEN",
+  "folder": "AH2_Lilica",
+  "series": "AH2",
+  "archive": "chars.rar"
+ },
+ {
+  "id": "mugen-ah2-maori",
+  "name": "MAORI MUGEN",
+  "folder": "AH2_Maori",
+  "series": "AH2",
+  "archive": "chars.rar"
+ },
+ {
+  "id": "mugen-ah2-mei-fang",
+  "name": "MEI FANG MUGEN",
+  "folder": "AH2_Mei-fang",
+  "series": "AH2",
+  "archive": "chars.rar"
+ },
+ {
+  "id": "mugen-ah2-saki",
+  "name": "SAKI MUGEN",
+  "folder": "AH2_Saki",
+  "series": "AH2",
+  "archive": "chars.rar"
+ },
+ {
+  "id": "mugen-bbb-agito",
+  "name": "AGITO MUGEN",
+  "folder": "BBB_Agito",
+  "series": "BBB",
+  "archive": "chars.rar"
+ },
+ {
+  "id": "mugen-bbb-heita",
+  "name": "HEITA MUGEN",
+  "folder": "BBB_Heita",
+  "series": "BBB",
+  "archive": "chars.rar"
+ },
+ {
+  "id": "mugen-bbb-sanzou",
+  "name": "SANZOU MUGEN",
+  "folder": "BBB_Sanzou",
+  "series": "BBB",
+  "archive": "chars.rar"
+ },
+ {
+  "id": "mugen-cvs-adon",
+  "name": "ADON MUGEN",
+  "folder": "CVS_Adon",
+  "series": "CVS",
+  "archive": "chars.rar"
+ },
+ {
+  "id": "mugen-cvs-akuma",
+  "name": "CVS AKUMA MUGEN",
+  "folder": "CVS_Akuma",
+  "series": "CVS",
+  "archive": "chars.rar"
+ },
+ {
+  "id": "mugen-cvs-akuma-god",
+  "name": "AKUMA GOD MUGEN",
+  "folder": "CVS_Akuma-God",
+  "series": "CVS",
+  "archive": "chars.rar"
+ },
+ {
+  "id": "mugen-cvs-akuma-holy",
+  "name": "AKUMA HOLY MUGEN",
+  "folder": "CVS_Akuma-Holy",
+  "series": "CVS",
+  "archive": "chars.rar"
+ },
+ {
+  "id": "mugen-cvs-akuma-neo",
+  "name": "AKUMA NEO MUGEN",
+  "folder": "CVS_Akuma-Neo",
+  "series": "CVS",
+  "archive": "chars.rar"
+ },
+ {
+  "id": "mugen-cvs-akuma-shin",
+  "name": "CVS AKUMA SHIN MUGEN",
+  "folder": "CVS_Akuma-Shin",
+  "series": "CVS",
+  "archive": "chars.rar"
+ },
+ {
+  "id": "mugen-cvs-akuma-shin-ex",
+  "name": "CVS AKUMA SHIN EX MUGEN",
+  "folder": "CVS_Akuma-Shin EX",
+  "series": "CVS",
+  "archive": "chars.rar"
+ },
+ {
+  "id": "mugen-cvs-anakaris",
+  "name": "CVS ANAKARIS MUGEN",
+  "folder": "CVS_Anakaris",
+  "series": "CVS",
+  "archive": "chars.rar"
+ },
+ {
+  "id": "mugen-cvs-andy",
+  "name": "CVS ANDY MUGEN",
+  "folder": "CVS_Andy",
+  "series": "CVS",
+  "archive": "chars.rar"
+ },
+ {
+  "id": "mugen-cvs-athena",
+  "name": "CVS ATHENA MUGEN",
+  "folder": "CVS_Athena",
+  "series": "CVS",
+  "archive": "chars.rar"
+ },
+ {
+  "id": "mugen-cvs-balrog",
+  "name": "BALROG MUGEN",
+  "folder": "CVS_Balrog",
+  "series": "CVS",
+  "archive": "chars.rar"
+ },
+ {
+  "id": "mugen-cvs-blanka",
+  "name": "CVS BLANKA MUGEN",
+  "folder": "CVS_Blanka",
+  "series": "CVS",
+  "archive": "chars.rar"
+ },
+ {
+  "id": "mugen-cvs-cammy",
+  "name": "CAMMY MUGEN",
+  "folder": "CVS_Cammy",
+  "series": "CVS",
+  "archive": "chars.rar"
+ },
+ {
+  "id": "mugen-cvs-cammy-ex",
+  "name": "CAMMY EX MUGEN",
+  "folder": "CVS_Cammy EX",
+  "series": "CVS",
+  "archive": "chars.rar"
+ },
+ {
+  "id": "mugen-cvs-cammy-ex-2",
+  "name": "CAMMY EX 2 MUGEN",
+  "folder": "CVS_Cammy EX 2",
+  "series": "CVS",
+  "archive": "chars.rar"
+ },
+ {
+  "id": "mugen-cvs-chang",
+  "name": "CVS CHANG MUGEN",
+  "folder": "CVS_Chang",
+  "series": "CVS",
+  "archive": "chars.rar"
+ },
+ {
+  "id": "mugen-cvs-charlie-ex",
+  "name": "CHARLIE EX MUGEN",
+  "folder": "CVS_Charlie EX",
+  "series": "CVS",
+  "archive": "chars.rar"
+ },
+ {
+  "id": "mugen-cvs-chunli",
+  "name": "CVS CHUNLI MUGEN",
+  "folder": "CVS_Chunli",
+  "series": "CVS",
+  "archive": "chars.rar"
+ },
+ {
+  "id": "mugen-cvs-chunli-ex",
+  "name": "CHUNLI EX MUGEN",
+  "folder": "CVS_Chunli EX",
+  "series": "CVS",
+  "archive": "chars.rar"
+ },
+ {
+  "id": "mugen-cvs-chunli-ex-2",
+  "name": "CHUNLI EX 2 MUGEN",
+  "folder": "CVS_Chunli EX 2",
+  "series": "CVS",
+  "archive": "chars.rar"
+ },
+ {
+  "id": "mugen-cvs-cody",
+  "name": "CVS CODY MUGEN",
+  "folder": "CVS_Cody",
+  "series": "CVS",
+  "archive": "chars.rar"
+ },
+ {
+  "id": "mugen-cvs-dan",
+  "name": "DAN MUGEN",
+  "folder": "CVS_Dan",
+  "series": "CVS",
+  "archive": "chars.rar"
+ },
+ {
+  "id": "mugen-cvs-dan-ex",
+  "name": "DAN EX MUGEN",
+  "folder": "CVS_Dan EX",
+  "series": "CVS",
+  "archive": "chars.rar"
+ },
+ {
+  "id": "mugen-cvs-dan-masked",
+  "name": "DAN MASKED MUGEN",
+  "folder": "CVS_Dan-Masked",
+  "series": "CVS",
+  "archive": "chars.rar"
+ },
+ {
+  "id": "mugen-cvs-dhalsim-ex",
+  "name": "CVS DHALSIM EX MUGEN",
+  "folder": "CVS_Dhalsim EX",
+  "series": "CVS",
+  "archive": "chars.rar"
+ },
+ {
+  "id": "mugen-cvs-eagle",
+  "name": "EAGLE MUGEN",
+  "folder": "CVS_Eagle",
+  "series": "CVS",
+  "archive": "chars.rar"
+ },
+ {
+  "id": "mugen-cvs-felicia",
+  "name": "CVS FELICIA MUGEN",
+  "folder": "CVS_Felicia",
+  "series": "CVS",
+  "archive": "chars.rar"
+ },
+ {
+  "id": "mugen-cvs-geese",
+  "name": "GEESE MUGEN",
+  "folder": "CVS_Geese",
+  "series": "CVS",
+  "archive": "chars.rar"
+ },
+ {
+  "id": "mugen-cvs-geese-ex",
+  "name": "CVS GEESE EX MUGEN",
+  "folder": "CVS_Geese EX",
+  "series": "CVS",
+  "archive": "chars.rar"
+ },
+ {
+  "id": "mugen-cvs-geese-nightmare",
+  "name": "GEESE NIGHTMARE MUGEN",
+  "folder": "CVS_Geese-Nightmare",
+  "series": "CVS",
+  "archive": "chars.rar"
+ },
+ {
+  "id": "mugen-cvs-guile",
+  "name": "CVS GUILE MUGEN",
+  "folder": "CVS_Guile",
+  "series": "CVS",
+  "archive": "chars.rar"
+ },
+ {
+  "id": "mugen-cvs-guile-2",
+  "name": "CVS GUILE 2 MUGEN",
+  "folder": "CVS_Guile 2",
+  "series": "CVS",
+  "archive": "chars.rar"
+ },
+ {
+  "id": "mugen-cvs-guy",
+  "name": "GUY MUGEN",
+  "folder": "CVS_Guy",
+  "series": "CVS",
+  "archive": "chars.rar"
+ },
+ {
+  "id": "mugen-cvs-hayato",
+  "name": "CVS HAYATO MUGEN",
+  "folder": "CVS_Hayato",
+  "series": "CVS",
+  "archive": "chars.rar"
+ },
+ {
+  "id": "mugen-cvs-hibiki",
+  "name": "CVS HIBIKI MUGEN",
+  "folder": "CVS_Hibiki",
+  "series": "CVS",
+  "archive": "chars.rar"
+ },
+ {
+  "id": "mugen-cvs-hibiki-ex",
+  "name": "HIBIKI EX MUGEN",
+  "folder": "CVS_Hibiki EX",
+  "series": "CVS",
+  "archive": "chars.rar"
+ },
+ {
+  "id": "mugen-cvs-hibiki-ex-2",
+  "name": "HIBIKI EX 2 MUGEN",
+  "folder": "CVS_Hibiki EX 2",
+  "series": "CVS",
+  "archive": "chars.rar"
+ },
+ {
+  "id": "mugen-cvs-hinata",
+  "name": "HINATA MUGEN",
+  "folder": "CVS_Hinata",
+  "series": "CVS",
+  "archive": "chars.rar"
+ },
+ {
+  "id": "mugen-cvs-honda",
+  "name": "HONDA MUGEN",
+  "folder": "CVS_Honda",
+  "series": "CVS",
+  "archive": "chars.rar"
+ },
+ {
+  "id": "mugen-cvs-ingrid",
+  "name": "INGRID MUGEN",
+  "folder": "CVS_Ingrid",
+  "series": "CVS",
+  "archive": "chars.rar"
+ },
+ {
+  "id": "mugen-cvs-iori",
+  "name": "CVS IORI MUGEN",
+  "folder": "CVS_Iori",
+  "series": "CVS",
+  "archive": "chars.rar"
+ },
+ {
+  "id": "mugen-cvs-jill",
+  "name": "CVS JILL MUGEN",
+  "folder": "CVS_Jill",
+  "series": "CVS",
+  "archive": "chars.rar"
+ },
+ {
+  "id": "mugen-cvs-juni",
+  "name": "JUNI MUGEN",
+  "folder": "CVS_Juni",
+  "series": "CVS",
+  "archive": "chars.rar"
+ },
+ {
+  "id": "mugen-cvs-karin",
+  "name": "KARIN MUGEN",
+  "folder": "CVS_Karin",
+  "series": "CVS",
+  "archive": "chars.rar"
+ },
+ {
+  "id": "mugen-cvs-ken",
+  "name": "CVS KEN MUGEN",
+  "folder": "CVS_Ken",
+  "series": "CVS",
+  "archive": "chars.rar"
+ },
+ {
+  "id": "mugen-cvs-ken-ex",
+  "name": "KEN EX MUGEN",
+  "folder": "CVS_Ken EX",
+  "series": "CVS",
+  "archive": "chars.rar"
+ },
+ {
+  "id": "mugen-cvs-ken-orochi",
+  "name": "KEN OROCHI MUGEN",
+  "folder": "CVS_Ken-Orochi",
+  "series": "CVS",
+  "archive": "chars.rar"
+ },
+ {
+  "id": "mugen-cvs-ken-wild",
+  "name": "CVS KEN WILD MUGEN",
+  "folder": "CVS_Ken-Wild",
+  "series": "CVS",
+  "archive": "chars.rar"
+ },
+ {
+  "id": "mugen-cvs-kim-ex",
+  "name": "KIM EX MUGEN",
+  "folder": "CVS_Kim EX",
+  "series": "CVS",
+  "archive": "chars.rar"
+ },
+ {
+  "id": "mugen-cvs-king",
+  "name": "CVS KING MUGEN",
+  "folder": "CVS_King",
+  "series": "CVS",
+  "archive": "chars.rar"
+ },
+ {
+  "id": "mugen-cvs-king-ex",
+  "name": "KING EX MUGEN",
+  "folder": "CVS_King EX",
+  "series": "CVS",
+  "archive": "chars.rar"
+ },
+ {
+  "id": "mugen-cvs-kuroko",
+  "name": "KUROKO MUGEN",
+  "folder": "CVS_Kuroko",
+  "series": "CVS",
+  "archive": "chars.rar"
+ },
+ {
+  "id": "mugen-cvs-kyo",
+  "name": "CVS KYO MUGEN",
+  "folder": "CVS_Kyo",
+  "series": "CVS",
+  "archive": "chars.rar"
+ },
+ {
+  "id": "mugen-cvs-kyo-evil",
+  "name": "KYO EVIL MUGEN",
+  "folder": "CVS_Kyo-Evil",
+  "series": "CVS",
+  "archive": "chars.rar"
+ },
+ {
+  "id": "mugen-cvs-kyosuke",
+  "name": "KYOSUKE MUGEN",
+  "folder": "CVS_Kyosuke",
+  "series": "CVS",
+  "archive": "chars.rar"
+ },
+ {
+  "id": "mugen-cvs-leo",
+  "name": "CVS LEO MUGEN",
+  "folder": "CVS_Leo",
+  "series": "CVS",
+  "archive": "chars.rar"
+ },
+ {
+  "id": "mugen-cvs-lilith",
+  "name": "CVS LILITH MUGEN",
+  "folder": "CVS_Lilith",
+  "series": "CVS",
+  "archive": "chars.rar"
+ },
+ {
+  "id": "mugen-cvs-lilith-ex",
+  "name": "LILITH EX MUGEN",
+  "folder": "CVS_Lilith EX",
+  "series": "CVS",
+  "archive": "chars.rar"
+ },
+ {
+  "id": "mugen-cvs-m-bison",
+  "name": "M.BISON MUGEN",
+  "folder": "CVS_M.Bison",
+  "series": "CVS",
+  "archive": "chars.rar"
+ },
+ {
+  "id": "mugen-cvs-mai-2",
+  "name": "MAI 2 MUGEN",
+  "folder": "CVS_Mai 2",
+  "series": "CVS",
+  "archive": "chars.rar"
+ },
+ {
+  "id": "mugen-cvs-maki",
+  "name": "MAKI MUGEN",
+  "folder": "CVS_Maki",
+  "series": "CVS",
+  "archive": "chars.rar"
+ },
+ {
+  "id": "mugen-cvs-maki-ex",
+  "name": "MAKI EX MUGEN",
+  "folder": "CVS_Maki EX",
+  "series": "CVS",
+  "archive": "chars.rar"
+ },
+ {
+  "id": "mugen-cvs-morrigan",
+  "name": "CVS MORRIGAN MUGEN",
+  "folder": "CVS_Morrigan",
+  "series": "CVS",
+  "archive": "chars.rar"
+ },
+ {
+  "id": "mugen-cvs-morrigan-ex",
+  "name": "MORRIGAN EX MUGEN",
+  "folder": "CVS_Morrigan EX",
+  "series": "CVS",
+  "archive": "chars.rar"
+ },
+ {
+  "id": "mugen-cvs-mukuro",
+  "name": "MUKURO MUGEN",
+  "folder": "CVS_Mukuro",
+  "series": "CVS",
+  "archive": "chars.rar"
+ },
+ {
+  "id": "mugen-cvs-nakoruru-ex",
+  "name": "NAKORURU EX MUGEN",
+  "folder": "CVS_Nakoruru EX",
+  "series": "CVS",
+  "archive": "chars.rar"
+ },
+ {
+  "id": "mugen-cvs-nool",
+  "name": "NOOL MUGEN",
+  "folder": "CVS_Nool",
+  "series": "CVS",
+  "archive": "chars.rar"
+ },
+ {
+  "id": "mugen-cvs-r-mika",
+  "name": "R. MIKA MUGEN",
+  "folder": "CVS_R. Mika",
+  "series": "CVS",
+  "archive": "chars.rar"
+ },
+ {
+  "id": "mugen-cvs-raiden",
+  "name": "RAIDEN MUGEN",
+  "folder": "CVS_Raiden",
+  "series": "CVS",
+  "archive": "chars.rar"
+ },
+ {
+  "id": "mugen-cvs-rasetsumaru",
+  "name": "RASETSUMARU MUGEN",
+  "folder": "CVS_Rasetsumaru",
+  "series": "CVS",
+  "archive": "chars.rar"
+ },
+ {
+  "id": "mugen-cvs-rock",
+  "name": "CVS ROCK MUGEN",
+  "folder": "CVS_Rock",
+  "series": "CVS",
+  "archive": "chars.rar"
+ },
+ {
+  "id": "mugen-cvs-rock-mvc",
+  "name": "ROCK MVC MUGEN",
+  "folder": "CVS_Rock MVC",
+  "series": "CVS",
+  "archive": "chars.rar"
+ },
+ {
+  "id": "mugen-cvs-rolento",
+  "name": "CVS ROLENTO MUGEN",
+  "folder": "CVS_Rolento",
+  "series": "CVS",
+  "archive": "chars.rar"
+ },
+ {
+  "id": "mugen-cvs-rugal",
+  "name": "CVS RUGAL MUGEN",
+  "folder": "CVS_Rugal",
+  "series": "CVS",
+  "archive": "chars.rar"
+ },
+ {
+  "id": "mugen-cvs-rugal-god",
+  "name": "RUGAL GOD MUGEN",
+  "folder": "CVS_Rugal-God",
+  "series": "CVS",
+  "archive": "chars.rar"
+ },
+ {
+  "id": "mugen-cvs-ryo-2",
+  "name": "CVS RYO 2 MUGEN",
+  "folder": "CVS_Ryo 2",
+  "series": "CVS",
+  "archive": "chars.rar"
+ },
+ {
+  "id": "mugen-cvs-ryo-ex",
+  "name": "RYO EX MUGEN",
+  "folder": "CVS_Ryo EX",
+  "series": "CVS",
+  "archive": "chars.rar"
+ },
+ {
+  "id": "mugen-cvs-ryo-master",
+  "name": "RYO MASTER MUGEN",
+  "folder": "CVS_Ryo-Master",
+  "series": "CVS",
+  "archive": "chars.rar"
+ },
+ {
+  "id": "mugen-cvs-ryu-2",
+  "name": "CVS RYU 2 MUGEN",
+  "folder": "CVS_Ryu 2",
+  "series": "CVS",
+  "archive": "chars.rar"
+ },
+ {
+  "id": "mugen-cvs-ryu-destructo",
+  "name": "RYU DESTRUCTO MUGEN",
+  "folder": "CVS_Ryu-Destructo",
+  "series": "CVS",
+  "archive": "chars.rar"
+ },
+ {
+  "id": "mugen-cvs-ryu-evil",
+  "name": "CVS RYU EVIL MUGEN",
+  "folder": "CVS_Ryu-Evil",
+  "series": "CVS",
+  "archive": "chars.rar"
+ },
+ {
+  "id": "mugen-cvs-ryu-evil-ex",
+  "name": "CVS RYU EVIL EX MUGEN",
+  "folder": "CVS_Ryu-Evil EX",
+  "series": "CVS",
+  "archive": "chars.rar"
+ },
+ {
+  "id": "mugen-cvs-ryu-master",
+  "name": "RYU MASTER MUGEN",
+  "folder": "CVS_Ryu-Master",
+  "series": "CVS",
+  "archive": "chars.rar"
+ },
+ {
+  "id": "mugen-cvs-ryu-violent",
+  "name": "RYU VIOLENT MUGEN",
+  "folder": "CVS_Ryu-Violent",
+  "series": "CVS",
+  "archive": "chars.rar"
+ },
+ {
+  "id": "mugen-cvs-sagat",
+  "name": "CVS SAGAT MUGEN",
+  "folder": "CVS_Sagat",
+  "series": "CVS",
+  "archive": "chars.rar"
+ },
+ {
+  "id": "mugen-cvs-sagat-boss",
+  "name": "SAGAT BOSS MUGEN",
+  "folder": "CVS_Sagat-Boss",
+  "series": "CVS",
+  "archive": "chars.rar"
+ },
+ {
+  "id": "mugen-cvs-sakura",
+  "name": "CVS SAKURA MUGEN",
+  "folder": "CVS_Sakura",
+  "series": "CVS",
+  "archive": "chars.rar"
+ },
+ {
+  "id": "mugen-cvs-sakura-ex",
+  "name": "CVS SAKURA EX MUGEN",
+  "folder": "CVS_Sakura EX",
+  "series": "CVS",
+  "archive": "chars.rar"
+ },
+ {
+  "id": "mugen-cvs-sakura-dark",
+  "name": "CVS SAKURA DARK MUGEN",
+  "folder": "CVS_Sakura-Dark",
+  "series": "CVS",
+  "archive": "chars.rar"
+ },
+ {
+  "id": "mugen-cvs-terry",
+  "name": "CVS TERRY MUGEN",
+  "folder": "CVS_Terry",
+  "series": "CVS",
+  "archive": "chars.rar"
+ },
+ {
+  "id": "mugen-cvs-terry-2",
+  "name": "TERRY 2 MUGEN",
+  "folder": "CVS_Terry 2",
+  "series": "CVS",
+  "archive": "chars.rar"
+ },
+ {
+  "id": "mugen-cvs-terry-mvc",
+  "name": "TERRY MVC MUGEN",
+  "folder": "CVS_Terry MVC",
+  "series": "CVS",
+  "archive": "chars.rar"
+ },
+ {
+  "id": "mugen-cvs-todo",
+  "name": "TODO MUGEN",
+  "folder": "CVS_Todo",
+  "series": "CVS",
+  "archive": "chars.rar"
+ },
+ {
+  "id": "mugen-cvs-todo-ex",
+  "name": "TODO EX MUGEN",
+  "folder": "CVS_Todo EX",
+  "series": "CVS",
+  "archive": "chars.rar"
+ },
+ {
+  "id": "mugen-cvs-urien-ex",
+  "name": "URIEN EX MUGEN",
+  "folder": "CVS_Urien EX",
+  "series": "CVS",
+  "archive": "chars.rar"
+ },
+ {
+  "id": "mugen-cvs-vega-ex",
+  "name": "VEGA EX MUGEN",
+  "folder": "CVS_Vega EX",
+  "series": "CVS",
+  "archive": "chars.rar"
+ },
+ {
+  "id": "mugen-cvs-vega-final",
+  "name": "VEGA FINAL MUGEN",
+  "folder": "CVS_Vega-Final",
+  "series": "CVS",
+  "archive": "chars.rar"
+ },
+ {
+  "id": "mugen-cvs-vega-god",
+  "name": "VEGA GOD MUGEN",
+  "folder": "CVS_Vega-God",
+  "series": "CVS",
+  "archive": "chars.rar"
+ },
+ {
+  "id": "mugen-cvs-vega-shin",
+  "name": "VEGA SHIN MUGEN",
+  "folder": "CVS_Vega-Shin",
+  "series": "CVS",
+  "archive": "chars.rar"
+ },
+ {
+  "id": "mugen-cvs-vega-shin-ex",
+  "name": "VEGA SHIN EX MUGEN",
+  "folder": "CVS_Vega-Shin EX",
+  "series": "CVS",
+  "archive": "chars.rar"
+ },
+ {
+  "id": "mugen-cvs-vice",
+  "name": "CVS VICE MUGEN",
+  "folder": "CVS_Vice",
+  "series": "CVS",
+  "archive": "chars.rar"
+ },
+ {
+  "id": "mugen-cvs-yamazaki",
+  "name": "YAMAZAKI MUGEN",
+  "folder": "CVS_Yamazaki",
+  "series": "CVS",
+  "archive": "chars.rar"
+ },
+ {
+  "id": "mugen-cvs-yoko",
+  "name": "YOKO MUGEN",
+  "folder": "CVS_Yoko",
+  "series": "CVS",
+  "archive": "chars.rar"
+ },
+ {
+  "id": "mugen-cvs-yun",
+  "name": "YUN MUGEN",
+  "folder": "CVS_Yun",
+  "series": "CVS",
+  "archive": "chars.rar"
+ },
+ {
+  "id": "mugen-cvs-yun-ex",
+  "name": "YUN EX MUGEN",
+  "folder": "CVS_Yun EX",
+  "series": "CVS",
+  "archive": "chars.rar"
+ },
+ {
+  "id": "mugen-cvs-yuri",
+  "name": "CVS YURI MUGEN",
+  "folder": "CVS_Yuri",
+  "series": "CVS",
+  "archive": "chars.rar"
+ },
+ {
+  "id": "mugen-cvs-yuri-ex",
+  "name": "YURI EX MUGEN",
+  "folder": "CVS_Yuri EX",
+  "series": "CVS",
+  "archive": "chars.rar"
+ },
+ {
+  "id": "mugen-cvs-zangief",
+  "name": "CVS ZANGIEF MUGEN",
+  "folder": "CVS_Zangief",
+  "series": "CVS",
+  "archive": "chars.rar"
+ },
+ {
+  "id": "mugen-cvs-zangief-2",
+  "name": "ZANGIEF 2 MUGEN",
+  "folder": "CVS_Zangief 2",
+  "series": "CVS",
+  "archive": "chars.rar"
+ },
+ {
+  "id": "mugen-cvs-zangief-mech",
+  "name": "CVS ZANGIEF MECH MUGEN",
+  "folder": "CVS_Zangief-Mech",
+  "series": "CVS",
+  "archive": "chars.rar"
+ },
+ {
+  "id": "mugen-cvs-zero",
+  "name": "CVS ZERO MUGEN",
+  "folder": "CVS_Zero",
+  "series": "CVS",
+  "archive": "chars.rar"
+ },
+ {
+  "id": "mugen-dbz-gogeta",
+  "name": "GOGETA MUGEN",
+  "folder": "DBZ_Gogeta",
+  "series": "DBZ",
+  "archive": "chars.rar"
+ },
+ {
+  "id": "mugen-ds-b-b-hood-ex",
+  "name": "B.B.HOOD EX MUGEN",
+  "folder": "DS_B.B.Hood EX",
+  "series": "DS",
+  "archive": "chars.rar"
+ },
+ {
+  "id": "mugen-ff7-cloud",
+  "name": "CLOUD MUGEN",
+  "folder": "FF7_Cloud",
+  "series": "FF7",
+  "archive": "chars.rar"
+ },
+ {
+  "id": "mugen-ff7-tifa",
+  "name": "TIFA MUGEN",
+  "folder": "FF7_Tifa",
+  "series": "FF7",
+  "archive": "chars.rar"
+ },
+ {
+  "id": "mugen-ggx-a-b-a",
+  "name": "A.B.A MUGEN",
+  "folder": "GGX_A.B.A",
+  "series": "GGX",
+  "archive": "chars.rar"
+ },
+ {
+  "id": "mugen-ggx-anji",
+  "name": "ANJI MUGEN",
+  "folder": "GGX_Anji",
+  "series": "GGX",
+  "archive": "chars.rar"
+ },
+ {
+  "id": "mugen-ggx-axl-ex",
+  "name": "AXL EX MUGEN",
+  "folder": "GGX_Axl EX",
+  "series": "GGX",
+  "archive": "chars.rar"
+ },
+ {
+  "id": "mugen-ggx-baiken-ex",
+  "name": "BAIKEN EX MUGEN",
+  "folder": "GGX_Baiken EX",
+  "series": "GGX",
+  "archive": "chars.rar"
+ },
+ {
+  "id": "mugen-ggx-bridget",
+  "name": "BRIDGET MUGEN",
+  "folder": "GGX_Bridget",
+  "series": "GGX",
+  "archive": "chars.rar"
+ },
+ {
+  "id": "mugen-ggx-bridget-2",
+  "name": "BRIDGET 2 MUGEN",
+  "folder": "GGX_Bridget 2",
+  "series": "GGX",
+  "archive": "chars.rar"
+ },
+ {
+  "id": "mugen-ggx-chipp-3",
+  "name": "CHIPP 3 MUGEN",
+  "folder": "GGX_Chipp 3",
+  "series": "GGX",
+  "archive": "chars.rar"
+ },
+ {
+  "id": "mugen-ggx-chipp-ex",
+  "name": "CHIPP EX MUGEN",
+  "folder": "GGX_Chipp EX",
+  "series": "GGX",
+  "archive": "chars.rar"
+ },
+ {
+  "id": "mugen-ggx-dizzy",
+  "name": "DIZZY MUGEN",
+  "folder": "GGX_Dizzy",
+  "series": "GGX",
+  "archive": "chars.rar"
+ },
+ {
+  "id": "mugen-ggx-eddie",
+  "name": "EDDIE MUGEN",
+  "folder": "GGX_Eddie",
+  "series": "GGX",
+  "archive": "chars.rar"
+ },
+ {
+  "id": "mugen-ggx-eddie-ex",
+  "name": "EDDIE EX MUGEN",
+  "folder": "GGX_Eddie EX",
+  "series": "GGX",
+  "archive": "chars.rar"
+ },
+ {
+  "id": "mugen-ggx-faust-ex",
+  "name": "FAUST EX MUGEN",
+  "folder": "GGX_Faust EX",
+  "series": "GGX",
+  "archive": "chars.rar"
+ },
+ {
+  "id": "mugen-ggx-i-no",
+  "name": "I NO MUGEN",
+  "folder": "GGX_I-no",
+  "series": "GGX",
+  "archive": "chars.rar"
+ },
+ {
+  "id": "mugen-ggx-jam-ex",
+  "name": "JAM EX MUGEN",
+  "folder": "GGX_Jam EX",
+  "series": "GGX",
+  "archive": "chars.rar"
+ },
+ {
+  "id": "mugen-ggx-johnny-ex",
+  "name": "JOHNNY EX MUGEN",
+  "folder": "GGX_Johnny EX",
+  "series": "GGX",
+  "archive": "chars.rar"
+ },
+ {
+  "id": "mugen-ggx-justice",
+  "name": "JUSTICE MUGEN",
+  "folder": "GGX_Justice",
+  "series": "GGX",
+  "archive": "chars.rar"
+ },
+ {
+  "id": "mugen-ggx-justice-ex",
+  "name": "JUSTICE EX MUGEN",
+  "folder": "GGX_Justice EX",
+  "series": "GGX",
+  "archive": "chars.rar"
+ },
+ {
+  "id": "mugen-ggx-kliff",
+  "name": "KLIFF MUGEN",
+  "folder": "GGX_Kliff",
+  "series": "GGX",
+  "archive": "chars.rar"
+ },
+ {
+  "id": "mugen-ggx-ky",
+  "name": "KY MUGEN",
+  "folder": "GGX_Ky",
+  "series": "GGX",
+  "archive": "chars.rar"
+ },
+ {
+  "id": "mugen-ggx-ky-sol",
+  "name": "KY & SOL MUGEN",
+  "folder": "GGX_Ky & Sol",
+  "series": "GGX",
+  "archive": "chars.rar"
+ },
+ {
+  "id": "mugen-ggx-ky-2",
+  "name": "KY 2 MUGEN",
+  "folder": "GGX_Ky 2",
+  "series": "GGX",
+  "archive": "chars.rar"
+ },
+ {
+  "id": "mugen-ggx-ky-ex",
+  "name": "KY EX MUGEN",
+  "folder": "GGX_Ky EX",
+  "series": "GGX",
+  "archive": "chars.rar"
+ },
+ {
+  "id": "mugen-ggx-may-ex",
+  "name": "MAY EX MUGEN",
+  "folder": "GGX_May EX",
+  "series": "GGX",
+  "archive": "chars.rar"
+ },
+ {
+  "id": "mugen-ggx-millia",
+  "name": "MILLIA MUGEN",
+  "folder": "GGX_Millia",
+  "series": "GGX",
+  "archive": "chars.rar"
+ },
+ {
+  "id": "mugen-ggx-millia-ex",
+  "name": "MILLIA EX MUGEN",
+  "folder": "GGX_Millia EX",
+  "series": "GGX",
+  "archive": "chars.rar"
+ },
+ {
+  "id": "mugen-ggx-order-sol",
+  "name": "ORDER SOL MUGEN",
+  "folder": "GGX_Order Sol",
+  "series": "GGX",
+  "archive": "chars.rar"
+ },
+ {
+  "id": "mugen-ggx-potemkin-ex",
+  "name": "POTEMKIN EX MUGEN",
+  "folder": "GGX_Potemkin EX",
+  "series": "GGX",
+  "archive": "chars.rar"
+ },
+ {
+  "id": "mugen-ggx-robo-ky",
+  "name": "ROBO KY MUGEN",
+  "folder": "GGX_Robo Ky",
+  "series": "GGX",
+  "archive": "chars.rar"
+ },
+ {
+  "id": "mugen-ggx-slayer-ex",
+  "name": "SLAYER EX MUGEN",
+  "folder": "GGX_Slayer EX",
+  "series": "GGX",
+  "archive": "chars.rar"
+ },
+ {
+  "id": "mugen-ggx-sol",
+  "name": "SOL MUGEN",
+  "folder": "GGX_Sol",
+  "series": "GGX",
+  "archive": "chars.rar"
+ },
+ {
+  "id": "mugen-ggx-sol-ex",
+  "name": "SOL EX MUGEN",
+  "folder": "GGX_Sol EX",
+  "series": "GGX",
+  "archive": "chars.rar"
+ },
+ {
+  "id": "mugen-ggx-testament",
+  "name": "TESTAMENT MUGEN",
+  "folder": "GGX_Testament",
+  "series": "GGX",
+  "archive": "chars.rar"
+ },
+ {
+  "id": "mugen-ggx-venom-ex",
+  "name": "VENOM EX MUGEN",
+  "folder": "GGX_Venom EX",
+  "series": "GGX",
+  "archive": "chars.rar"
+ },
+ {
+  "id": "mugen-ggx-zappa",
+  "name": "ZAPPA MUGEN",
+  "folder": "GGX_Zappa",
+  "series": "GGX",
+  "archive": "chars.rar"
+ },
+ {
+  "id": "mugen-hnk-jagi",
+  "name": "JAGI MUGEN",
+  "folder": "HNK_Jagi",
+  "series": "HNK",
+  "archive": "chars.rar"
+ },
+ {
+  "id": "mugen-hnk-juda",
+  "name": "JUDA MUGEN",
+  "folder": "HNK_Juda",
+  "series": "HNK",
+  "archive": "chars.rar"
+ },
+ {
+  "id": "mugen-hnk-kenshiro",
+  "name": "KENSHIRO MUGEN",
+  "folder": "HNK_Kenshiro",
+  "series": "HNK",
+  "archive": "chars.rar"
+ },
+ {
+  "id": "mugen-hnk-mr-heart",
+  "name": "MR HEART MUGEN",
+  "folder": "HNK_Mr Heart",
+  "series": "HNK",
+  "archive": "chars.rar"
+ },
+ {
+  "id": "mugen-hnk-raoh",
+  "name": "RAOH MUGEN",
+  "folder": "HNK_Raoh",
+  "series": "HNK",
+  "archive": "chars.rar"
+ },
+ {
+  "id": "mugen-hnk-shin",
+  "name": "SHIN MUGEN",
+  "folder": "HNK_Shin",
+  "series": "HNK",
+  "archive": "chars.rar"
+ },
+ {
+  "id": "mugen-hnk-thouther",
+  "name": "THOUTHER MUGEN",
+  "folder": "HNK_Thouther",
+  "series": "HNK",
+  "archive": "chars.rar"
+ },
+ {
+  "id": "mugen-hnk-toki",
+  "name": "TOKI MUGEN",
+  "folder": "HNK_Toki",
+  "series": "HNK",
+  "archive": "chars.rar"
+ },
+ {
+  "id": "mugen-kof-adel-god",
+  "name": "ADEL GOD MUGEN",
+  "folder": "KOF_Adel-God",
+  "series": "KOF",
+  "archive": "chars.rar"
+ },
+ {
+  "id": "mugen-kof-athena-2",
+  "name": "ATHENA 2 MUGEN",
+  "folder": "KOF_Athena 2",
+  "series": "KOF",
+  "archive": "chars.rar"
+ },
+ {
+  "id": "mugen-kof-iori-2",
+  "name": "IORI 2 MUGEN",
+  "folder": "KOF_Iori 2",
+  "series": "KOF",
+  "archive": "chars.rar"
+ },
+ {
+  "id": "mugen-svc-119way-lin",
+  "name": "119WAY LIN MUGEN",
+  "folder": "119way-Lin",
+  "series": "SvC",
+  "archive": "SvC Ultimate MUGEN Roster -1084 Slots- by@XDeathwingSilenceX.rar"
+ },
+ {
+  "id": "mugen-svc-119way-mario",
+  "name": "119WAY MARIO MUGEN",
+  "folder": "119way-mario",
+  "series": "SvC",
+  "archive": "SvC Ultimate MUGEN Roster -1084 Slots- by@XDeathwingSilenceX.rar"
+ },
+ {
+  "id": "mugen-svc-2b-kyo",
+  "name": "2B KYO MUGEN",
+  "folder": "2B-Kyo",
+  "series": "SvC",
+  "archive": "SvC Ultimate MUGEN Roster -1084 Slots- by@XDeathwingSilenceX.rar"
+ },
+ {
+  "id": "mugen-svc-tohno-kamen",
+  "name": "@TOHNO KAMEN MUGEN",
+  "folder": "@tohno-KAMEN",
+  "series": "SvC",
+  "archive": "SvC Ultimate MUGEN Roster -1084 Slots- by@XDeathwingSilenceX.rar"
+ },
+ {
+  "id": "mugen-svc-a-utsuho",
+  "name": "A UTSUHO MUGEN",
+  "folder": "A-Utsuho",
+  "series": "SvC",
+  "archive": "SvC Ultimate MUGEN Roster -1084 Slots- by@XDeathwingSilenceX.rar"
+ },
+ {
+  "id": "mugen-svc-a-b-a",
+  "name": "SVC A.B.A MUGEN",
+  "folder": "A.B.A",
+  "series": "SvC",
+  "archive": "SvC Ultimate MUGEN Roster -1084 Slots- by@XDeathwingSilenceX.rar"
+ },
+ {
+  "id": "mugen-svc-akof-angel",
+  "name": "AKOF ANGEL MUGEN",
+  "folder": "AKOF-Angel",
+  "series": "SvC",
+  "archive": "SvC Ultimate MUGEN Roster -1084 Slots- by@XDeathwingSilenceX.rar"
+ },
+ {
+  "id": "mugen-svc-alucard1",
+  "name": "ALUCARD1 MUGEN",
+  "folder": "ALUCARD1",
+  "series": "SvC",
+  "archive": "SvC Ultimate MUGEN Roster -1084 Slots- by@XDeathwingSilenceX.rar"
+ },
+ {
+  "id": "mugen-svc-anji",
+  "name": "SVC ANJI MUGEN",
+  "folder": "ANJI",
+  "series": "SvC",
+  "archive": "SvC Ultimate MUGEN Roster -1084 Slots- by@XDeathwingSilenceX.rar"
+ },
+ {
+  "id": "mugen-svc-aqn",
+  "name": "AQN MUGEN",
+  "folder": "AQN",
+  "series": "SvC",
+  "archive": "SvC Ultimate MUGEN Roster -1084 Slots- by@XDeathwingSilenceX.rar"
+ },
+ {
+  "id": "mugen-svc-abe",
+  "name": "ABE MUGEN",
+  "folder": "Abe",
+  "series": "SvC",
+  "archive": "SvC Ultimate MUGEN Roster -1084 Slots- by@XDeathwingSilenceX.rar"
+ },
+ {
+  "id": "mugen-svc-abobokof",
+  "name": "ABOBOKOF MUGEN",
+  "folder": "AboboKOF",
+  "series": "SvC",
+  "archive": "SvC Ultimate MUGEN Roster -1084 Slots- by@XDeathwingSilenceX.rar"
+ },
+ {
+  "id": "mugen-svc-accelerator",
+  "name": "ACCELERATOR MUGEN",
+  "folder": "Accelerator",
+  "series": "SvC",
+  "archive": "SvC Ultimate MUGEN Roster -1084 Slots- by@XDeathwingSilenceX.rar"
+ },
+ {
+  "id": "mugen-svc-akatsuki",
+  "name": "AKATSUKI MUGEN",
+  "folder": "Akatsuki",
+  "series": "SvC",
+  "archive": "SvC Ultimate MUGEN Roster -1084 Slots- by@XDeathwingSilenceX.rar"
+ },
+ {
+  "id": "mugen-svc-akiha",
+  "name": "SVC AKIHA MUGEN",
+  "folder": "Akiha",
+  "series": "SvC",
+  "archive": "SvC Ultimate MUGEN Roster -1084 Slots- by@XDeathwingSilenceX.rar"
+ },
+ {
+  "id": "mugen-svc-akiko-minase",
+  "name": "AKIKO MINASE MUGEN",
+  "folder": "Akiko Minase",
+  "series": "SvC",
+  "archive": "SvC Ultimate MUGEN Roster -1084 Slots- by@XDeathwingSilenceX.rar"
+ },
+ {
+  "id": "mugen-svc-akira-yuki",
+  "name": "AKIRA YUKI MUGEN",
+  "folder": "Akira Yuki",
+  "series": "SvC",
+  "archive": "SvC Ultimate MUGEN Roster -1084 Slots- by@XDeathwingSilenceX.rar"
+ },
+ {
+  "id": "mugen-svc-ako-se",
+  "name": "AKO SE MUGEN",
+  "folder": "Ako_SE",
+  "series": "SvC",
+  "archive": "SvC Ultimate MUGEN Roster -1084 Slots- by@XDeathwingSilenceX.rar"
+ },
+ {
+  "id": "mugen-svc-akuma",
+  "name": "SVC AKUMA MUGEN",
+  "folder": "Akuma",
+  "series": "SvC",
+  "archive": "SvC Ultimate MUGEN Roster -1084 Slots- by@XDeathwingSilenceX.rar"
+ },
+ {
+  "id": "mugen-svc-akuma-gouki",
+  "name": "AKUMA GOUKI MUGEN",
+  "folder": "Akuma Gouki",
+  "series": "SvC",
+  "archive": "SvC Ultimate MUGEN Roster -1084 Slots- by@XDeathwingSilenceX.rar"
+ },
+ {
+  "id": "mugen-svc-akuma2",
+  "name": "AKUMA2 MUGEN",
+  "folder": "Akuma2",
+  "series": "SvC",
+  "archive": "SvC Ultimate MUGEN Roster -1084 Slots- by@XDeathwingSilenceX.rar"
+ },
+ {
+  "id": "mugen-svc-akuma-dragoon316",
+  "name": "AKUMA DRAGOON316 MUGEN",
+  "folder": "Akuma[Dragoon316]",
+  "series": "SvC",
+  "archive": "SvC Ultimate MUGEN Roster -1084 Slots- by@XDeathwingSilenceX.rar"
+ },
+ {
+  "id": "mugen-svc-akuma-sz",
+  "name": "AKUMA SZ MUGEN",
+  "folder": "Akuma_SZ",
+  "series": "SvC",
+  "archive": "SvC Ultimate MUGEN Roster -1084 Slots- by@XDeathwingSilenceX.rar"
+ },
+ {
+  "id": "mugen-svc-alex",
+  "name": "ALEX MUGEN",
+  "folder": "Alex",
+  "series": "SvC",
+  "archive": "SvC Ultimate MUGEN Roster -1084 Slots- by@XDeathwingSilenceX.rar"
+ },
+ {
+  "id": "mugen-svc-alexa",
+  "name": "ALEXA MUGEN",
+  "folder": "AlexA",
+  "series": "SvC",
+  "archive": "SvC Ultimate MUGEN Roster -1084 Slots- by@XDeathwingSilenceX.rar"
+ },
+ {
+  "id": "mugen-svc-alexander-anderson",
+  "name": "ALEXANDER ANDERSON MUGEN",
+  "folder": "Alexander_Anderson",
+  "series": "SvC",
+  "archive": "SvC Ultimate MUGEN Roster -1084 Slots- by@XDeathwingSilenceX.rar"
+ },
+ {
+  "id": "mugen-svc-alice-rp",
+  "name": "ALICE RP MUGEN",
+  "folder": "Alice_RP",
+  "series": "SvC",
+  "archive": "SvC Ultimate MUGEN Roster -1084 Slots- by@XDeathwingSilenceX.rar"
+ },
+ {
+  "id": "mugen-svc-alucard",
+  "name": "ALUCARD MUGEN",
+  "folder": "Alucard",
+  "series": "SvC",
+  "archive": "SvC Ultimate MUGEN Roster -1084 Slots- by@XDeathwingSilenceX.rar"
+ },
+ {
+  "id": "mugen-svc-alucard2",
+  "name": "ALUCARD2 MUGEN",
+  "folder": "Alucard2",
+  "series": "SvC",
+  "archive": "SvC Ultimate MUGEN Roster -1084 Slots- by@XDeathwingSilenceX.rar"
+ },
+ {
+  "id": "mugen-svc-anderson",
+  "name": "ANDERSON MUGEN",
+  "folder": "Anderson",
+  "series": "SvC",
+  "archive": "SvC Ultimate MUGEN Roster -1084 Slots- by@XDeathwingSilenceX.rar"
+ },
+ {
+  "id": "mugen-svc-andy",
+  "name": "SVC ANDY MUGEN",
+  "folder": "Andy",
+  "series": "SvC",
+  "archive": "SvC Ultimate MUGEN Roster -1084 Slots- by@XDeathwingSilenceX.rar"
+ },
+ {
+  "id": "mugen-svc-andy2",
+  "name": "ANDY2 MUGEN",
+  "folder": "Andy2",
+  "series": "SvC",
+  "archive": "SvC Ultimate MUGEN Roster -1084 Slots- by@XDeathwingSilenceX.rar"
+ },
+ {
+  "id": "mugen-svc-anime-leo",
+  "name": "ANIME LEO MUGEN",
+  "folder": "Anime Leo",
+  "series": "SvC",
+  "archive": "SvC Ultimate MUGEN Roster -1084 Slots- by@XDeathwingSilenceX.rar"
+ },
+ {
+  "id": "mugen-svc-annu",
+  "name": "ANNU MUGEN",
+  "folder": "Annu",
+  "series": "SvC",
+  "archive": "SvC Ultimate MUGEN Roster -1084 Slots- by@XDeathwingSilenceX.rar"
+ },
+ {
+  "id": "mugen-svc-aragon",
+  "name": "ARAGON MUGEN",
+  "folder": "Aragon",
+  "series": "SvC",
+  "archive": "SvC Ultimate MUGEN Roster -1084 Slots- by@XDeathwingSilenceX.rar"
+ },
+ {
+  "id": "mugen-svc-archangel",
+  "name": "ARCHANGEL MUGEN",
+  "folder": "Archangel",
+  "series": "SvC",
+  "archive": "SvC Ultimate MUGEN Roster -1084 Slots- by@XDeathwingSilenceX.rar"
+ },
+ {
+  "id": "mugen-svc-arcueid",
+  "name": "ARCUEID MUGEN",
+  "folder": "Arcueid",
+  "series": "SvC",
+  "archive": "SvC Ultimate MUGEN Roster -1084 Slots- by@XDeathwingSilenceX.rar"
+ },
+ {
+  "id": "mugen-svc-arrange-ayu",
+  "name": "ARRANGE AYU MUGEN",
+  "folder": "Arrange_Ayu",
+  "series": "SvC",
+  "archive": "SvC Ultimate MUGEN Roster -1084 Slots- by@XDeathwingSilenceX.rar"
+ },
+ {
+  "id": "mugen-svc-arrange-kano",
+  "name": "ARRANGE KANO MUGEN",
+  "folder": "Arrange_Kano",
+  "series": "SvC",
+  "archive": "SvC Ultimate MUGEN Roster -1084 Slots- by@XDeathwingSilenceX.rar"
+ },
+ {
+  "id": "mugen-svc-arrange-marisa",
+  "name": "ARRANGE MARISA MUGEN",
+  "folder": "Arrange_Marisa",
+  "series": "SvC",
+  "archive": "SvC Ultimate MUGEN Roster -1084 Slots- by@XDeathwingSilenceX.rar"
+ },
+ {
+  "id": "mugen-svc-arrange-mishio",
+  "name": "ARRANGE MISHIO MUGEN",
+  "folder": "Arrange_Mishio",
+  "series": "SvC",
+  "archive": "SvC Ultimate MUGEN Roster -1084 Slots- by@XDeathwingSilenceX.rar"
+ },
+ {
+  "id": "mugen-svc-arrange-misuzu",
+  "name": "ARRANGE MISUZU MUGEN",
+  "folder": "Arrange_Misuzu",
+  "series": "SvC",
+  "archive": "SvC Ultimate MUGEN Roster -1084 Slots- by@XDeathwingSilenceX.rar"
+ },
+ {
+  "id": "mugen-svc-arrange-remilia",
+  "name": "ARRANGE REMILIA MUGEN",
+  "folder": "Arrange_Remilia",
+  "series": "SvC",
+  "archive": "SvC Ultimate MUGEN Roster -1084 Slots- by@XDeathwingSilenceX.rar"
+ },
+ {
+  "id": "mugen-svc-arrange-shiori",
+  "name": "ARRANGE SHIORI MUGEN",
+  "folder": "Arrange_Shiori",
+  "series": "SvC",
+  "archive": "SvC Ultimate MUGEN Roster -1084 Slots- by@XDeathwingSilenceX.rar"
+ },
+ {
+  "id": "mugen-svc-arrange-unknown",
+  "name": "ARRANGE UNKNOWN MUGEN",
+  "folder": "Arrange_Unknown",
+  "series": "SvC",
+  "archive": "SvC Ultimate MUGEN Roster -1084 Slots- by@XDeathwingSilenceX.rar"
+ },
+ {
+  "id": "mugen-svc-a-mizuchi-kofa",
+  "name": "A MIZUCHI KOFA MUGEN",
+  "folder": "a-mizuchi-kofa",
+  "series": "SvC",
+  "archive": "SvC Ultimate MUGEN Roster -1084 Slots- by@XDeathwingSilenceX.rar"
+ },
+ {
+  "id": "mugen-svc-a0sak",
+  "name": "A0SAK MUGEN",
+  "folder": "a0sak",
+  "series": "SvC",
+  "archive": "SvC Ultimate MUGEN Roster -1084 Slots- by@XDeathwingSilenceX.rar"
+ },
+ {
+  "id": "mugen-svc-abobo",
+  "name": "ABOBO MUGEN",
+  "folder": "abobo",
+  "series": "SvC",
+  "archive": "SvC Ultimate MUGEN Roster -1084 Slots- by@XDeathwingSilenceX.rar"
+ },
+ {
+  "id": "mugen-svc-ada-wong-kofa",
+  "name": "ADA WONG KOFA MUGEN",
+  "folder": "ada-wong-kofa",
+  "series": "SvC",
+  "archive": "SvC Ultimate MUGEN Roster -1084 Slots- by@XDeathwingSilenceX.rar"
+ },
+ {
+  "id": "mugen-svc-adel-boss-kofa",
+  "name": "ADEL BOSS KOFA MUGEN",
+  "folder": "adel-boss-kofa",
+  "series": "SvC",
+  "archive": "SvC Ultimate MUGEN Roster -1084 Slots- by@XDeathwingSilenceX.rar"
+ },
+ {
+  "id": "mugen-svc-adel-boss2-kofa",
+  "name": "ADEL BOSS2 KOFA MUGEN",
+  "folder": "adel-boss2-kofa",
+  "series": "SvC",
+  "archive": "SvC Ultimate MUGEN Roster -1084 Slots- by@XDeathwingSilenceX.rar"
+ },
+ {
+  "id": "mugen-svc-adon",
+  "name": "SVC ADON MUGEN",
+  "folder": "adon",
+  "series": "SvC",
+  "archive": "SvC Ultimate MUGEN Roster -1084 Slots- by@XDeathwingSilenceX.rar"
+ },
+ {
+  "id": "mugen-svc-adon2",
+  "name": "ADON2 MUGEN",
+  "folder": "adon2",
+  "series": "SvC",
+  "archive": "SvC Ultimate MUGEN Roster -1084 Slots- by@XDeathwingSilenceX.rar"
+ },
+ {
+  "id": "mugen-svc-agni-kofa",
+  "name": "AGNI KOFA MUGEN",
+  "folder": "agni-kofa",
+  "series": "SvC",
+  "archive": "SvC Ultimate MUGEN Roster -1084 Slots- by@XDeathwingSilenceX.rar"
+ },
+ {
+  "id": "mugen-svc-agrail-kofa",
+  "name": "AGRAIL KOFA MUGEN",
+  "folder": "agrail-kofa",
+  "series": "SvC",
+  "archive": "SvC Ultimate MUGEN Roster -1084 Slots- by@XDeathwingSilenceX.rar"
+ },
+ {
+  "id": "mugen-svc-aika-kofa",
+  "name": "AIKA KOFA MUGEN",
+  "folder": "aika-kofa",
+  "series": "SvC",
+  "archive": "SvC Ultimate MUGEN Roster -1084 Slots- by@XDeathwingSilenceX.rar"
+ },
+ {
+  "id": "mugen-svc-aika-mk-kofa",
+  "name": "AIKA MK KOFA MUGEN",
+  "folder": "aika-mk-kofa",
+  "series": "SvC",
+  "archive": "SvC Ultimate MUGEN Roster -1084 Slots- by@XDeathwingSilenceX.rar"
+ },
+ {
+  "id": "mugen-svc-akiha-yagami-kofa",
+  "name": "AKIHA YAGAMI KOFA MUGEN",
+  "folder": "akiha-yagami-kofa",
+  "series": "SvC",
+  "archive": "SvC Ultimate MUGEN Roster -1084 Slots- by@XDeathwingSilenceX.rar"
+ },
+ {
+  "id": "mugen-svc-akusanagi-kofa",
+  "name": "AKUSANAGI KOFA MUGEN",
+  "folder": "akusanagi-kofa",
+  "series": "SvC",
+  "archive": "SvC Ultimate MUGEN Roster -1084 Slots- by@XDeathwingSilenceX.rar"
+ },
+ {
+  "id": "mugen-svc-alice-carrol-kofa",
+  "name": "ALICE CARROL KOFA MUGEN",
+  "folder": "alice-carrol-kofa",
+  "series": "SvC",
+  "archive": "SvC Ultimate MUGEN Roster -1084 Slots- by@XDeathwingSilenceX.rar"
+ },
+ {
+  "id": "mugen-svc-alou-kofa",
+  "name": "ALOU KOFA MUGEN",
+  "folder": "alou-kofa",
+  "series": "SvC",
+  "archive": "SvC Ultimate MUGEN Roster -1084 Slots- by@XDeathwingSilenceX.rar"
+ },
+ {
+  "id": "mugen-svc-alphax-kofa",
+  "name": "ALPHAX KOFA MUGEN",
+  "folder": "alphax-kofa",
+  "series": "SvC",
+  "archive": "SvC Ultimate MUGEN Roster -1084 Slots- by@XDeathwingSilenceX.rar"
+ },
+ {
+  "id": "mugen-svc-aner-kofa",
+  "name": "ANER KOFA MUGEN",
+  "folder": "aner-kofa",
+  "series": "SvC",
+  "archive": "SvC Ultimate MUGEN Roster -1084 Slots- by@XDeathwingSilenceX.rar"
+ },
+ {
+  "id": "mugen-svc-aner-rolange-kofa",
+  "name": "ANER ROLANGE KOFA MUGEN",
+  "folder": "aner-rolange-kofa",
+  "series": "SvC",
+  "archive": "SvC Ultimate MUGEN Roster -1084 Slots- by@XDeathwingSilenceX.rar"
+ },
+ {
+  "id": "mugen-svc-angelique-kofa",
+  "name": "ANGELIQUE KOFA MUGEN",
+  "folder": "angelique-kofa",
+  "series": "SvC",
+  "archive": "SvC Ultimate MUGEN Roster -1084 Slots- by@XDeathwingSilenceX.rar"
+ },
+ {
+  "id": "mugen-svc-angry-joe-kofa",
+  "name": "ANGRY JOE KOFA MUGEN",
+  "folder": "angry-joe-kofa",
+  "series": "SvC",
+  "archive": "SvC Ultimate MUGEN Roster -1084 Slots- by@XDeathwingSilenceX.rar"
+ },
+ {
+  "id": "mugen-svc-anji-kofa",
+  "name": "ANJI KOFA MUGEN",
+  "folder": "anji-kofa",
+  "series": "SvC",
+  "archive": "SvC Ultimate MUGEN Roster -1084 Slots- by@XDeathwingSilenceX.rar"
+ },
+ {
+  "id": "mugen-svc-another-iori-kofa",
+  "name": "ANOTHER IORI KOFA MUGEN",
+  "folder": "another-iori-kofa",
+  "series": "SvC",
+  "archive": "SvC Ultimate MUGEN Roster -1084 Slots- by@XDeathwingSilenceX.rar"
+ },
+ {
+  "id": "mugen-svc-another-k-kofa",
+  "name": "ANOTHER K' KOFA MUGEN",
+  "folder": "another-k'-kofa",
+  "series": "SvC",
+  "archive": "SvC Ultimate MUGEN Roster -1084 Slots- by@XDeathwingSilenceX.rar"
+ },
+ {
+  "id": "mugen-svc-another-k-mi-kofa",
+  "name": "ANOTHER K' MI KOFA MUGEN",
+  "folder": "another-k'-mi-kofa",
+  "series": "SvC",
+  "archive": "SvC Ultimate MUGEN Roster -1084 Slots- by@XDeathwingSilenceX.rar"
+ },
+ {
+  "id": "mugen-svc-another-kim-kofa",
+  "name": "ANOTHER KIM KOFA MUGEN",
+  "folder": "another-kim-kofa",
+  "series": "SvC",
+  "archive": "SvC Ultimate MUGEN Roster -1084 Slots- by@XDeathwingSilenceX.rar"
+ },
+ {
+  "id": "mugen-svc-another-kyo-kofa",
+  "name": "ANOTHER KYO KOFA MUGEN",
+  "folder": "another-kyo-kofa",
+  "series": "SvC",
+  "archive": "SvC Ultimate MUGEN Roster -1084 Slots- by@XDeathwingSilenceX.rar"
+ },
+ {
+  "id": "mugen-svc-apollo-kofa",
+  "name": "APOLLO KOFA MUGEN",
+  "folder": "apollo-kofa",
+  "series": "SvC",
+  "archive": "SvC Ultimate MUGEN Roster -1084 Slots- by@XDeathwingSilenceX.rar"
+ },
+ {
+  "id": "mugen-svc-ash-kofa",
+  "name": "ASH KOFA MUGEN",
+  "folder": "ash-kofa",
+  "series": "SvC",
+  "archive": "SvC Ultimate MUGEN Roster -1084 Slots- by@XDeathwingSilenceX.rar"
+ },
+ {
+  "id": "mugen-svc-ash-williams-kofa",
+  "name": "ASH WILLIAMS KOFA MUGEN",
+  "folder": "ash-williams-kofa",
+  "series": "SvC",
+  "archive": "SvC Ultimate MUGEN Roster -1084 Slots- by@XDeathwingSilenceX.rar"
+ },
+ {
+  "id": "mugen-svc-asuka-kofa",
+  "name": "ASUKA KOFA MUGEN",
+  "folder": "asuka-kofa",
+  "series": "SvC",
+  "archive": "SvC Ultimate MUGEN Roster -1084 Slots- by@XDeathwingSilenceX.rar"
+ },
+ {
+  "id": "mugen-svc-axl",
+  "name": "SVC AXL MUGEN",
+  "folder": "AXL",
+  "series": "SvC",
+  "archive": "SvC Ultimate MUGEN Roster -1084 Slots- by@XDeathwingSilenceX.rar"
+ },
+ {
+  "id": "mugen-svc-a-abe",
+  "name": "A ABE MUGEN",
+  "folder": "A_Abe",
+  "series": "SvC",
+  "archive": "SvC Ultimate MUGEN Roster -1084 Slots- by@XDeathwingSilenceX.rar"
+ },
+ {
+  "id": "mugen-svc-a-shiori",
+  "name": "A SHIORI MUGEN",
+  "folder": "A_Shiori",
+  "series": "SvC",
+  "archive": "SvC Ultimate MUGEN Roster -1084 Slots- by@XDeathwingSilenceX.rar"
+ },
+ {
+  "id": "mugen-svc-a-vlov-1-0",
+  "name": "A VLOV 1 0 MUGEN",
+  "folder": "A_Vlov_1.0",
+  "series": "SvC",
+  "archive": "SvC Ultimate MUGEN Roster -1084 Slots- by@XDeathwingSilenceX.rar"
+ },
+ {
+  "id": "mugen-svc-asuna-se",
+  "name": "ASUNA SE MUGEN",
+  "folder": "Asuna_SE",
+  "series": "SvC",
+  "archive": "SvC Ultimate MUGEN Roster -1084 Slots- by@XDeathwingSilenceX.rar"
+ },
+ {
+  "id": "mugen-svc-asuna-se-kimono",
+  "name": "ASUNA SE KIMONO MUGEN",
+  "folder": "Asuna_SE(Kimono)",
+  "series": "SvC",
+  "archive": "SvC Ultimate MUGEN Roster -1084 Slots- by@XDeathwingSilenceX.rar"
+ },
+ {
+  "id": "mugen-svc-athena-wp",
+  "name": "ATHENA WP MUGEN",
+  "folder": "Athena_WP",
+  "series": "SvC",
+  "archive": "SvC Ultimate MUGEN Roster -1084 Slots- by@XDeathwingSilenceX.rar"
+ },
+ {
+  "id": "mugen-svc-baom",
+  "name": "BAOM MUGEN",
+  "folder": "BAOM",
+  "series": "SvC",
+  "archive": "SvC Ultimate MUGEN Roster -1084 Slots- by@XDeathwingSilenceX.rar"
+ },
+ {
+  "id": "mugen-svc-balance-ssj4vegeta",
+  "name": "BALANCE SSJ4VEGETA MUGEN",
+  "folder": "Balance SSJ4Vegeta",
+  "series": "SvC",
+  "archive": "SvC Ultimate MUGEN Roster -1084 Slots- by@XDeathwingSilenceX.rar"
+ },
+ {
+  "id": "mugen-svc-balrog",
+  "name": "SVC BALROG MUGEN",
+  "folder": "Balrog",
+  "series": "SvC",
+  "archive": "SvC Ultimate MUGEN Roster -1084 Slots- by@XDeathwingSilenceX.rar"
+ },
+ {
+  "id": "mugen-svc-asura-rugal-kofa",
+  "name": "ASURA RUGAL KOFA MUGEN",
+  "folder": "asura-rugal-kofa",
+  "series": "SvC",
+  "archive": "SvC Ultimate MUGEN Roster -1084 Slots- by@XDeathwingSilenceX.rar"
+ },
+ {
+  "id": "mugen-svc-atesa-kofa",
+  "name": "ATESA KOFA MUGEN",
+  "folder": "atesa-kofa",
+  "series": "SvC",
+  "archive": "SvC Ultimate MUGEN Roster -1084 Slots- by@XDeathwingSilenceX.rar"
+ },
+ {
+  "id": "mugen-svc-atesa2-kofa",
+  "name": "ATESA2 KOFA MUGEN",
+  "folder": "atesa2-kofa",
+  "series": "SvC",
+  "archive": "SvC Ultimate MUGEN Roster -1084 Slots- by@XDeathwingSilenceX.rar"
+ },
+ {
+  "id": "mugen-svc-athena-aio-kofa",
+  "name": "ATHENA AIO KOFA MUGEN",
+  "folder": "athena-aio-kofa",
+  "series": "SvC",
+  "archive": "SvC Ultimate MUGEN Roster -1084 Slots- by@XDeathwingSilenceX.rar"
+ },
+ {
+  "id": "mugen-svc-athena-heidern-kofa",
+  "name": "ATHENA HEIDERN KOFA MUGEN",
+  "folder": "athena-heidern-kofa",
+  "series": "SvC",
+  "archive": "SvC Ultimate MUGEN Roster -1084 Slots- by@XDeathwingSilenceX.rar"
+ },
+ {
+  "id": "mugen-svc-august-kofa",
+  "name": "AUGUST KOFA MUGEN",
+  "folder": "august-kofa",
+  "series": "SvC",
+  "archive": "SvC Ultimate MUGEN Roster -1084 Slots- by@XDeathwingSilenceX.rar"
+ },
+ {
+  "id": "mugen-svc-august2-kofa",
+  "name": "AUGUST2 KOFA MUGEN",
+  "folder": "august2-kofa",
+  "series": "SvC",
+  "archive": "SvC Ultimate MUGEN Roster -1084 Slots- by@XDeathwingSilenceX.rar"
+ },
+ {
+  "id": "mugen-svc-aura-crucifix-kofa",
+  "name": "AURA CRUCIFIX KOFA MUGEN",
+  "folder": "aura-crucifix-kofa",
+  "series": "SvC",
+  "archive": "SvC Ultimate MUGEN Roster -1084 Slots- by@XDeathwingSilenceX.rar"
+ },
+ {
+  "id": "mugen-svc-aura-kofa",
+  "name": "AURA KOFA MUGEN",
+  "folder": "aura-kofa",
+  "series": "SvC",
+  "archive": "SvC Ultimate MUGEN Roster -1084 Slots- by@XDeathwingSilenceX.rar"
+ },
+ {
+  "id": "mugen-svc-axel-stone",
+  "name": "AXEL STONE MUGEN",
+  "folder": "axel_stone",
+  "series": "SvC",
+  "archive": "SvC Ultimate MUGEN Roster -1084 Slots- by@XDeathwingSilenceX.rar"
+ },
+ {
+  "id": "mugen-svc-azel-kofa",
+  "name": "AZEL KOFA MUGEN",
+  "folder": "azel-kofa",
+  "series": "SvC",
+  "archive": "SvC Ultimate MUGEN Roster -1084 Slots- by@XDeathwingSilenceX.rar"
+ },
+ {
+  "id": "mugen-svc-b-rugal-kofa",
+  "name": "B RUGAL KOFA MUGEN",
+  "folder": "b-rugal-kofa",
+  "series": "SvC",
+  "archive": "SvC Ultimate MUGEN Roster -1084 Slots- by@XDeathwingSilenceX.rar"
+ },
+ {
+  "id": "mugen-svc-baki-kofa",
+  "name": "BAKI KOFA MUGEN",
+  "folder": "baki-kofa",
+  "series": "SvC",
+  "archive": "SvC Ultimate MUGEN Roster -1084 Slots- by@XDeathwingSilenceX.rar"
+ },
+ {
+  "id": "mugen-svc-balto-kofa",
+  "name": "BALTO KOFA MUGEN",
+  "folder": "balto-kofa",
+  "series": "SvC",
+  "archive": "SvC Ultimate MUGEN Roster -1084 Slots- by@XDeathwingSilenceX.rar"
+ },
+ {
+  "id": "mugen-svc-basara-kofa",
+  "name": "BASARA KOFA MUGEN",
+  "folder": "basara-kofa",
+  "series": "SvC",
+  "archive": "SvC Ultimate MUGEN Roster -1084 Slots- by@XDeathwingSilenceX.rar"
+ },
+ {
+  "id": "mugen-svc-battle-suit-kofa",
+  "name": "BATTLE SUIT KOFA MUGEN",
+  "folder": "battle-suit-kofa",
+  "series": "SvC",
+  "archive": "SvC Ultimate MUGEN Roster -1084 Slots- by@XDeathwingSilenceX.rar"
+ },
+ {
+  "id": "mugen-kof-ryo-2",
+  "name": "RYO 2 MUGEN",
+  "folder": "KOF_Ryo 2",
+  "series": "KOF",
+  "archive": "put in chars\u00b2.rar"
+ },
+ {
+  "id": "mugen-mvc-gambit-ex",
+  "name": "GAMBIT EX MUGEN",
+  "folder": "MVC_Gambit EX",
+  "series": "MVC",
+  "archive": "put in chars\u00b2.rar"
+ },
+ {
+  "id": "mugen-svc-akiha-tohno",
+  "name": "AKIHA TOHNO MUGEN",
+  "folder": "Akiha Tohno",
+  "series": "SvC",
+  "archive": "SvC Ultimate MUGEN Roster -1084 Slots- by@XDeathwingSilenceX.rar"
+ },
+ {
+  "id": "mugen-svc-arcueid-brunestud",
+  "name": "ARCUEID BRUNESTUD MUGEN",
+  "folder": "Arcueid Brunestud",
+  "series": "SvC",
+  "archive": "SvC Ultimate MUGEN Roster -1084 Slots- by@XDeathwingSilenceX.rar"
+ },
+ {
+  "id": "mugen-ggx-leopaldon",
+  "name": "LEOPALDON MUGEN",
+  "folder": "GGX_Leopaldon",
+  "series": "GGX",
+  "archive": "chars.rar"
+ },
+ {
+  "id": "mugen-mvc-onslaught",
+  "name": "ONSLAUGHT MUGEN",
+  "folder": "MVC_Onslaught",
+  "series": "MVC",
+  "archive": "put in chars\u00b2.rar"
+ }
+]

@@ -1,0 +1,93 @@
+{
+ "name": "VANISH",
+ "source": "KOF TM Special Ver Final/stages/VANISH.def + VANISH.sff",
+ "virtualWidth": 640,
+ "virtualHeight": 480,
+ "scale": 0.75,
+ "offsetY": -8,
+ "groundY": 326,
+ "cameraCenter": 480,
+ "cameraFactor": 0.08,
+ "images": [
+  "cloud.png",
+  "graveyard.png",
+  "ruins.png",
+  "foreground.png",
+  "feather-0.png",
+  "feather-1.png",
+  "feather-2.png",
+  "feather-3.png",
+  "feather-4.png",
+  "feather-5.png",
+  "feather-6.png",
+  "feather-7.png",
+  "feather-8.png",
+  "feather-9.png",
+  "ember-0.png",
+  "ember-1.png",
+  "ember-2.png",
+  "mote-0.png",
+  "mote-1.png",
+  "mote-2.png"
+ ],
+ "layers": [
+  {
+   "image": "cloud.png",
+   "relX": -541,
+   "relY": -234,
+   "delta": [
+    1.2,
+    1.3
+   ]
+  },
+  {
+   "image": "graveyard.png",
+   "relX": -570,
+   "relY": -21,
+   "delta": [
+    1.7,
+    1.8
+   ]
+  },
+  {
+   "image": "ruins.png",
+   "relX": -640,
+   "relY": -16,
+   "delta": [
+    2.0,
+    2.0
+   ]
+  },
+  {
+   "image": "foreground.png",
+   "relX": 427,
+   "relY": 381,
+   "delta": [
+    2.0,
+    2.0
+   ]
+  }
+ ],
+ "feathers": [
+  "feather-0.png",
+  "feather-1.png",
+  "feather-2.png",
+  "feather-3.png",
+  "feather-4.png",
+  "feather-5.png",
+  "feather-6.png",
+  "feather-7.png",
+  "feather-8.png",
+  "feather-9.png"
+ ],
+ "embers": [
+  "ember-0.png",
+  "ember-1.png",
+  "ember-2.png"
+ ],
+ "motes": [
+  "mote-0.png",
+  "mote-1.png",
+  "mote-2.png"
+ ]
+}

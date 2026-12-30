@@ -1,0 +1,13 @@
+{
+  "name": "sheet-fighter-tools",
+  "private": true,
+  "scripts": {
+    "build": "vite build",
+    "dev": "vite",
+    "live:mugen": "node tools/run_mugen_live.mjs --missing --out build/mugen/live-new.json"
+  },
+  "devDependencies": {
+    "playwright": "1.66.0",
+    "vite": "8.4.5"
+  }
+}

@@ -1,0 +1,1007 @@
+{
+ "note": "Observed reasons and evidence for listed pack folders that are not in tools/mugen_sources.json. Added by hand from archive listing/importer observations; tools/build_mugen_inventory.py refuses to build if any listed-but-unadded folder lacks an entry or an entry is stale.",
+ "skips": [
+  {
+   "archive": "put in chars\u00b2.rar",
+   "folder": "MVC_Abyss",
+   "code": "no_usable_action",
+   "reason": "AIR/CNS conversion leaves 4 fallback pose row(s) (block, hurt, jump, ko) with no usable animated frames: block: no CNS state mapping for block; AIR has no candidate action from [150, 151, 152, 153, 154, 155, 40]; hurt: no CNS state mapping for hurt; AIR has no candidate action from [5000, 5001, 5002, 5030, 5010]; jump: no CNS state mapping for jump; AIR has no candidate action from [40, 41, 42, 43, 50]; ko: no CNS state mapping for ko; AIR has no candidate action from [5100, 5101, 5102, 5110, 5111, 5120]",
+   "evidence": {
+    "fallback_reasons": {
+     "jump": "no CNS state mapping for jump; AIR has no candidate action from [40, 41, 42, 43, 50]",
+     "block": "no CNS state mapping for block; AIR has no candidate action from [150, 151, 152, 153, 154, 155, 40]",
+     "hurt": "no CNS state mapping for hurt; AIR has no candidate action from [5000, 5001, 5002, 5030, 5010]",
+     "ko": "no CNS state mapping for ko; AIR has no candidate action from [5100, 5101, 5102, 5110, 5111, 5120]"
+    }
+   }
+  },
+  {
+   "archive": "put in chars\u00b2.rar",
+   "folder": "MVC_Apocalypse",
+   "code": "no_usable_action",
+   "reason": "AIR/CNS conversion leaves 10 fallback pose row(s) (back, block, hp, hurt, jump, kick, ko, lp, special, walk) with no usable animated frames: back: no CNS state mapping for back; AIR candidate action(s) [21, 20, 0] have no usable frames; block: no CNS state mapping for block; AIR candidate action(s) [150, 151, 152, 40] have no usable frames; hp: CNS Statedef [210, 215, 205] maps only to AIR actions [0] with no usable frames; AIR has no candidate action from [210, 215, 205, 410, 420, 440]; hurt: no CNS state mapping for hurt; AIR candidate action(s) [5000, 5001, 5002, 5030, 5010] have no usable frames; jump: no CNS state mapping for jump; AIR candidate action(s) [40, 41, 42, 43] have no usable frames; kick: CNS Statedef [220, 230, 225] maps only to AIR actions [0] with no usable frames; AIR has no candidate action from [220, 230, 225, 235, 240, 250, 430, 440]; ko: no CNS state mapping for ko; AIR candidate action(s) [5100, 5101, 5110, 5120] have no usable frames; lp: CNS Statedef [200, 205] maps only to AIR actions [0] with no usable frames; AIR has no candidate action from [200, 205, 400, 430, 600]; special: no CNS Statedef for special state(s) [1000, 1100, 1050, 1200, 1400, 1600, 2000, 2100, 2200, 3000, 3100, 3900, 4000, 500, 501, 503, 504, 505, 6000, 6100, 6500, 7000]; AIR has no candidate action from [1000, 1100, 1050, 1200, 1400, 1600, 2000, 2100, 2200]; walk: no CNS state mapping for walk; AIR candidate action(s) [20, 21, 0] have no usable frames",
+   "evidence": {
+    "fallback_reasons": {
+     "walk": "no CNS state mapping for walk; AIR candidate action(s) [20, 21, 0] have no usable frames",
+     "back": "no CNS state mapping for back; AIR candidate action(s) [21, 20, 0] have no usable frames",
+     "jump": "no CNS state mapping for jump; AIR candidate action(s) [40, 41, 42, 43] have no usable frames",
+     "lp": "CNS Statedef [200, 205] maps only to AIR actions [0] with no usable frames; AIR has no candidate action from [200, 205, 400, 430, 600]",
+     "hp": "CNS Statedef [210, 215, 205] maps only to AIR actions [0] with no usable frames; AIR has no candidate action from [210, 215, 205, 410, 420, 440]",
+     "kick": "CNS Statedef [220, 230, 225] maps only to AIR actions [0] with no usable frames; AIR has no candidate action from [220, 230, 225, 235, 240, 250, 430, 440]",
+     "special": "no CNS Statedef for special state(s) [1000, 1100, 1050, 1200, 1400, 1600, 2000, 2100, 2200, 3000, 3100, 3900, 4000, 500, 501, 503, 504, 505, 6000, 6100, 6500, 7000]; AIR has no candidate action from [1000, 1100, 1050, 1200, 1400, 1600, 2000, 2100, 2200]",
+     "block": "no CNS state mapping for block; AIR candidate action(s) [150, 151, 152, 40] have no usable frames",
+     "hurt": "no CNS state mapping for hurt; AIR candidate action(s) [5000, 5001, 5002, 5030, 5010] have no usable frames",
+     "ko": "no CNS state mapping for ko; AIR candidate action(s) [5100, 5101, 5110, 5120] have no usable frames"
+    }
+   }
+  },
+  {
+   "archive": "SvC Ultimate MUGEN Roster -1084 Slots- by@XDeathwingSilenceX.rar",
+   "folder": "- Extravaganza -",
+   "code": "missing_required_air",
+   "reason": "missing required file(s) .air; observed archive extensions: act, bat, cc, cns, def, ico, inc, ini, mp3, sff, snd, st, txt",
+   "evidence": {
+    "missing": [
+     ".air"
+    ],
+    "observed_extensions": [
+     "act",
+     "bat",
+     "cc",
+     "cns",
+     "def",
+     "ico",
+     "inc",
+     "ini",
+     "mp3",
+     "sff",
+     "snd",
+     "st",
+     "txt"
+    ],
+    "listing": "tools/mugen_inventory.json / drive listing scope"
+   }
+  },
+  {
+   "archive": "SvC Ultimate MUGEN Roster -1084 Slots- by@XDeathwingSilenceX.rar",
+   "folder": "AMBUSH",
+   "code": "no_usable_action",
+   "reason": "AIR/CNS conversion leaves 11 fallback pose row(s) (back, block, hp, hurt, jump, kick, ko, lp, taunt, walk, win) with no usable animated frames: back: no CNS state mapping for back; AIR candidate action(s) [21, 20, 0] have no usable frames; block: no CNS state mapping for block; AIR candidate action(s) [150, 151, 152, 40] have no usable frames; hp: no CNS Statedef for hp state(s) [210, 215, 211, 216, 205, 212, 213]; AIR has no candidate action from [210, 215, 205, 410, 420, 440]; hurt: no CNS state mapping for hurt; AIR candidate action(s) [5000, 5001, 5002, 5030, 5010] have no usable frames; jump: no CNS state mapping for jump; AIR candidate action(s) [40, 41, 42, 43] have no usable frames; kick: no CNS Statedef for kick state(s) [220, 230, 231, 225, 235, 236, 240, 245, 246, 250, 430, 440]; AIR has no candidate action from [220, 230, 225, 235, 240, 250, 430, 440]; ko: no CNS state mapping for ko; AIR candidate action(s) [5100, 5101, 5110, 5120] have no usable frames; lp: no CNS Statedef for lp state(s) [200, 205, 211, 201, 202, 203]; AIR has no candidate action from [200, 205, 400, 430, 600]; taunt: no CNS Statedef for taunt state(s) [195]; AIR candidate action(s) [190] have no usable frames; walk: no CNS state mapping for walk; AIR candidate action(s) [20, 21, 0] have no usable frames; win: CNS Statedef [180, 190, 170] maps only to AIR actions [0] with no usable frames; AIR candidate action(s) [190] have no usable frames",
+   "evidence": {
+    "fallback_reasons": {
+     "walk": "no CNS state mapping for walk; AIR candidate action(s) [20, 21, 0] have no usable frames",
+     "back": "no CNS state mapping for back; AIR candidate action(s) [21, 20, 0] have no usable frames",
+     "jump": "no CNS state mapping for jump; AIR candidate action(s) [40, 41, 42, 43] have no usable frames",
+     "lp": "no CNS Statedef for lp state(s) [200, 205, 211, 201, 202, 203]; AIR has no candidate action from [200, 205, 400, 430, 600]",
+     "hp": "no CNS Statedef for hp state(s) [210, 215, 211, 216, 205, 212, 213]; AIR has no candidate action from [210, 215, 205, 410, 420, 440]",
+     "kick": "no CNS Statedef for kick state(s) [220, 230, 231, 225, 235, 236, 240, 245, 246, 250, 430, 440]; AIR has no candidate action from [220, 230, 225, 235, 240, 250, 430, 440]",
+     "block": "no CNS state mapping for block; AIR candidate action(s) [150, 151, 152, 40] have no usable frames",
+     "hurt": "no CNS state mapping for hurt; AIR candidate action(s) [5000, 5001, 5002, 5030, 5010] have no usable frames",
+     "ko": "no CNS state mapping for ko; AIR candidate action(s) [5100, 5101, 5110, 5120] have no usable frames",
+     "win": "CNS Statedef [180, 190, 170] maps only to AIR actions [0] with no usable frames; AIR candidate action(s) [190] have no usable frames",
+     "taunt": "no CNS Statedef for taunt state(s) [195]; AIR candidate action(s) [190] have no usable frames"
+    }
+   }
+  },
+  {
+   "archive": "SvC Ultimate MUGEN Roster -1084 Slots- by@XDeathwingSilenceX.rar",
+   "folder": "BAIKEN",
+   "code": "host_quota_refused",
+   "reason": "Google Drive refused archive extraction request HTTP 200 'Google Drive - Quota exceeded' for bytes=1610735377-1614929680 after 160 attempt(s); observed 2040 byte HTML refusal, no pack files obtained",
+   "evidence": {
+    "http_status": 200,
+    "title": "Google Drive - Quota exceeded",
+    "bytes": 2040,
+    "sha256": "2e27f9d24e826ab6cffb07c8e004298ab0ea7aebc16c35b3cd8b1dbd30c863ca",
+    "request_range": "bytes=1610735377-1614929680",
+    "offset": 1610735377,
+    "length": 4194304,
+    "attempts": 160,
+    "first_observed_utc": "2026-12-15T23:03:06Z",
+    "last_observed_utc": "2026-12-15T23:03:06Z",
+    "archive_bytes": 25490766375,
+    "listing_scope": "tools/mugen_archives.json"
+   }
+  },
+  {
+   "archive": "SvC Ultimate MUGEN Roster -1084 Slots- by@XDeathwingSilenceX.rar",
+   "folder": "BEW_Karin",
+   "code": "host_quota_refused",
+   "reason": "Google Drive refused archive extraction request HTTP 200 'Google Drive - Quota exceeded' for bytes=1848243877-1848244600 after 160 attempt(s); observed 2040 byte HTML refusal, no pack files obtained",
+   "evidence": {
+    "http_status": 200,
+    "title": "Google Drive - Quota exceeded",
+    "bytes": 2040,
+    "sha256": "5079ecc6ba31fd44e23632f10ff57a78b529e2a12762b69ed44dd9392d9aca33",
+    "request_range": "bytes=1848243877-1848244600",
+    "offset": 1848243877,
+    "length": 724,
+    "attempts": 160,
+    "first_observed_utc": "2026-12-15T23:03:32Z",
+    "last_observed_utc": "2026-12-15T23:03:32Z",
+    "archive_bytes": 25490766375,
+    "listing_scope": "tools/mugen_archives.json"
+   }
+  },
+  {
+   "archive": "SvC Ultimate MUGEN Roster -1084 Slots- by@XDeathwingSilenceX.rar",
+   "folder": "BR riku2(hilton garden)",
+   "code": "host_quota_refused",
+   "reason": "Google Drive refused archive extraction request HTTP 200 'Google Drive - Quota exceeded' for bytes=2138974874-2138977217 after 160 attempt(s); observed 2040 byte HTML refusal, no pack files obtained",
+   "evidence": {
+    "http_status": 200,
+    "title": "Google Drive - Quota exceeded",
+    "bytes": 2040,
+    "sha256": "87a4cd980428a5d4bbc45dab529fa904e7a6ed1dcc58422402faf9a73cf74d7d",
+    "request_range": "bytes=2138974874-2138977217",
+    "offset": 2138974874,
+    "length": 2344,
+    "attempts": 160,
+    "first_observed_utc": "2026-12-15T23:03:04Z",
+    "last_observed_utc": "2026-12-15T23:03:04Z",
+    "archive_bytes": 25490766375,
+    "listing_scope": "tools/mugen_archives.json"
+   }
+  },
+  {
+   "archive": "SvC Ultimate MUGEN Roster -1084 Slots- by@XDeathwingSilenceX.rar",
+   "folder": "BRIDGET",
+   "code": "host_quota_refused",
+   "reason": "Google Drive refused archive extraction request HTTP 200 'Google Drive - Quota exceeded' for bytes=0-7 after 160 attempt(s); observed 2040 byte HTML refusal, no pack files obtained",
+   "evidence": {
+    "http_status": 200,
+    "title": "Google Drive - Quota exceeded",
+    "bytes": 2040,
+    "sha256": "d935a4ca96f335b12509ad2da7911f301e5a3f8f45782e8bfaf9b69cada602ca",
+    "request_range": "bytes=0-7",
+    "offset": 0,
+    "length": 8,
+    "attempts": 160,
+    "first_observed_utc": "2026-12-15T23:05:52Z",
+    "last_observed_utc": "2026-12-15T23:05:52Z",
+    "archive_bytes": 25490766375,
+    "listing_scope": "tools/mugen_archives.json"
+   }
+  },
+  {
+   "archive": "SvC Ultimate MUGEN Roster -1084 Slots- by@XDeathwingSilenceX.rar",
+   "folder": "Babidi",
+   "code": "host_quota_refused",
+   "reason": "Google Drive refused archive extraction request HTTP 200 'Google Drive - Quota exceeded' for bytes=1574782240-1575804986 after 160 attempt(s); observed 2040 byte HTML refusal, no pack files obtained",
+   "evidence": {
+    "http_status": 200,
+    "title": "Google Drive - Quota exceeded",
+    "bytes": 2040,
+    "sha256": "45b80eeba97f020cb7a2cbd3d2649dc6cfef90d82259716ae20d4655d390a90d",
+    "request_range": "bytes=1574782240-1575804986",
+    "offset": 1574782240,
+    "length": 1022747,
+    "attempts": 160,
+    "first_observed_utc": "2026-12-15T23:02:48Z",
+    "last_observed_utc": "2026-12-15T23:02:48Z",
+    "archive_bytes": 25490766375,
+    "listing_scope": "tools/mugen_archives.json"
+   }
+  },
+  {
+   "archive": "SvC Ultimate MUGEN Roster -1084 Slots- by@XDeathwingSilenceX.rar",
+   "folder": "Baraka",
+   "code": "host_quota_refused",
+   "reason": "Google Drive refused archive extraction request HTTP 200 'Google Drive - Quota exceeded' for bytes=1695379986-1695382855 after 160 attempt(s); observed 2040 byte HTML refusal, no pack files obtained",
+   "evidence": {
+    "http_status": 200,
+    "title": "Google Drive - Quota exceeded",
+    "bytes": 2040,
+    "sha256": "2db1c46c5d130ae49d27969433017a6af83bdc995922625518718cabc3947628",
+    "request_range": "bytes=1695379986-1695382855",
+    "offset": 1695379986,
+    "length": 2870,
+    "attempts": 160,
+    "first_observed_utc": "2026-12-15T23:03:00Z",
+    "last_observed_utc": "2026-12-15T23:03:00Z",
+    "archive_bytes": 25490766375,
+    "listing_scope": "tools/mugen_archives.json"
+   }
+  },
+  {
+   "archive": "SvC Ultimate MUGEN Roster -1084 Slots- by@XDeathwingSilenceX.rar",
+   "folder": "Batsu",
+   "code": "host_quota_refused",
+   "reason": "Google Drive refused archive extraction request HTTP 200 'Google Drive - Quota exceeded' for bytes=1748578477-1750625854 after 160 attempt(s); observed 2040 byte HTML refusal, no pack files obtained",
+   "evidence": {
+    "http_status": 200,
+    "title": "Google Drive - Quota exceeded",
+    "bytes": 2040,
+    "sha256": "c6f92352fd0963d79f3bdfd9ccddb64fd83bf406214ae9ce825b48079d1d6781",
+    "request_range": "bytes=1748578477-1750625854",
+    "offset": 1748578477,
+    "length": 2047378,
+    "attempts": 160,
+    "first_observed_utc": "2026-12-15T23:02:58Z",
+    "last_observed_utc": "2026-12-15T23:02:58Z",
+    "archive_bytes": 25490766375,
+    "listing_scope": "tools/mugen_archives.json"
+   }
+  },
+  {
+   "archive": "SvC Ultimate MUGEN Roster -1084 Slots- by@XDeathwingSilenceX.rar",
+   "folder": "Batsu_MEMO",
+   "code": "host_quota_refused",
+   "reason": "Google Drive refused archive extraction request HTTP 200 'Google Drive - Quota exceeded' for bytes=1757855595-1757861049 after 160 attempt(s); observed 2040 byte HTML refusal, no pack files obtained",
+   "evidence": {
+    "http_status": 200,
+    "title": "Google Drive - Quota exceeded",
+    "bytes": 2040,
+    "sha256": "f6eca95303bcb2ab27ecc8b5a8330503a371c887bdb8bb18631adabb89d35dd8",
+    "request_range": "bytes=1757855595-1757861049",
+    "offset": 1757855595,
+    "length": 5455,
+    "attempts": 160,
+    "first_observed_utc": "2026-12-15T23:03:04Z",
+    "last_observed_utc": "2026-12-15T23:03:04Z",
+    "archive_bytes": 25490766375,
+    "listing_scope": "tools/mugen_archives.json"
+   }
+  },
+  {
+   "archive": "SvC Ultimate MUGEN Roster -1084 Slots- by@XDeathwingSilenceX.rar",
+   "folder": "Beerus",
+   "code": "host_quota_refused",
+   "reason": "Google Drive refused archive extraction request HTTP 200 'Google Drive - Quota exceeded' for bytes=1788922900-1788923648 after 160 attempt(s); observed 2040 byte HTML refusal, no pack files obtained",
+   "evidence": {
+    "http_status": 200,
+    "title": "Google Drive - Quota exceeded",
+    "bytes": 2040,
+    "sha256": "4303fcc426ae1362c713f4757314b273a97a34fe8a35e6f36d1c67283fde5fac",
+    "request_range": "bytes=1788922900-1788923648",
+    "offset": 1788922900,
+    "length": 749,
+    "attempts": 160,
+    "first_observed_utc": "2026-12-15T23:03:01Z",
+    "last_observed_utc": "2026-12-15T23:03:01Z",
+    "archive_bytes": 25490766375,
+    "listing_scope": "tools/mugen_archives.json"
+   }
+  },
+  {
+   "archive": "SvC Ultimate MUGEN Roster -1084 Slots- by@XDeathwingSilenceX.rar",
+   "folder": "Benimaru",
+   "code": "host_quota_refused",
+   "reason": "Google Drive refused archive extraction request HTTP 200 'Google Drive - Quota exceeded' for bytes=1796679788-1796680466 after 160 attempt(s); observed 2040 byte HTML refusal, no pack files obtained",
+   "evidence": {
+    "http_status": 200,
+    "title": "Google Drive - Quota exceeded",
+    "bytes": 2040,
+    "sha256": "52238c762ca1ca34ed9513d11f1790a7c2cc9cd8ccc35dc2b5963e58a75829db",
+    "request_range": "bytes=1796679788-1796680466",
+    "offset": 1796679788,
+    "length": 679,
+    "attempts": 160,
+    "first_observed_utc": "2026-12-15T23:03:00Z",
+    "last_observed_utc": "2026-12-15T23:03:00Z",
+    "archive_bytes": 25490766375,
+    "listing_scope": "tools/mugen_archives.json"
+   }
+  },
+  {
+   "archive": "SvC Ultimate MUGEN Roster -1084 Slots- by@XDeathwingSilenceX.rar",
+   "folder": "Benimaru2",
+   "code": "host_quota_refused",
+   "reason": "Google Drive refused archive extraction request HTTP 200 'Google Drive - Quota exceeded' for bytes=1801164511-1801164841 after 160 attempt(s); observed 2040 byte HTML refusal, no pack files obtained",
+   "evidence": {
+    "http_status": 200,
+    "title": "Google Drive - Quota exceeded",
+    "bytes": 2040,
+    "sha256": "37691bece537a7ebf1927ee00be0a106a53659283b8dd8c2c395847a96090c22",
+    "request_range": "bytes=1801164511-1801164841",
+    "offset": 1801164511,
+    "length": 331,
+    "attempts": 160,
+    "first_observed_utc": "2026-12-15T23:03:03Z",
+    "last_observed_utc": "2026-12-15T23:03:03Z",
+    "archive_bytes": 25490766375,
+    "listing_scope": "tools/mugen_archives.json"
+   }
+  },
+  {
+   "archive": "SvC Ultimate MUGEN Roster -1084 Slots- by@XDeathwingSilenceX.rar",
+   "folder": "Berserk-Rugal",
+   "code": "host_quota_refused",
+   "reason": "Google Drive refused archive extraction request HTTP 200 'Google Drive - Quota exceeded' for bytes=1809244697-1813439000 after 160 attempt(s); observed 2040 byte HTML refusal, no pack files obtained",
+   "evidence": {
+    "http_status": 200,
+    "title": "Google Drive - Quota exceeded",
+    "bytes": 2040,
+    "sha256": "6012fa16a872a2aeb54d1a6bd649bba7dbd4c17c859d24aafc9093a0b2793691",
+    "request_range": "bytes=1809244697-1813439000",
+    "offset": 1809244697,
+    "length": 4194304,
+    "attempts": 160,
+    "first_observed_utc": "2026-12-15T23:02:55Z",
+    "last_observed_utc": "2026-12-15T23:02:55Z",
+    "archive_bytes": 25490766375,
+    "listing_scope": "tools/mugen_archives.json"
+   }
+  },
+  {
+   "archive": "SvC Ultimate MUGEN Roster -1084 Slots- by@XDeathwingSilenceX.rar",
+   "folder": "Berserker_Misaki",
+   "code": "host_quota_refused",
+   "reason": "Google Drive refused archive extraction request HTTP 200 'Google Drive - Quota exceeded' for bytes=1825697995-1825709635 after 160 attempt(s); observed 2040 byte HTML refusal, no pack files obtained",
+   "evidence": {
+    "http_status": 200,
+    "title": "Google Drive - Quota exceeded",
+    "bytes": 2040,
+    "sha256": "67feb74f553e4702837ab5b9075e1ea48f4f7a663213d1f9649ef7a332edd2ad",
+    "request_range": "bytes=1825697995-1825709635",
+    "offset": 1825697995,
+    "length": 11641,
+    "attempts": 160,
+    "first_observed_utc": "2026-12-15T23:03:03Z",
+    "last_observed_utc": "2026-12-15T23:03:03Z",
+    "archive_bytes": 25490766375,
+    "listing_scope": "tools/mugen_archives.json"
+   }
+  },
+  {
+   "archive": "SvC Ultimate MUGEN Roster -1084 Slots- by@XDeathwingSilenceX.rar",
+   "folder": "Billy",
+   "code": "host_quota_refused",
+   "reason": "Google Drive refused archive extraction request HTTP 200 'Google Drive - Quota exceeded' for bytes=1903124980-1907316758 after 160 attempt(s); observed 2040 byte HTML refusal, no pack files obtained",
+   "evidence": {
+    "http_status": 200,
+    "title": "Google Drive - Quota exceeded",
+    "bytes": 2040,
+    "sha256": "c3320359831ab5655ac191df431c322485c6e8b6965cc2cc0536132c6c2b9a8a",
+    "request_range": "bytes=1903124980-1907316758",
+    "offset": 1903124980,
+    "length": 4191779,
+    "attempts": 160,
+    "first_observed_utc": "2026-12-15T23:02:59Z",
+    "last_observed_utc": "2026-12-15T23:02:59Z",
+    "archive_bytes": 25490766375,
+    "listing_scope": "tools/mugen_archives.json"
+   }
+  },
+  {
+   "archive": "SvC Ultimate MUGEN Roster -1084 Slots- by@XDeathwingSilenceX.rar",
+   "folder": "Birdie",
+   "code": "host_quota_refused",
+   "reason": "Google Drive refused archive extraction request HTTP 200 'Google Drive - Quota exceeded' for bytes=1954370675-1954371206 after 160 attempt(s); observed 2040 byte HTML refusal, no pack files obtained",
+   "evidence": {
+    "http_status": 200,
+    "title": "Google Drive - Quota exceeded",
+    "bytes": 2040,
+    "sha256": "dbee41a399e6dbfd08a14971a733a6270c9ab181fd79ee5ef6db6d443af3e6d7",
+    "request_range": "bytes=1954370675-1954371206",
+    "offset": 1954370675,
+    "length": 532,
+    "attempts": 160,
+    "first_observed_utc": "2026-12-15T23:03:07Z",
+    "last_observed_utc": "2026-12-15T23:03:07Z",
+    "archive_bytes": 25490766375,
+    "listing_scope": "tools/mugen_archives.json"
+   }
+  },
+  {
+   "archive": "SvC Ultimate MUGEN Roster -1084 Slots- by@XDeathwingSilenceX.rar",
+   "folder": "Birdie2",
+   "code": "host_quota_refused",
+   "reason": "Google Drive refused archive extraction request HTTP 200 'Google Drive - Quota exceeded' for bytes=1955148296-1959342599 after 160 attempt(s); observed 2040 byte HTML refusal, no pack files obtained",
+   "evidence": {
+    "http_status": 200,
+    "title": "Google Drive - Quota exceeded",
+    "bytes": 2040,
+    "sha256": "d3bfef35ceba5c813cee03b44c8ed1406e4ffd1ad1575de274708f8685e98df2",
+    "request_range": "bytes=1955148296-1959342599",
+    "offset": 1955148296,
+    "length": 4194304,
+    "attempts": 160,
+    "first_observed_utc": "2026-12-15T23:03:00Z",
+    "last_observed_utc": "2026-12-15T23:03:00Z",
+    "archive_bytes": 25490766375,
+    "listing_scope": "tools/mugen_archives.json"
+   }
+  },
+  {
+   "archive": "SvC Ultimate MUGEN Roster -1084 Slots- by@XDeathwingSilenceX.rar",
+   "folder": "Bison",
+   "code": "host_quota_refused",
+   "reason": "Google Drive refused archive extraction request HTTP 200 'Google Drive - Quota exceeded' for bytes=1962118214-1962118585 after 160 attempt(s); observed 2040 byte HTML refusal, no pack files obtained",
+   "evidence": {
+    "http_status": 200,
+    "title": "Google Drive - Quota exceeded",
+    "bytes": 2040,
+    "sha256": "a55128d4b5580aacba21ef95634a320963565a16ed58b29cf52b385c0164e651",
+    "request_range": "bytes=1962118214-1962118585",
+    "offset": 1962118214,
+    "length": 372,
+    "attempts": 160,
+    "first_observed_utc": "2026-12-15T23:03:08Z",
+    "last_observed_utc": "2026-12-15T23:03:08Z",
+    "archive_bytes": 25490766375,
+    "listing_scope": "tools/mugen_archives.json"
+   }
+  },
+  {
+   "archive": "SvC Ultimate MUGEN Roster -1084 Slots- by@XDeathwingSilenceX.rar",
+   "folder": "BlackPrincess_Tohka",
+   "code": "host_quota_refused",
+   "reason": "Google Drive refused archive extraction request HTTP 200 'Google Drive - Quota exceeded' for bytes=1979203673-1983397976 after 160 attempt(s); observed 2040 byte HTML refusal, no pack files obtained",
+   "evidence": {
+    "http_status": 200,
+    "title": "Google Drive - Quota exceeded",
+    "bytes": 2040,
+    "sha256": "8dbe8ec8e6f659cb30a2da4f85ac395d0ee8d5c88bff0f4cc598cca344d96550",
+    "request_range": "bytes=1979203673-1983397976",
+    "offset": 1979203673,
+    "length": 4194304,
+    "attempts": 160,
+    "first_observed_utc": "2026-12-15T23:02:55Z",
+    "last_observed_utc": "2026-12-15T23:02:55Z",
+    "archive_bytes": 25490766375,
+    "listing_scope": "tools/mugen_archives.json"
+   }
+  },
+  {
+   "archive": "SvC Ultimate MUGEN Roster -1084 Slots- by@XDeathwingSilenceX.rar",
+   "folder": "Blanka2",
+   "code": "host_quota_refused",
+   "reason": "Google Drive refused archive extraction request HTTP 200 'Google Drive - Quota exceeded' for bytes=2008045841-2008046082 after 160 attempt(s); observed 2040 byte HTML refusal, no pack files obtained",
+   "evidence": {
+    "http_status": 200,
+    "title": "Google Drive - Quota exceeded",
+    "bytes": 2040,
+    "sha256": "dce10ddc64d29731c6c9a099905c3de1a321026e7331dfbc5183a46179f171db",
+    "request_range": "bytes=2008045841-2008046082",
+    "offset": 2008045841,
+    "length": 242,
+    "attempts": 160,
+    "first_observed_utc": "2026-12-15T23:03:07Z",
+    "last_observed_utc": "2026-12-15T23:03:07Z",
+    "archive_bytes": 25490766375,
+    "listing_scope": "tools/mugen_archives.json"
+   }
+  },
+  {
+   "archive": "SvC Ultimate MUGEN Roster -1084 Slots- by@XDeathwingSilenceX.rar",
+   "folder": "Blanka[HyakkiGouryuu&MHZ]",
+   "code": "host_quota_refused",
+   "reason": "Google Drive refused archive extraction request HTTP 200 'Google Drive - Quota exceeded' for bytes=2020260573-2020263361 after 160 attempt(s); observed 2040 byte HTML refusal, no pack files obtained",
+   "evidence": {
+    "http_status": 200,
+    "title": "Google Drive - Quota exceeded",
+    "bytes": 2040,
+    "sha256": "b57d7d8e08665bb61a9e378632e87b45fd8c5c44c0393cbe047c6f846a0fd823",
+    "request_range": "bytes=2020260573-2020263361",
+    "offset": 2020260573,
+    "length": 2789,
+    "attempts": 160,
+    "first_observed_utc": "2026-12-15T23:03:05Z",
+    "last_observed_utc": "2026-12-15T23:03:05Z",
+    "archive_bytes": 25490766375,
+    "listing_scope": "tools/mugen_archives.json"
+   }
+  },
+  {
+   "archive": "SvC Ultimate MUGEN Roster -1084 Slots- by@XDeathwingSilenceX.rar",
+   "folder": "Bloo-1",
+   "code": "host_quota_refused",
+   "reason": "Google Drive refused archive extraction request HTTP 200 'Google Drive - Quota exceeded' for bytes=2028776903-2028777760 after 160 attempt(s); observed 2040 byte HTML refusal, no pack files obtained",
+   "evidence": {
+    "http_status": 200,
+    "title": "Google Drive - Quota exceeded",
+    "bytes": 2040,
+    "sha256": "c08373e094c5f5d91587e50fe865e8a25e30e0667d26c9b5ac01a91a501a09e4",
+    "request_range": "bytes=2028776903-2028777760",
+    "offset": 2028776903,
+    "length": 858,
+    "attempts": 160,
+    "first_observed_utc": "2026-12-15T23:03:08Z",
+    "last_observed_utc": "2026-12-15T23:03:08Z",
+    "archive_bytes": 25490766375,
+    "listing_scope": "tools/mugen_archives.json"
+   }
+  },
+  {
+   "archive": "SvC Ultimate MUGEN Roster -1084 Slots- by@XDeathwingSilenceX.rar",
+   "folder": "BloodSurge-Corpse",
+   "code": "host_quota_refused",
+   "reason": "Google Drive refused archive extraction request HTTP 200 'Google Drive - Quota exceeded' for bytes=2050519709-2050520028 after 160 attempt(s); observed 2040 byte HTML refusal, no pack files obtained",
+   "evidence": {
+    "http_status": 200,
+    "title": "Google Drive - Quota exceeded",
+    "bytes": 2040,
+    "sha256": "155eb9b4ab47b34d4574e2431b08f9b820be532da487e9e4da98c5a7da5d181f",
+    "request_range": "bytes=2050519709-2050520028",
+    "offset": 2050519709,
+    "length": 320,
+    "attempts": 160,
+    "first_observed_utc": "2026-12-15T23:03:05Z",
+    "last_observed_utc": "2026-12-15T23:03:05Z",
+    "archive_bytes": 25490766375,
+    "listing_scope": "tools/mugen_archives.json"
+   }
+  },
+  {
+   "archive": "SvC Ultimate MUGEN Roster -1084 Slots- by@XDeathwingSilenceX.rar",
+   "folder": "Blue Shinning Times",
+   "code": "host_quota_refused",
+   "reason": "Google Drive refused archive extraction request HTTP 200 'Google Drive - Quota exceeded' for bytes=2062133932-2062138119 after 160 attempt(s); observed 2040 byte HTML refusal, no pack files obtained",
+   "evidence": {
+    "http_status": 200,
+    "title": "Google Drive - Quota exceeded",
+    "bytes": 2040,
+    "sha256": "5d1ad078e8a75af3d8a10a53d3fe75f724316a925e420fcdc740aab6786d7626",
+    "request_range": "bytes=2062133932-2062138119",
+    "offset": 2062133932,
+    "length": 4188,
+    "attempts": 160,
+    "first_observed_utc": "2026-12-15T23:03:00Z",
+    "last_observed_utc": "2026-12-15T23:03:00Z",
+    "archive_bytes": 25490766375,
+    "listing_scope": "tools/mugen_archives.json"
+   }
+  },
+  {
+   "archive": "SvC Ultimate MUGEN Roster -1084 Slots- by@XDeathwingSilenceX.rar",
+   "folder": "Bob Wilson",
+   "code": "host_quota_refused",
+   "reason": "Google Drive refused archive extraction request HTTP 200 'Google Drive - Quota exceeded' for bytes=2119835426-2119835964 after 160 attempt(s); observed 2040 byte HTML refusal, no pack files obtained",
+   "evidence": {
+    "http_status": 200,
+    "title": "Google Drive - Quota exceeded",
+    "bytes": 2040,
+    "sha256": "8c35c4a36a0125c36d9d2d9e5191fc07662d274f9f5e36502691bb890bdfdb34",
+    "request_range": "bytes=2119835426-2119835964",
+    "offset": 2119835426,
+    "length": 539,
+    "attempts": 160,
+    "first_observed_utc": "2026-12-15T23:03:11Z",
+    "last_observed_utc": "2026-12-15T23:03:11Z",
+    "archive_bytes": 25490766375,
+    "listing_scope": "tools/mugen_archives.json"
+   }
+  },
+  {
+   "archive": "SvC Ultimate MUGEN Roster -1084 Slots- by@XDeathwingSilenceX.rar",
+   "folder": "Boss Gustab M",
+   "code": "host_quota_refused",
+   "reason": "Google Drive refused archive extraction request HTTP 200 'Google Drive - Quota exceeded' for bytes=2126033937-2126041046 after 160 attempt(s); observed 2040 byte HTML refusal, no pack files obtained",
+   "evidence": {
+    "http_status": 200,
+    "title": "Google Drive - Quota exceeded",
+    "bytes": 2040,
+    "sha256": "650b80afc14f682c879cfaeaf8f1fdfd8734568d95a697abfe3a37ee6ccef53f",
+    "request_range": "bytes=2126033937-2126041046",
+    "offset": 2126033937,
+    "length": 7110,
+    "attempts": 160,
+    "first_observed_utc": "2026-12-15T23:02:58Z",
+    "last_observed_utc": "2026-12-15T23:02:58Z",
+    "archive_bytes": 25490766375,
+    "listing_scope": "tools/mugen_archives.json"
+   }
+  },
+  {
+   "archive": "SvC Ultimate MUGEN Roster -1084 Slots- by@XDeathwingSilenceX.rar",
+   "folder": "Brian-um",
+   "code": "host_quota_refused",
+   "reason": "Google Drive refused archive extraction request HTTP 200 'Google Drive - Quota exceeded' for bytes=2140020514-2140031114 after 160 attempt(s); observed 2040 byte HTML refusal, no pack files obtained",
+   "evidence": {
+    "http_status": 200,
+    "title": "Google Drive - Quota exceeded",
+    "bytes": 2040,
+    "sha256": "854cbb5cedf5893918c565a31a545fd70c8b778c70f288e05c6fa12022683ee1",
+    "request_range": "bytes=2140020514-2140031114",
+    "offset": 2140020514,
+    "length": 10601,
+    "attempts": 160,
+    "first_observed_utc": "2026-12-15T23:03:05Z",
+    "last_observed_utc": "2026-12-15T23:03:05Z",
+    "archive_bytes": 25490766375,
+    "listing_scope": "tools/mugen_archives.json"
+   }
+  },
+  {
+   "archive": "SvC Ultimate MUGEN Roster -1084 Slots- by@XDeathwingSilenceX.rar",
+   "folder": "Broly",
+   "code": "host_quota_refused",
+   "reason": "Google Drive refused archive extraction request HTTP 200 'Google Drive - Quota exceeded' for bytes=0-7 after 160 attempt(s); observed 2040 byte HTML refusal, no pack files obtained",
+   "evidence": {
+    "http_status": 200,
+    "title": "Google Drive - Quota exceeded",
+    "bytes": 2040,
+    "sha256": "ee9e4fdea3fbe5a762ff07b09caedc1ff0d8e98c795ea5f4f4b0911448dfb442",
+    "request_range": "bytes=0-7",
+    "offset": 0,
+    "length": 8,
+    "attempts": 160,
+    "first_observed_utc": "2026-12-15T23:05:52Z",
+    "last_observed_utc": "2026-12-15T23:05:52Z",
+    "archive_bytes": 25490766375,
+    "listing_scope": "tools/mugen_archives.json"
+   }
+  },
+  {
+   "archive": "SvC Ultimate MUGEN Roster -1084 Slots- by@XDeathwingSilenceX.rar",
+   "folder": "BuuKid",
+   "code": "host_quota_refused",
+   "reason": "Google Drive refused archive extraction request HTTP 200 'Google Drive - Quota exceeded' for bytes=0-7 after 160 attempt(s); observed 2040 byte HTML refusal, no pack files obtained",
+   "evidence": {
+    "http_status": 200,
+    "title": "Google Drive - Quota exceeded",
+    "bytes": 2040,
+    "sha256": "deaf32d92c8c17a96f1384c093fa642f8299f1b108a721d33802519728a6d329",
+    "request_range": "bytes=0-7",
+    "offset": 0,
+    "length": 8,
+    "attempts": 160,
+    "first_observed_utc": "2026-12-15T23:05:55Z",
+    "last_observed_utc": "2026-12-15T23:05:55Z",
+    "archive_bytes": 25490766375,
+    "listing_scope": "tools/mugen_archives.json"
+   }
+  },
+  {
+   "archive": "SvC Ultimate MUGEN Roster -1084 Slots- by@XDeathwingSilenceX.rar",
+   "folder": "BuuMajin",
+   "code": "host_quota_refused",
+   "reason": "Google Drive refused archive extraction request HTTP 200 'Google Drive - Quota exceeded' for bytes=0-7 after 160 attempt(s); observed 2040 byte HTML refusal, no pack files obtained",
+   "evidence": {
+    "http_status": 200,
+    "title": "Google Drive - Quota exceeded",
+    "bytes": 2040,
+    "sha256": "dfbcdba880416008357f38e5f13a9aded53dca869db0149f7c80b7904b19c10f",
+    "request_range": "bytes=0-7",
+    "offset": 0,
+    "length": 8,
+    "attempts": 160,
+    "first_observed_utc": "2026-12-15T23:05:55Z",
+    "last_observed_utc": "2026-12-15T23:05:55Z",
+    "archive_bytes": 25490766375,
+    "listing_scope": "tools/mugen_archives.json"
+   }
+  },
+  {
+   "archive": "SvC Ultimate MUGEN Roster -1084 Slots- by@XDeathwingSilenceX.rar",
+   "folder": "BuuSuper",
+   "code": "host_quota_refused",
+   "reason": "Google Drive refused archive extraction request HTTP 200 'Google Drive - Quota exceeded' for bytes=0-7 after 160 attempt(s); observed 2040 byte HTML refusal, no pack files obtained",
+   "evidence": {
+    "http_status": 200,
+    "title": "Google Drive - Quota exceeded",
+    "bytes": 2040,
+    "sha256": "37d0ed99795b435fe4c00e779bb9f546ee3ecaaacc9a3b58c4695b5690a7beab",
+    "request_range": "bytes=0-7",
+    "offset": 0,
+    "length": 8,
+    "attempts": 160,
+    "first_observed_utc": "2026-12-15T23:05:59Z",
+    "last_observed_utc": "2026-12-15T23:05:59Z",
+    "archive_bytes": 25490766375,
+    "listing_scope": "tools/mugen_archives.json"
+   }
+  },
+  {
+   "archive": "SvC Ultimate MUGEN Roster -1084 Slots- by@XDeathwingSilenceX.rar",
+   "folder": "at-kofa",
+   "code": "host_quota_refused",
+   "reason": "Google Drive refused archive extraction request HTTP 200 'Google Drive - Quota exceeded' for bytes=1244859873-1244860503 after 160 attempt(s); observed 2040 byte HTML refusal, no pack files obtained",
+   "evidence": {
+    "http_status": 200,
+    "title": "Google Drive - Quota exceeded",
+    "bytes": 2040,
+    "sha256": "5e8efb8723e698a1f24318c663340ed44fd110fc197604751ae0d0280bcc9378",
+    "request_range": "bytes=1244859873-1244860503",
+    "offset": 1244859873,
+    "length": 631,
+    "attempts": 160,
+    "first_observed_utc": "2026-12-15T23:03:01Z",
+    "last_observed_utc": "2026-12-15T23:03:01Z",
+    "archive_bytes": 25490766375,
+    "listing_scope": "tools/mugen_archives.json"
+   }
+  },
+  {
+   "archive": "SvC Ultimate MUGEN Roster -1084 Slots- by@XDeathwingSilenceX.rar",
+   "folder": "athena-kofa",
+   "code": "host_quota_refused",
+   "reason": "Google Drive refused archive extraction request HTTP 200 'Google Drive - Quota exceeded' for bytes=1358075727-1358087786 after 160 attempt(s); observed 2040 byte HTML refusal, no pack files obtained",
+   "evidence": {
+    "http_status": 200,
+    "title": "Google Drive - Quota exceeded",
+    "bytes": 2040,
+    "sha256": "97bfba611cf44fbb82897b0100a185eb71ad6bb724b1a47f311ecf0e857a478e",
+    "request_range": "bytes=1358075727-1358087786",
+    "offset": 1358075727,
+    "length": 12060,
+    "attempts": 160,
+    "first_observed_utc": "2026-12-15T23:02:50Z",
+    "last_observed_utc": "2026-12-15T23:02:50Z",
+    "archive_bytes": 25490766375,
+    "listing_scope": "tools/mugen_archives.json"
+   }
+  },
+  {
+   "archive": "SvC Ultimate MUGEN Roster -1084 Slots- by@XDeathwingSilenceX.rar",
+   "folder": "bad-megaman-kofa",
+   "code": "host_quota_refused",
+   "reason": "Google Drive refused archive extraction request HTTP 200 'Google Drive - Quota exceeded' for bytes=1600256000-1600257846 after 160 attempt(s); observed 2040 byte HTML refusal, no pack files obtained",
+   "evidence": {
+    "http_status": 200,
+    "title": "Google Drive - Quota exceeded",
+    "bytes": 2040,
+    "sha256": "aa24b7cee3c1aaca33fda0ee5fcc7e3d8bc236b0b3104255ebca7b27e67d2d30",
+    "request_range": "bytes=1600256000-1600257846",
+    "offset": 1600256000,
+    "length": 1847,
+    "attempts": 160,
+    "first_observed_utc": "2026-12-15T23:03:00Z",
+    "last_observed_utc": "2026-12-15T23:03:00Z",
+    "archive_bytes": 25490766375,
+    "listing_scope": "tools/mugen_archives.json"
+   }
+  },
+  {
+   "archive": "SvC Ultimate MUGEN Roster -1084 Slots- by@XDeathwingSilenceX.rar",
+   "folder": "baroness-kofa",
+   "code": "host_quota_refused",
+   "reason": "Google Drive refused archive extraction request HTTP 200 'Google Drive - Quota exceeded' for bytes=1699759121-1699759360 after 160 attempt(s); observed 2040 byte HTML refusal, no pack files obtained",
+   "evidence": {
+    "http_status": 200,
+    "title": "Google Drive - Quota exceeded",
+    "bytes": 2040,
+    "sha256": "1992294fce25deacca6d1b666848ac1de35f36fd0b72db98ff42a37c04027b7a",
+    "request_range": "bytes=1699759121-1699759360",
+    "offset": 1699759121,
+    "length": 240,
+    "attempts": 160,
+    "first_observed_utc": "2026-12-15T23:02:57Z",
+    "last_observed_utc": "2026-12-15T23:02:57Z",
+    "archive_bytes": 25490766375,
+    "listing_scope": "tools/mugen_archives.json"
+   }
+  },
+  {
+   "archive": "SvC Ultimate MUGEN Roster -1084 Slots- by@XDeathwingSilenceX.rar",
+   "folder": "bash",
+   "code": "host_quota_refused",
+   "reason": "Google Drive refused archive extraction request HTTP 200 'Google Drive - Quota exceeded' for bytes=1713201140-1713217658 after 160 attempt(s); observed 2040 byte HTML refusal, no pack files obtained",
+   "evidence": {
+    "http_status": 200,
+    "title": "Google Drive - Quota exceeded",
+    "bytes": 2040,
+    "sha256": "6cae0b913edc632d69ca1dfa10ac6a6d8d73797e641231e6bc60fde27500b5df",
+    "request_range": "bytes=1713201140-1713217658",
+    "offset": 1713201140,
+    "length": 16519,
+    "attempts": 160,
+    "first_observed_utc": "2026-12-15T23:03:01Z",
+    "last_observed_utc": "2026-12-15T23:03:01Z",
+    "archive_bytes": 25490766375,
+    "listing_scope": "tools/mugen_archives.json"
+   }
+  },
+  {
+   "archive": "SvC Ultimate MUGEN Roster -1084 Slots- by@XDeathwingSilenceX.rar",
+   "folder": "batman-kofa",
+   "code": "host_quota_refused",
+   "reason": "Google Drive refused archive extraction request HTTP 200 'Google Drive - Quota exceeded' for bytes=1723717958-1723718502 after 160 attempt(s); observed 2040 byte HTML refusal, no pack files obtained",
+   "evidence": {
+    "http_status": 200,
+    "title": "Google Drive - Quota exceeded",
+    "bytes": 2040,
+    "sha256": "e6cf4a0a0f36d93f1c8b123c19e14f0256c8624ac02349997be05ff30f2fa0db",
+    "request_range": "bytes=1723717958-1723718502",
+    "offset": 1723717958,
+    "length": 545,
+    "attempts": 160,
+    "first_observed_utc": "2026-12-15T23:03:05Z",
+    "last_observed_utc": "2026-12-15T23:03:05Z",
+    "archive_bytes": 25490766375,
+    "listing_scope": "tools/mugen_archives.json"
+   }
+  },
+  {
+   "archive": "SvC Ultimate MUGEN Roster -1084 Slots- by@XDeathwingSilenceX.rar",
+   "folder": "bebum-ryo-kofa",
+   "code": "host_quota_refused",
+   "reason": "Google Drive refused archive extraction request HTTP 200 'Google Drive - Quota exceeded' for bytes=1775238736-1775243920 after 160 attempt(s); observed 2040 byte HTML refusal, no pack files obtained",
+   "evidence": {
+    "http_status": 200,
+    "title": "Google Drive - Quota exceeded",
+    "bytes": 2040,
+    "sha256": "6171097b06212357aa71f57c54d99dcb60957eeb3d1598b743f6f27016d5d9d4",
+    "request_range": "bytes=1775238736-1775243920",
+    "offset": 1775238736,
+    "length": 5185,
+    "attempts": 160,
+    "first_observed_utc": "2026-12-15T23:02:52Z",
+    "last_observed_utc": "2026-12-15T23:02:52Z",
+    "archive_bytes": 25490766375,
+    "listing_scope": "tools/mugen_archives.json"
+   }
+  },
+  {
+   "archive": "SvC Ultimate MUGEN Roster -1084 Slots- by@XDeathwingSilenceX.rar",
+   "folder": "billy-classic-kofa",
+   "code": "host_quota_refused",
+   "reason": "Google Drive refused archive extraction request HTTP 200 'Google Drive - Quota exceeded' for bytes=1912603740-1912604006 after 160 attempt(s); observed 2040 byte HTML refusal, no pack files obtained",
+   "evidence": {
+    "http_status": 200,
+    "title": "Google Drive - Quota exceeded",
+    "bytes": 2040,
+    "sha256": "7ad48d8913c6632bbb48a9f612449a98f1b13a4a07934d23ad010062c294f782",
+    "request_range": "bytes=1912603740-1912604006",
+    "offset": 1912603740,
+    "length": 267,
+    "attempts": 160,
+    "first_observed_utc": "2026-12-15T23:03:06Z",
+    "last_observed_utc": "2026-12-15T23:03:06Z",
+    "archive_bytes": 25490766375,
+    "listing_scope": "tools/mugen_archives.json"
+   }
+  },
+  {
+   "archive": "SvC Ultimate MUGEN Roster -1084 Slots- by@XDeathwingSilenceX.rar",
+   "folder": "bio-element-kofa",
+   "code": "host_quota_refused",
+   "reason": "Google Drive refused archive extraction request HTTP 200 'Google Drive - Quota exceeded' for bytes=1924658243-1924665762 after 160 attempt(s); observed 2040 byte HTML refusal, no pack files obtained",
+   "evidence": {
+    "http_status": 200,
+    "title": "Google Drive - Quota exceeded",
+    "bytes": 2040,
+    "sha256": "a45744c9724a2d5f92aaeb66eedecf97e104c7b5e9f98b620fc286cd02190944",
+    "request_range": "bytes=1924658243-1924665762",
+    "offset": 1924658243,
+    "length": 7520,
+    "attempts": 160,
+    "first_observed_utc": "2026-12-15T23:03:08Z",
+    "last_observed_utc": "2026-12-15T23:03:08Z",
+    "archive_bytes": 25490766375,
+    "listing_scope": "tools/mugen_archives.json"
+   }
+  },
+  {
+   "archive": "SvC Ultimate MUGEN Roster -1084 Slots- by@XDeathwingSilenceX.rar",
+   "folder": "bio-element2-kofa",
+   "code": "host_quota_refused",
+   "reason": "Google Drive refused archive extraction request HTTP 200 'Google Drive - Quota exceeded' for bytes=1945787006-1945808270 after 160 attempt(s); observed 2040 byte HTML refusal, no pack files obtained",
+   "evidence": {
+    "http_status": 200,
+    "title": "Google Drive - Quota exceeded",
+    "bytes": 2040,
+    "sha256": "72d9236f9c5359bd3cf80e2bc22418e8c018da5efb78e8e4f28604eea2ff267b",
+    "request_range": "bytes=1945787006-1945808270",
+    "offset": 1945787006,
+    "length": 21265,
+    "attempts": 160,
+    "first_observed_utc": "2026-12-15T23:03:00Z",
+    "last_observed_utc": "2026-12-15T23:03:00Z",
+    "archive_bytes": 25490766375,
+    "listing_scope": "tools/mugen_archives.json"
+   }
+  },
+  {
+   "archive": "SvC Ultimate MUGEN Roster -1084 Slots- by@XDeathwingSilenceX.rar",
+   "folder": "blanka",
+   "code": "host_quota_refused",
+   "reason": "Google Drive refused archive extraction request HTTP 200 'Google Drive - Quota exceeded' for bytes=2006617671-2006618125 after 160 attempt(s); observed 2040 byte HTML refusal, no pack files obtained",
+   "evidence": {
+    "http_status": 200,
+    "title": "Google Drive - Quota exceeded",
+    "bytes": 2040,
+    "sha256": "fa5af9928a741dcc47acb546c02fe96764b146ab898873b6a377e58e50c3c85d",
+    "request_range": "bytes=2006617671-2006618125",
+    "offset": 2006617671,
+    "length": 455,
+    "attempts": 160,
+    "first_observed_utc": "2026-12-15T23:02:58Z",
+    "last_observed_utc": "2026-12-15T23:02:58Z",
+    "archive_bytes": 25490766375,
+    "listing_scope": "tools/mugen_archives.json"
+   }
+  },
+  {
+   "archive": "SvC Ultimate MUGEN Roster -1084 Slots- by@XDeathwingSilenceX.rar",
+   "folder": "blaze",
+   "code": "host_quota_refused",
+   "reason": "Google Drive refused archive extraction request HTTP 200 'Google Drive - Quota exceeded' for bytes=2021314695-2021318322 after 160 attempt(s); observed 2040 byte HTML refusal, no pack files obtained",
+   "evidence": {
+    "http_status": 200,
+    "title": "Google Drive - Quota exceeded",
+    "bytes": 2040,
+    "sha256": "898e86e7da57e7136bb92923c3ccedf087285a023f5883e63bd2c79cf51efc4b",
+    "request_range": "bytes=2021314695-2021318322",
+    "offset": 2021314695,
+    "length": 3628,
+    "attempts": 160,
+    "first_observed_utc": "2026-12-15T23:03:05Z",
+    "last_observed_utc": "2026-12-15T23:03:05Z",
+    "archive_bytes": 25490766375,
+    "listing_scope": "tools/mugen_archives.json"
+   }
+  },
+  {
+   "archive": "SvC Ultimate MUGEN Roster -1084 Slots- by@XDeathwingSilenceX.rar",
+   "folder": "bloo",
+   "code": "host_quota_refused",
+   "reason": "Google Drive refused archive extraction request HTTP 200 'Google Drive - Quota exceeded' for bytes=2027635389-2027703090 after 160 attempt(s); observed 2040 byte HTML refusal, no pack files obtained",
+   "evidence": {
+    "http_status": 200,
+    "title": "Google Drive - Quota exceeded",
+    "bytes": 2040,
+    "sha256": "460c2602b79ad17d806df93b74cb893cc0e64cdea3c61a4979d47e0f50ee9b80",
+    "request_range": "bytes=2027635389-2027703090",
+    "offset": 2027635389,
+    "length": 67702,
+    "attempts": 160,
+    "first_observed_utc": "2026-12-15T23:03:05Z",
+    "last_observed_utc": "2026-12-15T23:03:05Z",
+    "archive_bytes": 25490766375,
+    "listing_scope": "tools/mugen_archives.json"
+   }
+  },
+  {
+   "archive": "SvC Ultimate MUGEN Roster -1084 Slots- by@XDeathwingSilenceX.rar",
+   "folder": "bloo-kofa",
+   "code": "host_quota_refused",
+   "reason": "Google Drive refused archive extraction request HTTP 200 'Google Drive - Quota exceeded' for bytes=2039699704-2039700554 after 160 attempt(s); observed 2040 byte HTML refusal, no pack files obtained",
+   "evidence": {
+    "http_status": 200,
+    "title": "Google Drive - Quota exceeded",
+    "bytes": 2040,
+    "sha256": "d3d7ff5861ce0fbbb91c91750ea8e921ac21cc4d81b97c299bd2071b19b54d3d",
+    "request_range": "bytes=2039699704-2039700554",
+    "offset": 2039699704,
+    "length": 851,
+    "attempts": 160,
+    "first_observed_utc": "2026-12-15T23:03:09Z",
+    "last_observed_utc": "2026-12-15T23:03:09Z",
+    "archive_bytes": 25490766375,
+    "listing_scope": "tools/mugen_archives.json"
+   }
+  },
+  {
+   "archive": "SvC Ultimate MUGEN Roster -1084 Slots- by@XDeathwingSilenceX.rar",
+   "folder": "bowser_smw",
+   "code": "host_quota_refused",
+   "reason": "Google Drive refused archive extraction request HTTP 200 'Google Drive - Quota exceeded' for bytes=2131545333-2132877464 after 160 attempt(s); observed 2040 byte HTML refusal, no pack files obtained",
+   "evidence": {
+    "http_status": 200,
+    "title": "Google Drive - Quota exceeded",
+    "bytes": 2040,
+    "sha256": "3dce9dd9f6722a03c3282de9cee4f570de058de17d77c254fd160fae75a92061",
+    "request_range": "bytes=2131545333-2132877464",
+    "offset": 2131545333,
+    "length": 1332132,
+    "attempts": 160,
+    "first_observed_utc": "2026-12-15T23:02:57Z",
+    "last_observed_utc": "2026-12-15T23:02:57Z",
+    "archive_bytes": 25490766375,
+    "listing_scope": "tools/mugen_archives.json"
+   }
+  },
+  {
+   "archive": "SvC Ultimate MUGEN Roster -1084 Slots- by@XDeathwingSilenceX.rar",
+   "folder": "brickman-kofa",
+   "code": "host_quota_refused",
+   "reason": "Google Drive refused archive extraction request HTTP 200 'Google Drive - Quota exceeded' for bytes=0-7 after 160 attempt(s); observed 2040 byte HTML refusal, no pack files obtained",
+   "evidence": {
+    "http_status": 200,
+    "title": "Google Drive - Quota exceeded",
+    "bytes": 2040,
+    "sha256": "5f25de8f08cf4a7ad9dc399cf122aa2a1c5bcf6ca6bdd94d295043cc785777bf",
+    "request_range": "bytes=0-7",
+    "offset": 0,
+    "length": 8,
+    "attempts": 160,
+    "first_observed_utc": "2026-12-15T23:05:48Z",
+    "last_observed_utc": "2026-12-15T23:05:48Z",
+    "archive_bytes": 25490766375,
+    "listing_scope": "tools/mugen_archives.json"
+   }
+  }
+ ]
+}

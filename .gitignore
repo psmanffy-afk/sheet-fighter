@@ -1,0 +1,12 @@
+/freebuff-sites-build/
+/tmpdownloads/
+/build/
+/shots/
+/dist/
+/node_modules/
+/.cloud-attachments/
+/tools/browser_libs/
+*.log
+
+__pycache__/
+*.pyc

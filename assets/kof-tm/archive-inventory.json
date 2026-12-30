@@ -1,0 +1,1266 @@
+{
+ "archive": {
+  "name": "29c42fe21557b2cf6e9a99cf6c7322e8d29a4e600e7bbfc1a7c164065d691ad4.zip",
+  "sha256": "29c42fe21557b2cf6e9a99cf6c7322e8d29a4e600e7bbfc1a7c164065d691ad4",
+  "totalEntries": 244,
+  "files": 223,
+  "directories": 21,
+  "emptyDirectories": [
+   "chars"
+  ],
+  "characters": {
+   "charsDirectoryEmpty": true,
+   "characterFiles": 0,
+   "selectEmptySlots": 1568,
+   "selectRandomSlots": 1,
+   "mugenLogCharacterErrors": 410,
+   "note": "No playable character definitions, sprites or sounds exist in the archive; chars/ is empty and select.def lists only empty placeholders and one randomselect slot."
+  }
+ },
+ "summary": {
+  "totalFiles": 223,
+  "used": 20,
+  "unusable": 203,
+  "byCategory": {
+   "audio-track": 25,
+   "author-readme": 1,
+   "empty-roster-config": 1,
+   "legacy-tool": 6,
+   "mugen-bitmap-font": 41,
+   "mugen-documentation": 60,
+   "mugen-hit-effects": 1,
+   "mugen-log": 3,
+   "mugen-runtime-config": 12,
+   "mugen-runtime-data": 2,
+   "mugen-sound-bank": 3,
+   "stock-alternate-motif": 2,
+   "stock-kfm-motif": 11,
+   "stock-mugen1-motif": 4,
+   "unreferenced-duplicate": 1,
+   "used-source": 20,
+   "windows-binary": 2,
+   "windows-cache": 2,
+   "windows-runtime": 26
+  }
+ },
+ "files": {
+  "4 GB PATCH (1.1).exe": {
+   "status": "unusable",
+   "category": "windows-binary",
+   "reason": "Windows M.U.G.E.N 1.1 executable or its 4 GB memory patch; browsers cannot execute Windows PE binaries."
+  },
+  "Elecbyte.MUGEN.libs/Elecbyte.MUGEN.libs.manifest": {
+   "status": "unusable",
+   "category": "windows-runtime",
+   "reason": "Windows native DLL/manifest shipped for the M.U.G.E.N executable; cannot load in a browser."
+  },
+  "Elecbyte.MUGEN.libs/Microsoft.VC90.CRT/Microsoft.VC90.CRT.manifest": {
+   "status": "unusable",
+   "category": "windows-runtime",
+   "reason": "Windows native DLL/manifest shipped for the M.U.G.E.N executable; cannot load in a browser."
+  },
+  "Elecbyte.MUGEN.libs/Microsoft.VC90.CRT/msvcm90.dll": {
+   "status": "unusable",
+   "category": "windows-runtime",
+   "reason": "Windows native DLL/manifest shipped for the M.U.G.E.N executable; cannot load in a browser."
+  },
+  "Elecbyte.MUGEN.libs/Microsoft.VC90.CRT/msvcr90.dll": {
+   "status": "unusable",
+   "category": "windows-runtime",
+   "reason": "Windows native DLL/manifest shipped for the M.U.G.E.N executable; cannot load in a browser."
+  },
+  "Elecbyte.MUGEN.libs/README-SDL.txt": {
+   "status": "unusable",
+   "category": "windows-runtime",
+   "reason": "SDL license/readme shipped with the bundled Windows M.U.G.E.N runtime DLLs; documentation only and not used by the browser build."
+  },
+  "Elecbyte.MUGEN.libs/SDL.dll": {
+   "status": "unusable",
+   "category": "windows-runtime",
+   "reason": "Windows native DLL/manifest shipped for the M.U.G.E.N executable; cannot load in a browser."
+  },
+  "Elecbyte.MUGEN.libs/SDL_gfx.dll": {
+   "status": "unusable",
+   "category": "windows-runtime",
+   "reason": "Windows native DLL/manifest shipped for the M.U.G.E.N executable; cannot load in a browser."
+  },
+  "Elecbyte.MUGEN.libs/SDL_image.dll": {
+   "status": "unusable",
+   "category": "windows-runtime",
+   "reason": "Windows native DLL/manifest shipped for the M.U.G.E.N executable; cannot load in a browser."
+  },
+  "Elecbyte.MUGEN.libs/SDL_mixer.dll": {
+   "status": "unusable",
+   "category": "windows-runtime",
+   "reason": "Windows native DLL/manifest shipped for the M.U.G.E.N executable; cannot load in a browser."
+  },
+  "Elecbyte.MUGEN.libs/SDL_ttf.dll": {
+   "status": "unusable",
+   "category": "windows-runtime",
+   "reason": "Windows native DLL/manifest shipped for the M.U.G.E.N executable; cannot load in a browser."
+  },
+  "Elecbyte.MUGEN.libs/glew32.dll": {
+   "status": "unusable",
+   "category": "windows-runtime",
+   "reason": "Windows native DLL/manifest shipped for the M.U.G.E.N executable; cannot load in a browser."
+  },
+  "Elecbyte.MUGEN.libs/libfreetype-6.dll": {
+   "status": "unusable",
+   "category": "windows-runtime",
+   "reason": "Windows native DLL/manifest shipped for the M.U.G.E.N executable; cannot load in a browser."
+  },
+  "Elecbyte.MUGEN.libs/libmpg123-0.dll": {
+   "status": "unusable",
+   "category": "windows-runtime",
+   "reason": "Windows native DLL/manifest shipped for the M.U.G.E.N executable; cannot load in a browser."
+  },
+  "Elecbyte.MUGEN.libs/libpng12-0.dll": {
+   "status": "unusable",
+   "category": "windows-runtime",
+   "reason": "Windows native DLL/manifest shipped for the M.U.G.E.N executable; cannot load in a browser."
+  },
+  "Elecbyte.MUGEN.libs/libresample.dll": {
+   "status": "unusable",
+   "category": "windows-runtime",
+   "reason": "Windows native DLL/manifest shipped for the M.U.G.E.N executable; cannot load in a browser."
+  },
+  "Elecbyte.MUGEN.libs/mikmod.dll": {
+   "status": "unusable",
+   "category": "windows-runtime",
+   "reason": "Windows native DLL/manifest shipped for the M.U.G.E.N executable; cannot load in a browser."
+  },
+  "Elecbyte.MUGEN.libs/pthreadVC2.dll": {
+   "status": "unusable",
+   "category": "windows-runtime",
+   "reason": "Windows native DLL/manifest shipped for the M.U.G.E.N executable; cannot load in a browser."
+  },
+  "Elecbyte.MUGEN.libs/zlib1.dll": {
+   "status": "unusable",
+   "category": "windows-runtime",
+   "reason": "Windows native DLL/manifest shipped for the M.U.G.E.N executable; cannot load in a browser."
+  },
+  "Leer porfavor..txt": {
+   "status": "unusable",
+   "category": "author-readme",
+   "reason": "Author's release note; acknowledgement text only and not a runtime asset. The screenpack is credited in the game footer."
+  },
+  "Microsoft.VC90.CRT/Microsoft.VC90.CRT.manifest": {
+   "status": "unusable",
+   "category": "windows-runtime",
+   "reason": "Windows native DLL/manifest shipped for the M.U.G.E.N executable; cannot load in a browser."
+  },
+  "Microsoft.VC90.CRT/msvcm90.dll": {
+   "status": "unusable",
+   "category": "windows-runtime",
+   "reason": "Windows native DLL/manifest shipped for the M.U.G.E.N executable; cannot load in a browser."
+  },
+  "Microsoft.VC90.CRT/msvcr90.dll": {
+   "status": "unusable",
+   "category": "windows-runtime",
+   "reason": "Windows native DLL/manifest shipped for the M.U.G.E.N executable; cannot load in a browser."
+  },
+  "Thumbs.db": {
+   "status": "unusable",
+   "category": "windows-cache",
+   "reason": "Windows Explorer thumbnail cache; not game content."
+  },
+  "data/Agarre.ogg": {
+   "status": "unusable",
+   "category": "audio-track",
+   "reason": "Screenpack/storyboard music or sound track; the browser build has no audio subsystem, so playing it requires new engine and UI work outside this pose/move mission."
+  },
+  "data/Credits.def": {
+   "status": "used",
+   "category": "used-source",
+   "gameAssets": [
+    "story/credits-skyline.png"
+   ],
+   "reason": "Credits storyboard paired with Credits.sff for the footer credit backdrop."
+  },
+  "data/Credits.ogg": {
+   "status": "unusable",
+   "category": "audio-track",
+   "reason": "Screenpack/storyboard music or sound track; the browser build has no audio subsystem, so playing it requires new engine and UI work outside this pose/move mission."
+  },
+  "data/Credits.sff": {
+   "status": "used",
+   "category": "used-source",
+   "gameAssets": [
+    "story/credits-skyline.png"
+   ],
+   "reason": "Credits blue skyline (1,0) exported as story/credits-skyline.png and used as the footer credit background."
+  },
+  "data/Ending-Bad.def": {
+   "status": "used",
+   "category": "used-source",
+   "gameAssets": [
+    "story/ending-bad-city.png"
+   ],
+   "reason": "Bad-ending storyboard paired with Ending-Bad.sff for the load-error panel backdrop."
+  },
+  "data/Ending-Bad.sff": {
+   "status": "used",
+   "category": "used-source",
+   "gameAssets": [
+    "story/ending-bad-city.png"
+   ],
+   "reason": "Bad-ending city skyline (100,0) exported as story/ending-bad-city.png and used as the error panel background."
+  },
+  "data/Estampada.ogg": {
+   "status": "unusable",
+   "category": "audio-track",
+   "reason": "Screenpack/storyboard music or sound track; the browser build has no audio subsystem, so playing it requires new engine and UI work outside this pose/move mission."
+  },
+  "data/Golpe.ogg": {
+   "status": "unusable",
+   "category": "audio-track",
+   "reason": "Screenpack/storyboard music or sound track; the browser build has no audio subsystem, so playing it requires new engine and UI work outside this pose/move mission."
+  },
+  "data/History.def": {
+   "status": "used",
+   "category": "used-source",
+   "gameAssets": [
+    "story/history-hall.png"
+   ],
+   "reason": "History storyboard paired with History.sff for the pause panel backdrop."
+  },
+  "data/History.sff": {
+   "status": "used",
+   "category": "used-source",
+   "gameAssets": [
+    "story/history-hall.png"
+   ],
+   "reason": "History hall scene (10,1) exported as story/history-hall.png and used as the pause panel background."
+  },
+  "data/Little.def": {
+   "status": "used",
+   "category": "used-source",
+   "gameAssets": [
+    "story/future-is-now.png"
+   ],
+   "reason": "Intro storyboard definition paired with Little.sff for the title logo."
+  },
+  "data/Little.sff": {
+   "status": "used",
+   "category": "used-source",
+   "gameAssets": [
+    "story/future-is-now.png"
+   ],
+   "reason": "Intro logo frame (2,1) exported as story/future-is-now.png and shown in the title panel."
+  },
+  "data/Loading.def": {
+   "status": "used",
+   "category": "used-source",
+   "gameAssets": [
+    "story/loading.png"
+   ],
+   "reason": "Loading storyboard definition paired with Loading.sff for the loading panel background."
+  },
+  "data/Loading.sff": {
+   "status": "used",
+   "category": "used-source",
+   "gameAssets": [
+    "story/loading.png"
+   ],
+   "reason": "Loading artwork exported as story/loading.png and used as the loading panel background."
+  },
+  "data/Original-Ending.def": {
+   "status": "used",
+   "category": "used-source",
+   "gameAssets": [
+    "story/ending-cathedral.png"
+   ],
+   "reason": "Ending storyboard paired with Original-Ending.sff for the result panel backdrop."
+  },
+  "data/Original-Ending.sff": {
+   "status": "used",
+   "category": "used-source",
+   "gameAssets": [
+    "story/ending-cathedral.png"
+   ],
+   "reason": "Ending cathedral (10,0) exported as story/ending-cathedral.png and used as the result panel background."
+  },
+  "data/Piano.ogg": {
+   "status": "unusable",
+   "category": "audio-track",
+   "reason": "Screenpack/storyboard music or sound track; the browser build has no audio subsystem, so playing it requires new engine and UI work outside this pose/move mission."
+  },
+  "data/Tema-1.ogg": {
+   "status": "unusable",
+   "category": "audio-track",
+   "reason": "Screenpack/storyboard music or sound track; the browser build has no audio subsystem, so playing it requires new engine and UI work outside this pose/move mission."
+  },
+  "data/Tema-10.ogg": {
+   "status": "unusable",
+   "category": "audio-track",
+   "reason": "Screenpack/storyboard music or sound track; the browser build has no audio subsystem, so playing it requires new engine and UI work outside this pose/move mission."
+  },
+  "data/Tema-11.ogg": {
+   "status": "unusable",
+   "category": "audio-track",
+   "reason": "Screenpack/storyboard music or sound track; the browser build has no audio subsystem, so playing it requires new engine and UI work outside this pose/move mission."
+  },
+  "data/Tema-12.ogg": {
+   "status": "unusable",
+   "category": "audio-track",
+   "reason": "Screenpack/storyboard music or sound track; the browser build has no audio subsystem, so playing it requires new engine and UI work outside this pose/move mission."
+  },
+  "data/Tema-13.ogg": {
+   "status": "unusable",
+   "category": "audio-track",
+   "reason": "Screenpack/storyboard music or sound track; the browser build has no audio subsystem, so playing it requires new engine and UI work outside this pose/move mission."
+  },
+  "data/Tema-2.ogg": {
+   "status": "unusable",
+   "category": "audio-track",
+   "reason": "Screenpack/storyboard music or sound track; the browser build has no audio subsystem, so playing it requires new engine and UI work outside this pose/move mission."
+  },
+  "data/Tema-3.ogg": {
+   "status": "unusable",
+   "category": "audio-track",
+   "reason": "Screenpack/storyboard music or sound track; the browser build has no audio subsystem, so playing it requires new engine and UI work outside this pose/move mission."
+  },
+  "data/Tema-4.ogg": {
+   "status": "unusable",
+   "category": "audio-track",
+   "reason": "Screenpack/storyboard music or sound track; the browser build has no audio subsystem, so playing it requires new engine and UI work outside this pose/move mission."
+  },
+  "data/Tema-5.ogg": {
+   "status": "unusable",
+   "category": "audio-track",
+   "reason": "Screenpack/storyboard music or sound track; the browser build has no audio subsystem, so playing it requires new engine and UI work outside this pose/move mission."
+  },
+  "data/Tema-6.ogg": {
+   "status": "unusable",
+   "category": "audio-track",
+   "reason": "Screenpack/storyboard music or sound track; the browser build has no audio subsystem, so playing it requires new engine and UI work outside this pose/move mission."
+  },
+  "data/Tema-7.ogg": {
+   "status": "unusable",
+   "category": "audio-track",
+   "reason": "Screenpack/storyboard music or sound track; the browser build has no audio subsystem, so playing it requires new engine and UI work outside this pose/move mission."
+  },
+  "data/Tema-8.ogg": {
+   "status": "unusable",
+   "category": "audio-track",
+   "reason": "Screenpack/storyboard music or sound track; the browser build has no audio subsystem, so playing it requires new engine and UI work outside this pose/move mission."
+  },
+  "data/Tema-9.ogg": {
+   "status": "unusable",
+   "category": "audio-track",
+   "reason": "Screenpack/storyboard music or sound track; the browser build has no audio subsystem, so playing it requires new engine and UI work outside this pose/move mission."
+  },
+  "data/Test.mp3": {
+   "status": "unusable",
+   "category": "audio-track",
+   "reason": "Screenpack/storyboard music or sound track; the browser build has no audio subsystem, so playing it requires new engine and UI work outside this pose/move mission."
+  },
+  "data/Thumbs.db": {
+   "status": "unusable",
+   "category": "windows-cache",
+   "reason": "Windows Explorer thumbnail cache; not game content."
+  },
+  "data/Viento.ogg": {
+   "status": "unusable",
+   "category": "audio-track",
+   "reason": "Screenpack/storyboard music or sound track; the browser build has no audio subsystem, so playing it requires new engine and UI work outside this pose/move mission."
+  },
+  "data/Yukino-Ending.def": {
+   "status": "used",
+   "category": "used-source",
+   "gameAssets": [
+    "story/yukino-memorial.png"
+   ],
+   "reason": "Yukino ending storyboard paired with Yukino-Ending.sff for the tournament bracket backdrop."
+  },
+  "data/Yukino-Ending.sff": {
+   "status": "used",
+   "category": "used-source",
+   "gameAssets": [
+    "story/yukino-memorial.png"
+   ],
+   "reason": "KOF Memorial Level 2 frame (999,0) exported as story/yukino-memorial.png and used as the tournament bracket background."
+  },
+  "data/big/readme.txt": {
+   "status": "unusable",
+   "category": "stock-alternate-motif",
+   "reason": "M.U.G.E.N alternate 60-slot select-screen config/readme; not referenced by the active motif data/system.def and reuses the main system.sff art."
+  },
+  "data/big/system.def": {
+   "status": "unusable",
+   "category": "stock-alternate-motif",
+   "reason": "M.U.G.E.N alternate 60-slot select-screen config/readme; not referenced by the active motif data/system.def and reuses the main system.sff art."
+  },
+  "data/common.snd": {
+   "status": "unusable",
+   "category": "mugen-sound-bank",
+   "reason": "M.U.G.E.N .snd sound bank; M.U.G.E.N container format and unused because the browser build has no audio subsystem."
+  },
+  "data/common1.cns": {
+   "status": "unusable",
+   "category": "mugen-runtime-data",
+   "reason": "M.U.G.E.N engine CNS/AIR data; the browser match engine has its own data model and cannot load this format."
+  },
+  "data/fight.def": {
+   "status": "used",
+   "category": "used-source",
+   "gameAssets": [
+    "ui/bar-fill-p1.png",
+    "ui/bar-fill-p2.png"
+   ],
+   "reason": "Fight screen lifebar definitions used to identify lifebar/powerbar sprite groups converted into ui/bar-fill-p1.png and ui/bar-fill-p2.png."
+  },
+  "data/fight.sff": {
+   "status": "used",
+   "category": "used-source",
+   "gameAssets": [
+    "ui/bar-fill-p1.png",
+    "ui/bar-fill-p2.png"
+   ],
+   "reason": "Lifebar gradient strips converted into ui/bar-fill-p1.png and ui/bar-fill-p2.png and applied to the HUD health and meter bars."
+  },
+  "data/fight.snd": {
+   "status": "unusable",
+   "category": "mugen-sound-bank",
+   "reason": "M.U.G.E.N .snd sound bank; M.U.G.E.N container format and unused because the browser build has no audio subsystem."
+  },
+  "data/fightfx.air": {
+   "status": "unusable",
+   "category": "mugen-runtime-data",
+   "reason": "M.U.G.E.N engine CNS/AIR data; the browser match engine has its own data model and cannot load this format."
+  },
+  "data/fightfx.sff": {
+   "status": "unusable",
+   "category": "mugen-hit-effects",
+   "reason": "M.U.G.E.N hit-effect atlas (722 sprites) coupled to fightfx.air actions and HitDef spark numbers; js/game.js draws its own sparks, so using it requires engine rendering changes not needed for pose/move correctness."
+  },
+  "data/fp.lua": {
+   "status": "unusable",
+   "category": "mugen-runtime-config",
+   "reason": "M.U.G.E.N Lua/shader/config runtime file; the browser build does not run M.U.G.E.N scripts, shaders or mugen.cfg."
+  },
+  "data/indexed.frag": {
+   "status": "unusable",
+   "category": "mugen-runtime-config",
+   "reason": "M.U.G.E.N Lua/shader/config runtime file; the browser build does not run M.U.G.E.N scripts, shaders or mugen.cfg."
+  },
+  "data/indexed.vert": {
+   "status": "unusable",
+   "category": "mugen-runtime-config",
+   "reason": "M.U.G.E.N Lua/shader/config runtime file; the browser build does not run M.U.G.E.N scripts, shaders or mugen.cfg."
+  },
+  "data/init.lua": {
+   "status": "unusable",
+   "category": "mugen-runtime-config",
+   "reason": "M.U.G.E.N Lua/shader/config runtime file; the browser build does not run M.U.G.E.N scripts, shaders or mugen.cfg."
+  },
+  "data/kfm/credits.def": {
+   "status": "unusable",
+   "category": "stock-kfm-motif",
+   "reason": "Stock KFM default motif bundled with M.U.G.E.N; not referenced by the active motif data/system.def and contains no KOF TM screenpack art."
+  },
+  "data/kfm/credits.sff": {
+   "status": "unusable",
+   "category": "stock-kfm-motif",
+   "reason": "Stock KFM default motif bundled with M.U.G.E.N; not referenced by the active motif data/system.def and contains no KOF TM screenpack art."
+  },
+  "data/kfm/gameover.def": {
+   "status": "unusable",
+   "category": "stock-kfm-motif",
+   "reason": "Stock KFM default motif bundled with M.U.G.E.N; not referenced by the active motif data/system.def and contains no KOF TM screenpack art."
+  },
+  "data/kfm/gameover.sff": {
+   "status": "unusable",
+   "category": "stock-kfm-motif",
+   "reason": "Stock KFM default motif bundled with M.U.G.E.N; not referenced by the active motif data/system.def and contains no KOF TM screenpack art."
+  },
+  "data/kfm/intro.def": {
+   "status": "unusable",
+   "category": "stock-kfm-motif",
+   "reason": "Stock KFM default motif bundled with M.U.G.E.N; not referenced by the active motif data/system.def and contains no KOF TM screenpack art."
+  },
+  "data/kfm/intro.sff": {
+   "status": "unusable",
+   "category": "stock-kfm-motif",
+   "reason": "Stock KFM default motif bundled with M.U.G.E.N; not referenced by the active motif data/system.def and contains no KOF TM screenpack art."
+  },
+  "data/kfm/kfmtitle.sff": {
+   "status": "unusable",
+   "category": "stock-kfm-motif",
+   "reason": "Stock KFM default motif bundled with M.U.G.E.N; not referenced by the active motif data/system.def and contains no KOF TM screenpack art."
+  },
+  "data/kfm/logo.def": {
+   "status": "unusable",
+   "category": "stock-kfm-motif",
+   "reason": "Stock KFM default motif bundled with M.U.G.E.N; not referenced by the active motif data/system.def and contains no KOF TM screenpack art."
+  },
+  "data/kfm/logo.sff": {
+   "status": "unusable",
+   "category": "stock-kfm-motif",
+   "reason": "Stock KFM default motif bundled with M.U.G.E.N; not referenced by the active motif data/system.def and contains no KOF TM screenpack art."
+  },
+  "data/kfm/select.def": {
+   "status": "unusable",
+   "category": "stock-kfm-motif",
+   "reason": "Stock KFM default motif bundled with M.U.G.E.N; not referenced by the active motif data/system.def and contains no KOF TM screenpack art."
+  },
+  "data/kfm/system.def": {
+   "status": "unusable",
+   "category": "stock-kfm-motif",
+   "reason": "Stock KFM default motif bundled with M.U.G.E.N; not referenced by the active motif data/system.def and contains no KOF TM screenpack art."
+  },
+  "data/maux.lua": {
+   "status": "unusable",
+   "category": "mugen-runtime-config",
+   "reason": "M.U.G.E.N Lua/shader/config runtime file; the browser build does not run M.U.G.E.N scripts, shaders or mugen.cfg."
+  },
+  "data/mugen.cfg": {
+   "status": "unusable",
+   "category": "mugen-runtime-config",
+   "reason": "M.U.G.E.N Lua/shader/config runtime file; the browser build does not run M.U.G.E.N scripts, shaders or mugen.cfg."
+  },
+  "data/mugen.lua": {
+   "status": "unusable",
+   "category": "mugen-runtime-config",
+   "reason": "M.U.G.E.N Lua/shader/config runtime file; the browser build does not run M.U.G.E.N scripts, shaders or mugen.cfg."
+  },
+  "data/mugen1/fight.def": {
+   "status": "unusable",
+   "category": "stock-mugen1-motif",
+   "reason": "Stock M.U.G.E.N 1.1 default motif; not referenced by the active motif data/system.def and duplicates HUD/select functions already supplied by this game."
+  },
+  "data/mugen1/fight.sff": {
+   "status": "unusable",
+   "category": "stock-mugen1-motif",
+   "reason": "Stock M.U.G.E.N 1.1 default motif; not referenced by the active motif data/system.def and duplicates HUD/select functions already supplied by this game."
+  },
+  "data/mugen1/system.def": {
+   "status": "unusable",
+   "category": "stock-mugen1-motif",
+   "reason": "Stock M.U.G.E.N 1.1 default motif; not referenced by the active motif data/system.def and duplicates HUD/select functions already supplied by this game."
+  },
+  "data/mugen1/system.sff": {
+   "status": "unusable",
+   "category": "stock-mugen1-motif",
+   "reason": "Stock M.U.G.E.N 1.1 default motif; not referenced by the active motif data/system.def and duplicates HUD/select functions already supplied by this game."
+  },
+  "data/nnmnmngggg.png": {
+   "status": "unusable",
+   "category": "unreferenced-duplicate",
+   "reason": "Unreferenced 320x240 'SELECT PLAYER' bitmap (no archive definition points to it); the same text is already in ui/select.png from system.sff action 100,2."
+  },
+  "data/player.lua": {
+   "status": "unusable",
+   "category": "mugen-runtime-config",
+   "reason": "M.U.G.E.N Lua/shader/config runtime file; the browser build does not run M.U.G.E.N scripts, shaders or mugen.cfg."
+  },
+  "data/rgba.frag": {
+   "status": "unusable",
+   "category": "mugen-runtime-config",
+   "reason": "M.U.G.E.N Lua/shader/config runtime file; the browser build does not run M.U.G.E.N scripts, shaders or mugen.cfg."
+  },
+  "data/rgba.vert": {
+   "status": "unusable",
+   "category": "mugen-runtime-config",
+   "reason": "M.U.G.E.N Lua/shader/config runtime file; the browser build does not run M.U.G.E.N scripts, shaders or mugen.cfg."
+  },
+  "data/select.def": {
+   "status": "unusable",
+   "category": "empty-roster-config",
+   "reason": "M.U.G.E.N select definition with 1568 empty slots and 1 randomselect slot, no fighters, and only stage VANISH.def; runtime format not used by the browser roster."
+  },
+  "data/system.def": {
+   "status": "used",
+   "category": "used-source",
+   "gameAssets": [
+    "ui/title.png",
+    "ui/select.png"
+   ],
+   "reason": "Title/select composition and action definitions converted into ui/title.png and ui/select.png for the title and select panels."
+  },
+  "data/system.sff": {
+   "status": "used",
+   "category": "used-source",
+   "gameAssets": [
+    "ui/title.png",
+    "ui/select.png"
+   ],
+   "reason": "Title and select screen sprites composited into ui/title.png and ui/select.png and used by the title and select panels."
+  },
+  "data/system.snd": {
+   "status": "unusable",
+   "category": "mugen-sound-bank",
+   "reason": "M.U.G.E.N .snd sound bank; M.U.G.E.N container format and unused because the browser build has no audio subsystem."
+  },
+  "data/test.lua": {
+   "status": "unusable",
+   "category": "mugen-runtime-config",
+   "reason": "M.U.G.E.N Lua/shader/config runtime file; the browser build does not run M.U.G.E.N scripts, shaders or mugen.cfg."
+  },
+  "data/vector.lua": {
+   "status": "unusable",
+   "category": "mugen-runtime-config",
+   "reason": "M.U.G.E.N Lua/shader/config runtime file; the browser build does not run M.U.G.E.N scripts, shaders or mugen.cfg."
+  },
+  "docs/LICENSES.TXT": {
+   "status": "unusable",
+   "category": "mugen-documentation",
+   "reason": "M.U.G.E.N reference manual, tutorial or license text; documentation only and not executable game content."
+  },
+  "docs/air.html": {
+   "status": "unusable",
+   "category": "mugen-documentation",
+   "reason": "M.U.G.E.N reference manual, tutorial or license text; documentation only and not executable game content."
+  },
+  "docs/bg-tut.html": {
+   "status": "unusable",
+   "category": "mugen-documentation",
+   "reason": "M.U.G.E.N reference manual, tutorial or license text; documentation only and not executable game content."
+  },
+  "docs/bgs.html": {
+   "status": "unusable",
+   "category": "mugen-documentation",
+   "reason": "M.U.G.E.N reference manual, tutorial or license text; documentation only and not executable game content."
+  },
+  "docs/cns.html": {
+   "status": "unusable",
+   "category": "mugen-documentation",
+   "reason": "M.U.G.E.N reference manual, tutorial or license text; documentation only and not executable game content."
+  },
+  "docs/coordspace.html": {
+   "status": "unusable",
+   "category": "mugen-documentation",
+   "reason": "M.U.G.E.N reference manual, tutorial or license text; documentation only and not executable game content."
+  },
+  "docs/fonts.html": {
+   "status": "unusable",
+   "category": "mugen-documentation",
+   "reason": "M.U.G.E.N reference manual, tutorial or license text; documentation only and not executable game content."
+  },
+  "docs/history.html": {
+   "status": "unusable",
+   "category": "mugen-documentation",
+   "reason": "M.U.G.E.N reference manual, tutorial or license text; documentation only and not executable game content."
+  },
+  "docs/licenses/FTL.TXT": {
+   "status": "unusable",
+   "category": "mugen-documentation",
+   "reason": "M.U.G.E.N reference manual, tutorial or license text; documentation only and not executable game content."
+  },
+  "docs/licenses/GLEW.txt": {
+   "status": "unusable",
+   "category": "mugen-documentation",
+   "reason": "M.U.G.E.N reference manual, tutorial or license text; documentation only and not executable game content."
+  },
+  "docs/licenses/LGPL.TXT": {
+   "status": "unusable",
+   "category": "mugen-documentation",
+   "reason": "M.U.G.E.N reference manual, tutorial or license text; documentation only and not executable game content."
+  },
+  "docs/licenses/allegro.txt": {
+   "status": "unusable",
+   "category": "mugen-documentation",
+   "reason": "M.U.G.E.N reference manual, tutorial or license text; documentation only and not executable game content."
+  },
+  "docs/licenses/libpng.txt": {
+   "status": "unusable",
+   "category": "mugen-documentation",
+   "reason": "M.U.G.E.N reference manual, tutorial or license text; documentation only and not executable game content."
+  },
+  "docs/licenses/xiph.txt": {
+   "status": "unusable",
+   "category": "mugen-documentation",
+   "reason": "M.U.G.E.N reference manual, tutorial or license text; documentation only and not executable game content."
+  },
+  "docs/licenses/zlib.txt": {
+   "status": "unusable",
+   "category": "mugen-documentation",
+   "reason": "M.U.G.E.N reference manual, tutorial or license text; documentation only and not executable game content."
+  },
+  "docs/localization.html": {
+   "status": "unusable",
+   "category": "mugen-documentation",
+   "reason": "M.U.G.E.N reference manual, tutorial or license text; documentation only and not executable game content."
+  },
+  "docs/loopguide.html": {
+   "status": "unusable",
+   "category": "mugen-documentation",
+   "reason": "M.U.G.E.N reference manual, tutorial or license text; documentation only and not executable game content."
+  },
+  "docs/mconsole.html": {
+   "status": "unusable",
+   "category": "mugen-documentation",
+   "reason": "M.U.G.E.N reference manual, tutorial or license text; documentation only and not executable game content."
+  },
+  "docs/mugen.html": {
+   "status": "unusable",
+   "category": "mugen-documentation",
+   "reason": "M.U.G.E.N reference manual, tutorial or license text; documentation only and not executable game content."
+  },
+  "docs/old_tools/airedit.txt": {
+   "status": "unusable",
+   "category": "mugen-documentation",
+   "reason": "M.U.G.E.N reference manual, tutorial or license text; documentation only and not executable game content."
+  },
+  "docs/readme.txt": {
+   "status": "unusable",
+   "category": "mugen-documentation",
+   "reason": "M.U.G.E.N reference manual, tutorial or license text; documentation only and not executable game content."
+  },
+  "docs/sctrls.html": {
+   "status": "unusable",
+   "category": "mugen-documentation",
+   "reason": "M.U.G.E.N reference manual, tutorial or license text; documentation only and not executable game content."
+  },
+  "docs/spr.html": {
+   "status": "unusable",
+   "category": "mugen-documentation",
+   "reason": "M.U.G.E.N reference manual, tutorial or license text; documentation only and not executable game content."
+  },
+  "docs/spr.png": {
+   "status": "unusable",
+   "category": "mugen-documentation",
+   "reason": "M.U.G.E.N reference manual, tutorial or license text; documentation only and not executable game content."
+  },
+  "docs/sprmake2.html": {
+   "status": "unusable",
+   "category": "mugen-documentation",
+   "reason": "M.U.G.E.N reference manual, tutorial or license text; documentation only and not executable game content."
+  },
+  "docs/storyboard.html": {
+   "status": "unusable",
+   "category": "mugen-documentation",
+   "reason": "M.U.G.E.N reference manual, tutorial or license text; documentation only and not executable game content."
+  },
+  "docs/trigger.html": {
+   "status": "unusable",
+   "category": "mugen-documentation",
+   "reason": "M.U.G.E.N reference manual, tutorial or license text; documentation only and not executable game content."
+  },
+  "docs/tutorial/airvw0.gif": {
+   "status": "unusable",
+   "category": "mugen-documentation",
+   "reason": "M.U.G.E.N reference manual, tutorial or license text; documentation only and not executable game content."
+  },
+  "docs/tutorial/airvw1.gif": {
+   "status": "unusable",
+   "category": "mugen-documentation",
+   "reason": "M.U.G.E.N reference manual, tutorial or license text; documentation only and not executable game content."
+  },
+  "docs/tutorial/airvw2.gif": {
+   "status": "unusable",
+   "category": "mugen-documentation",
+   "reason": "M.U.G.E.N reference manual, tutorial or license text; documentation only and not executable game content."
+  },
+  "docs/tutorial/airvw3.gif": {
+   "status": "unusable",
+   "category": "mugen-documentation",
+   "reason": "M.U.G.E.N reference manual, tutorial or license text; documentation only and not executable game content."
+  },
+  "docs/tutorial/airvw4.gif": {
+   "status": "unusable",
+   "category": "mugen-documentation",
+   "reason": "M.U.G.E.N reference manual, tutorial or license text; documentation only and not executable game content."
+  },
+  "docs/tutorial/atkbox.gif": {
+   "status": "unusable",
+   "category": "mugen-documentation",
+   "reason": "M.U.G.E.N reference manual, tutorial or license text; documentation only and not executable game content."
+  },
+  "docs/tutorial/atkx-hih.gif": {
+   "status": "unusable",
+   "category": "mugen-documentation",
+   "reason": "M.U.G.E.N reference manual, tutorial or license text; documentation only and not executable game content."
+  },
+  "docs/tutorial/atkx-hil.gif": {
+   "status": "unusable",
+   "category": "mugen-documentation",
+   "reason": "M.U.G.E.N reference manual, tutorial or license text; documentation only and not executable game content."
+  },
+  "docs/tutorial/atkx-him.gif": {
+   "status": "unusable",
+   "category": "mugen-documentation",
+   "reason": "M.U.G.E.N reference manual, tutorial or license text; documentation only and not executable game content."
+  },
+  "docs/tutorial/atkx-loh.gif": {
+   "status": "unusable",
+   "category": "mugen-documentation",
+   "reason": "M.U.G.E.N reference manual, tutorial or license text; documentation only and not executable game content."
+  },
+  "docs/tutorial/atkx-lol.gif": {
+   "status": "unusable",
+   "category": "mugen-documentation",
+   "reason": "M.U.G.E.N reference manual, tutorial or license text; documentation only and not executable game content."
+  },
+  "docs/tutorial/atkx-lom.gif": {
+   "status": "unusable",
+   "category": "mugen-documentation",
+   "reason": "M.U.G.E.N reference manual, tutorial or license text; documentation only and not executable game content."
+  },
+  "docs/tutorial/atkx0.gif": {
+   "status": "unusable",
+   "category": "mugen-documentation",
+   "reason": "M.U.G.E.N reference manual, tutorial or license text; documentation only and not executable game content."
+  },
+  "docs/tutorial/atkx1.gif": {
+   "status": "unusable",
+   "category": "mugen-documentation",
+   "reason": "M.U.G.E.N reference manual, tutorial or license text; documentation only and not executable game content."
+  },
+  "docs/tutorial/axis0.gif": {
+   "status": "unusable",
+   "category": "mugen-documentation",
+   "reason": "M.U.G.E.N reference manual, tutorial or license text; documentation only and not executable game content."
+  },
+  "docs/tutorial/axis1.gif": {
+   "status": "unusable",
+   "category": "mugen-documentation",
+   "reason": "M.U.G.E.N reference manual, tutorial or license text; documentation only and not executable game content."
+  },
+  "docs/tutorial/axis2.gif": {
+   "status": "unusable",
+   "category": "mugen-documentation",
+   "reason": "M.U.G.E.N reference manual, tutorial or license text; documentation only and not executable game content."
+  },
+  "docs/tutorial/axis3.gif": {
+   "status": "unusable",
+   "category": "mugen-documentation",
+   "reason": "M.U.G.E.N reference manual, tutorial or license text; documentation only and not executable game content."
+  },
+  "docs/tutorial/axis4.gif": {
+   "status": "unusable",
+   "category": "mugen-documentation",
+   "reason": "M.U.G.E.N reference manual, tutorial or license text; documentation only and not executable game content."
+  },
+  "docs/tutorial/color0.gif": {
+   "status": "unusable",
+   "category": "mugen-documentation",
+   "reason": "M.U.G.E.N reference manual, tutorial or license text; documentation only and not executable game content."
+  },
+  "docs/tutorial/color0n.gif": {
+   "status": "unusable",
+   "category": "mugen-documentation",
+   "reason": "M.U.G.E.N reference manual, tutorial or license text; documentation only and not executable game content."
+  },
+  "docs/tutorial/color0y.gif": {
+   "status": "unusable",
+   "category": "mugen-documentation",
+   "reason": "M.U.G.E.N reference manual, tutorial or license text; documentation only and not executable game content."
+  },
+  "docs/tutorial/debug0.gif": {
+   "status": "unusable",
+   "category": "mugen-documentation",
+   "reason": "M.U.G.E.N reference manual, tutorial or license text; documentation only and not executable game content."
+  },
+  "docs/tutorial/pshop0.gif": {
+   "status": "unusable",
+   "category": "mugen-documentation",
+   "reason": "M.U.G.E.N reference manual, tutorial or license text; documentation only and not executable game content."
+  },
+  "docs/tutorial/pshop1.gif": {
+   "status": "unusable",
+   "category": "mugen-documentation",
+   "reason": "M.U.G.E.N reference manual, tutorial or license text; documentation only and not executable game content."
+  },
+  "docs/tutorial/pshop2.gif": {
+   "status": "unusable",
+   "category": "mugen-documentation",
+   "reason": "M.U.G.E.N reference manual, tutorial or license text; documentation only and not executable game content."
+  },
+  "docs/tutorial/pshop2.png": {
+   "status": "unusable",
+   "category": "mugen-documentation",
+   "reason": "M.U.G.E.N reference manual, tutorial or license text; documentation only and not executable game content."
+  },
+  "docs/tutorial/pshop3.gif": {
+   "status": "unusable",
+   "category": "mugen-documentation",
+   "reason": "M.U.G.E.N reference manual, tutorial or license text; documentation only and not executable game content."
+  },
+  "docs/tutorial1.html": {
+   "status": "unusable",
+   "category": "mugen-documentation",
+   "reason": "M.U.G.E.N reference manual, tutorial or license text; documentation only and not executable game content."
+  },
+  "docs/tutorial2.html": {
+   "status": "unusable",
+   "category": "mugen-documentation",
+   "reason": "M.U.G.E.N reference manual, tutorial or license text; documentation only and not executable game content."
+  },
+  "docs/tutorial3.html": {
+   "status": "unusable",
+   "category": "mugen-documentation",
+   "reason": "M.U.G.E.N reference manual, tutorial or license text; documentation only and not executable game content."
+  },
+  "docs/tutorial4.html": {
+   "status": "unusable",
+   "category": "mugen-documentation",
+   "reason": "M.U.G.E.N reference manual, tutorial or license text; documentation only and not executable game content."
+  },
+  "docs/upgrading.html": {
+   "status": "unusable",
+   "category": "mugen-documentation",
+   "reason": "M.U.G.E.N reference manual, tutorial or license text; documentation only and not executable game content."
+  },
+  "font/Combo.fnt": {
+   "status": "unusable",
+   "category": "mugen-bitmap-font",
+   "reason": "M.U.G.E.N bitmap font definition/glyphs (.fnt/.sff); the browser build uses CSS and the bundled Anton webfont and has no .fnt glyph loader."
+  },
+  "font/ComboTxt.fnt": {
+   "status": "unusable",
+   "category": "mugen-bitmap-font",
+   "reason": "M.U.G.E.N bitmap font definition/glyphs (.fnt/.sff); the browser build uses CSS and the bundled Anton webfont and has no .fnt glyph loader."
+  },
+  "font/Menu-Big.fnt": {
+   "status": "unusable",
+   "category": "mugen-bitmap-font",
+   "reason": "M.U.G.E.N bitmap font definition/glyphs (.fnt/.sff); the browser build uses CSS and the bundled Anton webfont and has no .fnt glyph loader."
+  },
+  "font/Menu-Medium.fnt": {
+   "status": "unusable",
+   "category": "mugen-bitmap-font",
+   "reason": "M.U.G.E.N bitmap font definition/glyphs (.fnt/.sff); the browser build uses CSS and the bundled Anton webfont and has no .fnt glyph loader."
+  },
+  "font/Menu-Small.fnt": {
+   "status": "unusable",
+   "category": "mugen-bitmap-font",
+   "reason": "M.U.G.E.N bitmap font definition/glyphs (.fnt/.sff); the browser build uses CSS and the bundled Anton webfont and has no .fnt glyph loader."
+  },
+  "font/Names.FNT": {
+   "status": "unusable",
+   "category": "mugen-bitmap-font",
+   "reason": "M.U.G.E.N bitmap font definition/glyphs (.fnt/.sff); the browser build uses CSS and the bundled Anton webfont and has no .fnt glyph loader."
+  },
+  "font/Names1.FNT": {
+   "status": "unusable",
+   "category": "mugen-bitmap-font",
+   "reason": "M.U.G.E.N bitmap font definition/glyphs (.fnt/.sff); the browser build uses CSS and the bundled Anton webfont and has no .fnt glyph loader."
+  },
+  "font/Rounds.fnt": {
+   "status": "unusable",
+   "category": "mugen-bitmap-font",
+   "reason": "M.U.G.E.N bitmap font definition/glyphs (.fnt/.sff); the browser build uses CSS and the bundled Anton webfont and has no .fnt glyph loader."
+  },
+  "font/Time.fnt": {
+   "status": "unusable",
+   "category": "mugen-bitmap-font",
+   "reason": "M.U.G.E.N bitmap font definition/glyphs (.fnt/.sff); the browser build uses CSS and the bundled Anton webfont and has no .fnt glyph loader."
+  },
+  "font/arcade.def": {
+   "status": "unusable",
+   "category": "mugen-bitmap-font",
+   "reason": "M.U.G.E.N bitmap font definition/glyphs (.fnt/.sff); the browser build uses CSS and the bundled Anton webfont and has no .fnt glyph loader."
+  },
+  "font/arcade.sff": {
+   "status": "unusable",
+   "category": "mugen-bitmap-font",
+   "reason": "M.U.G.E.N bitmap font definition/glyphs (.fnt/.sff); the browser build uses CSS and the bundled Anton webfont and has no .fnt glyph loader."
+  },
+  "font/enter48.def": {
+   "status": "unusable",
+   "category": "mugen-bitmap-font",
+   "reason": "M.U.G.E.N bitmap font definition/glyphs (.fnt/.sff); the browser build uses CSS and the bundled Anton webfont and has no .fnt glyph loader."
+  },
+  "font/enter48.sff": {
+   "status": "unusable",
+   "category": "mugen-bitmap-font",
+   "reason": "M.U.G.E.N bitmap font definition/glyphs (.fnt/.sff); the browser build uses CSS and the bundled Anton webfont and has no .fnt glyph loader."
+  },
+  "font/f-4x6.def": {
+   "status": "unusable",
+   "category": "mugen-bitmap-font",
+   "reason": "M.U.G.E.N bitmap font definition/glyphs (.fnt/.sff); the browser build uses CSS and the bundled Anton webfont and has no .fnt glyph loader."
+  },
+  "font/f-4x6.fnt": {
+   "status": "unusable",
+   "category": "mugen-bitmap-font",
+   "reason": "M.U.G.E.N bitmap font definition/glyphs (.fnt/.sff); the browser build uses CSS and the bundled Anton webfont and has no .fnt glyph loader."
+  },
+  "font/f-4x6.sff": {
+   "status": "unusable",
+   "category": "mugen-bitmap-font",
+   "reason": "M.U.G.E.N bitmap font definition/glyphs (.fnt/.sff); the browser build uses CSS and the bundled Anton webfont and has no .fnt glyph loader."
+  },
+  "font/f-6x8f.fnt": {
+   "status": "unusable",
+   "category": "mugen-bitmap-font",
+   "reason": "M.U.G.E.N bitmap font definition/glyphs (.fnt/.sff); the browser build uses CSS and the bundled Anton webfont and has no .fnt glyph loader."
+  },
+  "font/f-6x9.def": {
+   "status": "unusable",
+   "category": "mugen-bitmap-font",
+   "reason": "M.U.G.E.N bitmap font definition/glyphs (.fnt/.sff); the browser build uses CSS and the bundled Anton webfont and has no .fnt glyph loader."
+  },
+  "font/f-6x9.fnt": {
+   "status": "unusable",
+   "category": "mugen-bitmap-font",
+   "reason": "M.U.G.E.N bitmap font definition/glyphs (.fnt/.sff); the browser build uses CSS and the bundled Anton webfont and has no .fnt glyph loader."
+  },
+  "font/f-6x9.sff": {
+   "status": "unusable",
+   "category": "mugen-bitmap-font",
+   "reason": "M.U.G.E.N bitmap font definition/glyphs (.fnt/.sff); the browser build uses CSS and the bundled Anton webfont and has no .fnt glyph loader."
+  },
+  "font/f-6x9f.fnt": {
+   "status": "unusable",
+   "category": "mugen-bitmap-font",
+   "reason": "M.U.G.E.N bitmap font definition/glyphs (.fnt/.sff); the browser build uses CSS and the bundled Anton webfont and has no .fnt glyph loader."
+  },
+  "font/f-pad.fnt": {
+   "status": "unusable",
+   "category": "mugen-bitmap-font",
+   "reason": "M.U.G.E.N bitmap font definition/glyphs (.fnt/.sff); the browser build uses CSS and the bundled Anton webfont and has no .fnt glyph loader."
+  },
+  "font/infofont.def": {
+   "status": "unusable",
+   "category": "mugen-bitmap-font",
+   "reason": "M.U.G.E.N bitmap font definition/glyphs (.fnt/.sff); the browser build uses CSS and the bundled Anton webfont and has no .fnt glyph loader."
+  },
+  "font/jg.fnt": {
+   "status": "unusable",
+   "category": "mugen-bitmap-font",
+   "reason": "M.U.G.E.N bitmap font definition/glyphs (.fnt/.sff); the browser build uses CSS and the bundled Anton webfont and has no .fnt glyph loader."
+  },
+  "font/msgothic-tt36.def": {
+   "status": "unusable",
+   "category": "mugen-bitmap-font",
+   "reason": "M.U.G.E.N bitmap font definition/glyphs (.fnt/.sff); the browser build uses CSS and the bundled Anton webfont and has no .fnt glyph loader."
+  },
+  "font/mssansserif-tt36.def": {
+   "status": "unusable",
+   "category": "mugen-bitmap-font",
+   "reason": "M.U.G.E.N bitmap font definition/glyphs (.fnt/.sff); the browser build uses CSS and the bundled Anton webfont and has no .fnt glyph loader."
+  },
+  "font/n-4x6.fnt": {
+   "status": "unusable",
+   "category": "mugen-bitmap-font",
+   "reason": "M.U.G.E.N bitmap font definition/glyphs (.fnt/.sff); the browser build uses CSS and the bundled Anton webfont and has no .fnt glyph loader."
+  },
+  "font/name1.fnt": {
+   "status": "unusable",
+   "category": "mugen-bitmap-font",
+   "reason": "M.U.G.E.N bitmap font definition/glyphs (.fnt/.sff); the browser build uses CSS and the bundled Anton webfont and has no .fnt glyph loader."
+  },
+  "font/name14.def": {
+   "status": "unusable",
+   "category": "mugen-bitmap-font",
+   "reason": "M.U.G.E.N bitmap font definition/glyphs (.fnt/.sff); the browser build uses CSS and the bundled Anton webfont and has no .fnt glyph loader."
+  },
+  "font/name14.sff": {
+   "status": "unusable",
+   "category": "mugen-bitmap-font",
+   "reason": "M.U.G.E.N bitmap font definition/glyphs (.fnt/.sff); the browser build uses CSS and the bundled Anton webfont and has no .fnt glyph loader."
+  },
+  "font/num1.def": {
+   "status": "unusable",
+   "category": "mugen-bitmap-font",
+   "reason": "M.U.G.E.N bitmap font definition/glyphs (.fnt/.sff); the browser build uses CSS and the bundled Anton webfont and has no .fnt glyph loader."
+  },
+  "font/num1.fnt": {
+   "status": "unusable",
+   "category": "mugen-bitmap-font",
+   "reason": "M.U.G.E.N bitmap font definition/glyphs (.fnt/.sff); the browser build uses CSS and the bundled Anton webfont and has no .fnt glyph loader."
+  },
+  "font/num1.sff": {
+   "status": "unusable",
+   "category": "mugen-bitmap-font",
+   "reason": "M.U.G.E.N bitmap font definition/glyphs (.fnt/.sff); the browser build uses CSS and the bundled Anton webfont and has no .fnt glyph loader."
+  },
+  "font/num48.def": {
+   "status": "unusable",
+   "category": "mugen-bitmap-font",
+   "reason": "M.U.G.E.N bitmap font definition/glyphs (.fnt/.sff); the browser build uses CSS and the bundled Anton webfont and has no .fnt glyph loader."
+  },
+  "font/num48.sff": {
+   "status": "unusable",
+   "category": "mugen-bitmap-font",
+   "reason": "M.U.G.E.N bitmap font definition/glyphs (.fnt/.sff); the browser build uses CSS and the bundled Anton webfont and has no .fnt glyph loader."
+  },
+  "font/num72.def": {
+   "status": "unusable",
+   "category": "mugen-bitmap-font",
+   "reason": "M.U.G.E.N bitmap font definition/glyphs (.fnt/.sff); the browser build uses CSS and the bundled Anton webfont and has no .fnt glyph loader."
+  },
+  "font/num72.sff": {
+   "status": "unusable",
+   "category": "mugen-bitmap-font",
+   "reason": "M.U.G.E.N bitmap font definition/glyphs (.fnt/.sff); the browser build uses CSS and the bundled Anton webfont and has no .fnt glyph loader."
+  },
+  "font/options.def": {
+   "status": "unusable",
+   "category": "mugen-bitmap-font",
+   "reason": "M.U.G.E.N bitmap font definition/glyphs (.fnt/.sff); the browser build uses CSS and the bundled Anton webfont and has no .fnt glyph loader."
+  },
+  "font/p-stock1.fnt": {
+   "status": "unusable",
+   "category": "mugen-bitmap-font",
+   "reason": "M.U.G.E.N bitmap font definition/glyphs (.fnt/.sff); the browser build uses CSS and the bundled Anton webfont and has no .fnt glyph loader."
+  },
+  "font/p-stock2.fnt": {
+   "status": "unusable",
+   "category": "mugen-bitmap-font",
+   "reason": "M.U.G.E.N bitmap font definition/glyphs (.fnt/.sff); the browser build uses CSS and the bundled Anton webfont and has no .fnt glyph loader."
+  },
+  "font/power.fnt": {
+   "status": "unusable",
+   "category": "mugen-bitmap-font",
+   "reason": "M.U.G.E.N bitmap font definition/glyphs (.fnt/.sff); the browser build uses CSS and the bundled Anton webfont and has no .fnt glyph loader."
+  },
+  "mugen 1.1.exe": {
+   "status": "unusable",
+   "category": "windows-binary",
+   "reason": "Windows M.U.G.E.N 1.1 executable or its 4 GB memory patch; browsers cannot execute Windows PE binaries."
+  },
+  "mugen.log": {
+   "status": "unusable",
+   "category": "mugen-log",
+   "reason": "M.U.G.E.N runtime log/output (mugen.log has 410 failed character-load lines, including missing chars/empty/empty.def); not a runtime asset."
+  },
+  "old_tools/ALLEG40.DLL": {
+   "status": "unusable",
+   "category": "legacy-tool",
+   "reason": "Legacy Windows M.U.G.E.N editing tool, config or duplicate font; not usable by the browser build."
+  },
+  "old_tools/airedit.txt": {
+   "status": "unusable",
+   "category": "legacy-tool",
+   "reason": "Legacy Windows M.U.G.E.N editing tool, config or duplicate font; not usable by the browser build."
+  },
+  "old_tools/data/airedit.cfg": {
+   "status": "unusable",
+   "category": "legacy-tool",
+   "reason": "Legacy Windows M.U.G.E.N editing tool, config or duplicate font; not usable by the browser build."
+  },
+  "old_tools/font/f-4x6.fnt": {
+   "status": "unusable",
+   "category": "legacy-tool",
+   "reason": "Legacy Windows M.U.G.E.N editing tool, config or duplicate font; not usable by the browser build."
+  },
+  "old_tools/font/f-6x9.fnt": {
+   "status": "unusable",
+   "category": "legacy-tool",
+   "reason": "Legacy Windows M.U.G.E.N editing tool, config or duplicate font; not usable by the browser build."
+  },
+  "old_tools/mtools.txt": {
+   "status": "unusable",
+   "category": "legacy-tool",
+   "reason": "Legacy Windows M.U.G.E.N editing tool, config or duplicate font; not usable by the browser build."
+  },
+  "plugins/Microsoft.VC90.CRT/Microsoft.VC90.CRT.manifest": {
+   "status": "unusable",
+   "category": "windows-runtime",
+   "reason": "Windows native DLL/manifest shipped for the M.U.G.E.N executable; cannot load in a browser."
+  },
+  "plugins/Microsoft.VC90.CRT/msvcm90.dll": {
+   "status": "unusable",
+   "category": "windows-runtime",
+   "reason": "Windows native DLL/manifest shipped for the M.U.G.E.N executable; cannot load in a browser."
+  },
+  "plugins/Microsoft.VC90.CRT/msvcr90.dll": {
+   "status": "unusable",
+   "category": "windows-runtime",
+   "reason": "Windows native DLL/manifest shipped for the M.U.G.E.N executable; cannot load in a browser."
+  },
+  "plugins/vorbisplug.dll": {
+   "status": "unusable",
+   "category": "windows-runtime",
+   "reason": "Windows native DLL/manifest shipped for the M.U.G.E.N executable; cannot load in a browser."
+  },
+  "plugins/waveplug.dll": {
+   "status": "unusable",
+   "category": "windows-runtime",
+   "reason": "Windows native DLL/manifest shipped for the M.U.G.E.N executable; cannot load in a browser."
+  },
+  "sound/Menu.mp3": {
+   "status": "unusable",
+   "category": "audio-track",
+   "reason": "Screenpack/storyboard music or sound track; the browser build has no audio subsystem, so playing it requires new engine and UI work outside this pose/move mission."
+  },
+  "sound/The_Extremeex.mp3": {
+   "status": "unusable",
+   "category": "audio-track",
+   "reason": "Screenpack/storyboard music or sound track; the browser build has no audio subsystem, so playing it requires new engine and UI work outside this pose/move mission."
+  },
+  "sound/Versus.mp3": {
+   "status": "unusable",
+   "category": "audio-track",
+   "reason": "Screenpack/storyboard music or sound track; the browser build has no audio subsystem, so playing it requires new engine and UI work outside this pose/move mission."
+  },
+  "sound/Victory.mp3": {
+   "status": "unusable",
+   "category": "audio-track",
+   "reason": "Screenpack/storyboard music or sound track; the browser build has no audio subsystem, so playing it requires new engine and UI work outside this pose/move mission."
+  },
+  "sound/select.mp3": {
+   "status": "unusable",
+   "category": "audio-track",
+   "reason": "Screenpack/storyboard music or sound track; the browser build has no audio subsystem, so playing it requires new engine and UI work outside this pose/move mission."
+  },
+  "stages/VANISH.def": {
+   "status": "used",
+   "category": "used-source",
+   "gameAssets": [
+    "stage/cloud.png",
+    "stage/ember-0.png",
+    "stage/ember-1.png",
+    "stage/ember-2.png",
+    "stage/feather-0.png",
+    "stage/feather-1.png",
+    "stage/feather-2.png",
+    "stage/feather-3.png",
+    "stage/feather-4.png",
+    "stage/feather-5.png",
+    "stage/feather-6.png",
+    "stage/feather-7.png",
+    "stage/feather-8.png",
+    "stage/feather-9.png",
+    "stage/foreground.png",
+    "stage/graveyard.png",
+    "stage/mote-0.png",
+    "stage/mote-1.png",
+    "stage/mote-2.png",
+    "stage/ruins.png",
+    "stage/vanish.json"
+   ],
+   "reason": "VANISH stage definition: layer order, starts, deltas, ground height and camera bounds converted into stage/vanish.json and drawn by js/stage.js."
+  },
+  "stages/VANISH.sff": {
+   "status": "used",
+   "category": "used-source",
+   "gameAssets": [
+    "stage/cloud.png",
+    "stage/ember-0.png",
+    "stage/ember-1.png",
+    "stage/ember-2.png",
+    "stage/feather-0.png",
+    "stage/feather-1.png",
+    "stage/feather-2.png",
+    "stage/feather-3.png",
+    "stage/feather-4.png",
+    "stage/feather-5.png",
+    "stage/feather-6.png",
+    "stage/feather-7.png",
+    "stage/feather-8.png",
+    "stage/feather-9.png",
+    "stage/foreground.png",
+    "stage/graveyard.png",
+    "stage/mote-0.png",
+    "stage/mote-1.png",
+    "stage/mote-2.png",
+    "stage/ruins.png"
+   ],
+   "reason": "VANISH stage layers and feather/ember/mote sprites converted to PNGs and drawn by js/stage.js."
+  },
+  "stderr.txt": {
+   "status": "unusable",
+   "category": "mugen-log",
+   "reason": "M.U.G.E.N runtime log/output (mugen.log has 410 failed character-load lines, including missing chars/empty/empty.def); not a runtime asset."
+  },
+  "stdout.txt": {
+   "status": "unusable",
+   "category": "mugen-log",
+   "reason": "M.U.G.E.N runtime log/output (mugen.log has 410 failed character-load lines, including missing chars/empty/empty.def); not a runtime asset."
+  }
+ }
+}

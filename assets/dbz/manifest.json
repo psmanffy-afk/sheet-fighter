@@ -1,0 +1,852 @@
+{
+  "source": "Google Drive / Main assets (1mIf7UCAS4lDRjJIf7X8dcM1-KvWxhuy6)",
+  "generatedBy": "tools/import_drive_assets.py",
+  "music": {
+    "titleTrack": 0,
+    "versusTrack": 1,
+    "battleTracks": [
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8,
+      9,
+      10,
+      11,
+      12,
+      13,
+      14,
+      15,
+      16,
+      17,
+      18
+    ],
+    "tracks": [
+      {
+        "index": 0,
+        "id": "title-theme",
+        "title": "Title Theme",
+        "role": "title",
+        "file": "assets/dbz/music/title-theme.mp3",
+        "sourceFile": "Title Theme 0230.mp3"
+      },
+      {
+        "index": 1,
+        "id": "versus",
+        "title": "Versus",
+        "role": "versus",
+        "file": "assets/dbz/music/versus.mp3",
+        "sourceFile": "Versus-0242.mp3"
+      },
+      {
+        "index": 2,
+        "id": "battle-01",
+        "title": "Battle 01 (0231)",
+        "role": "battle",
+        "file": "assets/dbz/music/battle-01-0231.mp3",
+        "sourceFile": "0231.mp3"
+      },
+      {
+        "index": 3,
+        "id": "battle-02",
+        "title": "Battle 02 (0232)",
+        "role": "battle",
+        "file": "assets/dbz/music/battle-02-0232.mp3",
+        "sourceFile": "0232.mp3"
+      },
+      {
+        "index": 4,
+        "id": "battle-03",
+        "title": "Battle 03 (0233)",
+        "role": "battle",
+        "file": "assets/dbz/music/battle-03-0233.mp3",
+        "sourceFile": "0233.mp3"
+      },
+      {
+        "index": 5,
+        "id": "battle-04",
+        "title": "Battle 04 (0234)",
+        "role": "battle",
+        "file": "assets/dbz/music/battle-04-0234.mp3",
+        "sourceFile": "0234.mp3"
+      },
+      {
+        "index": 6,
+        "id": "battle-05",
+        "title": "Battle 05 (0235)",
+        "role": "battle",
+        "file": "assets/dbz/music/battle-05-0235.mp3",
+        "sourceFile": "0235.mp3"
+      },
+      {
+        "index": 7,
+        "id": "battle-06",
+        "title": "Battle 06 (0236)",
+        "role": "battle",
+        "file": "assets/dbz/music/battle-06-0236.mp3",
+        "sourceFile": "0236.mp3"
+      },
+      {
+        "index": 8,
+        "id": "battle-07",
+        "title": "Battle 07 (0237)",
+        "role": "battle",
+        "file": "assets/dbz/music/battle-07-0237.mp3",
+        "sourceFile": "0237.mp3"
+      },
+      {
+        "index": 9,
+        "id": "battle-08",
+        "title": "Battle 08 (0238)",
+        "role": "battle",
+        "file": "assets/dbz/music/battle-08-0238.mp3",
+        "sourceFile": "0238.mp3"
+      },
+      {
+        "index": 10,
+        "id": "battle-09",
+        "title": "Battle 09 (0239)",
+        "role": "battle",
+        "file": "assets/dbz/music/battle-09-0239.mp3",
+        "sourceFile": "0239.mp3"
+      },
+      {
+        "index": 11,
+        "id": "battle-10",
+        "title": "Battle 10 (023A)",
+        "role": "battle",
+        "file": "assets/dbz/music/battle-10-023a.mp3",
+        "sourceFile": "023A.mp3"
+      },
+      {
+        "index": 12,
+        "id": "battle-11",
+        "title": "Battle 11 (023B)",
+        "role": "battle",
+        "file": "assets/dbz/music/battle-11-023b.mp3",
+        "sourceFile": "023B.mp3"
+      },
+      {
+        "index": 13,
+        "id": "battle-12",
+        "title": "Battle 12 (023C)",
+        "role": "battle",
+        "file": "assets/dbz/music/battle-12-023c.mp3",
+        "sourceFile": "023C.mp3"
+      },
+      {
+        "index": 14,
+        "id": "battle-13",
+        "title": "Battle 13 (023D)",
+        "role": "battle",
+        "file": "assets/dbz/music/battle-13-023d.mp3",
+        "sourceFile": "023D.mp3"
+      },
+      {
+        "index": 15,
+        "id": "battle-14",
+        "title": "Battle 14 (023E)",
+        "role": "battle",
+        "file": "assets/dbz/music/battle-14-023e.mp3",
+        "sourceFile": "023E.mp3"
+      },
+      {
+        "index": 16,
+        "id": "battle-15",
+        "title": "Battle 15 (023F)",
+        "role": "battle",
+        "file": "assets/dbz/music/battle-15-023f.mp3",
+        "sourceFile": "023F.mp3"
+      },
+      {
+        "index": 17,
+        "id": "battle-16",
+        "title": "Battle 16 (0240)",
+        "role": "battle",
+        "file": "assets/dbz/music/battle-16-0240.mp3",
+        "sourceFile": "0240.mp3"
+      },
+      {
+        "index": 18,
+        "id": "battle-17",
+        "title": "Battle 17 (0241)",
+        "role": "battle",
+        "file": "assets/dbz/music/battle-17-0241.mp3",
+        "sourceFile": "0241.mp3"
+      },
+      {
+        "index": 19,
+        "id": "extra-01",
+        "title": "Extra 01 (0000)",
+        "role": "extra",
+        "file": "assets/dbz/music/extra-01-0000.mp3",
+        "sourceFile": "0000.mp3"
+      },
+      {
+        "index": 20,
+        "id": "extra-02",
+        "title": "Extra 02 (0001)",
+        "role": "extra",
+        "file": "assets/dbz/music/extra-02-0001.mp3",
+        "sourceFile": "0001.mp3"
+      },
+      {
+        "index": 21,
+        "id": "extra-03",
+        "title": "Extra 03 (0002)",
+        "role": "extra",
+        "file": "assets/dbz/music/extra-03-0002.mp3",
+        "sourceFile": "0002.mp3"
+      },
+      {
+        "index": 22,
+        "id": "extra-04",
+        "title": "Extra 04 (0003)",
+        "role": "extra",
+        "file": "assets/dbz/music/extra-04-0003.mp3",
+        "sourceFile": "0003.mp3"
+      },
+      {
+        "index": 23,
+        "id": "extra-05",
+        "title": "Extra 05 (0004)",
+        "role": "extra",
+        "file": "assets/dbz/music/extra-05-0004.mp3",
+        "sourceFile": "0004.mp3"
+      },
+      {
+        "index": 24,
+        "id": "extra-06",
+        "title": "Extra 06 (0005)",
+        "role": "extra",
+        "file": "assets/dbz/music/extra-06-0005.mp3",
+        "sourceFile": "0005.mp3"
+      },
+      {
+        "index": 25,
+        "id": "extra-07",
+        "title": "Extra 07 (0006)",
+        "role": "extra",
+        "file": "assets/dbz/music/extra-07-0006.mp3",
+        "sourceFile": "0006.mp3"
+      },
+      {
+        "index": 26,
+        "id": "extra-08",
+        "title": "Extra 08 (0007)",
+        "role": "extra",
+        "file": "assets/dbz/music/extra-08-0007.mp3",
+        "sourceFile": "0007.mp3"
+      },
+      {
+        "index": 27,
+        "id": "extra-09",
+        "title": "Extra 09 (0008)",
+        "role": "extra",
+        "file": "assets/dbz/music/extra-09-0008.mp3",
+        "sourceFile": "0008.mp3"
+      },
+      {
+        "index": 28,
+        "id": "extra-10",
+        "title": "Extra 10 (0009)",
+        "role": "extra",
+        "file": "assets/dbz/music/extra-10-0009.mp3",
+        "sourceFile": "0009.mp3"
+      },
+      {
+        "index": 29,
+        "id": "extra-11",
+        "title": "Extra 11 (000A)",
+        "role": "extra",
+        "file": "assets/dbz/music/extra-11-000a.mp3",
+        "sourceFile": "000A.mp3"
+      },
+      {
+        "index": 30,
+        "id": "extra-12",
+        "title": "Extra 12 (000B)",
+        "role": "extra",
+        "file": "assets/dbz/music/extra-12-000b.mp3",
+        "sourceFile": "000B.mp3"
+      },
+      {
+        "index": 31,
+        "id": "extra-13",
+        "title": "Extra 13 (000C)",
+        "role": "extra",
+        "file": "assets/dbz/music/extra-13-000c.mp3",
+        "sourceFile": "000C.mp3"
+      },
+      {
+        "index": 32,
+        "id": "extra-14",
+        "title": "Extra 14 (0243)",
+        "role": "extra",
+        "file": "assets/dbz/music/extra-14-0243.mp3",
+        "sourceFile": "0243.mp3"
+      }
+    ]
+  },
+  "maps": [
+    {
+      "key": "barren-field",
+      "name": "Barren Field",
+      "file": "assets/dbz/maps/barren-field.gif",
+      "sourceFile": "Barren Field.gif",
+      "width": 512,
+      "height": 206
+    },
+    {
+      "key": "desert",
+      "name": "Desert",
+      "file": "assets/dbz/maps/desert.gif",
+      "sourceFile": "Desert.gif",
+      "width": 512,
+      "height": 205
+    },
+    {
+      "key": "destroyed-city",
+      "name": "Destroyed City",
+      "file": "assets/dbz/maps/destroyed-city.gif",
+      "sourceFile": "Destroyed City.gif",
+      "width": 511,
+      "height": 206
+    },
+    {
+      "key": "field",
+      "name": "Field",
+      "file": "assets/dbz/maps/field.gif",
+      "sourceFile": "Field.gif",
+      "width": 512,
+      "height": 207
+    },
+    {
+      "key": "snowfield",
+      "name": "Snowfield",
+      "file": "assets/dbz/maps/snowfield.gif",
+      "sourceFile": "Snowfield.gif",
+      "width": 512,
+      "height": 208
+    },
+    {
+      "key": "supreme-kais-planet",
+      "name": "Supreme Kai Planet",
+      "file": "assets/dbz/maps/supreme-kais-planet.gif",
+      "sourceFile": "Supreme Kais Planet.gif",
+      "width": 512,
+      "height": 208
+    }
+  ],
+  "portraits": [
+    {
+      "key": "kof2002",
+      "name": "KOF 2002 portraits",
+      "credit": "SNK. Ripped by AyanamiRei0.",
+      "file": "assets/dbz/portraits/kof2002_portraits.png",
+      "sourceFile": "kof2002_portraits.png",
+      "width": 681,
+      "height": 914
+    },
+    {
+      "key": "mvc-select",
+      "name": "Marvel vs. Capcom character select portraits",
+      "credit": "Marvel / Capcom. Ripped by Acfusion.",
+      "file": "assets/dbz/portraits/mvc_character_select_portraits.png",
+      "sourceFile": "mvc_character_select_portraits.png",
+      "width": 696,
+      "height": 2110
+    },
+    {
+      "key": "mshvsf-select",
+      "name": "Marvel Super Heroes vs. Street Fighter select portraits",
+      "credit": "Capcom / Marvel. Ripped by Omega.",
+      "file": "assets/dbz/portraits/mshvsf_select_portraits.png",
+      "sourceFile": "mshvsf_select_portraits.png",
+      "width": 1750,
+      "height": 1412
+    },
+    {
+      "key": "mshvsf-versus",
+      "name": "Marvel Super Heroes vs. Street Fighter versus portraits",
+      "credit": "Capcom / Marvel. Ripped by Magma MK-II.",
+      "file": "assets/dbz/portraits/mshvsf_versus_portraits.png",
+      "sourceFile": "mshvsf_versus_portraits.png",
+      "width": 896,
+      "height": 2532
+    }
+  ],
+  "voicePacks": {
+    "android-18": {
+      "id": "android-18",
+      "name": "Android 18",
+      "dir": "assets/dbz/voices/android-18",
+      "files": {
+        "hit": [
+          "hit1.wav",
+          "hit2.wav"
+        ],
+        "hurt": [
+          "hurt1.wav",
+          "hurt2.wav",
+          "hurt3.wav",
+          "hurt4.wav"
+        ],
+        "defeat": [
+          "defeat.wav"
+        ],
+        "charge": [
+          "gethering-energy.wav"
+        ],
+        "attack": [],
+        "quote": [
+          "get-away-from-me.wav"
+        ]
+      }
+    },
+    "buu": {
+      "id": "buu",
+      "name": "Buu",
+      "dir": "assets/dbz/voices/buu",
+      "files": {
+        "hit": [
+          "hit1.wav",
+          "hit2.wav",
+          "majin-hit.wav",
+          "majin-hit2.wav",
+          "majin-hit3.wav"
+        ],
+        "hurt": [
+          "hurt1.wav",
+          "hurt2.wav",
+          "hurt3.wav",
+          "hurt4.wav",
+          "majin-hurt1.wav",
+          "majin-hurt2.wav",
+          "majin-hurt3.wav",
+          "majin-hurt4.wav"
+        ],
+        "defeat": [
+          "defeat.wav",
+          "majin-defeat.wav",
+          "noooooo-defeat.wav"
+        ],
+        "charge": [
+          "gathering-energy.wav"
+        ],
+        "attack": [
+          "majin-i-hate-you.wav",
+          "noooooo.wav"
+        ],
+        "quote": [
+          "majin-ha-ha.wav",
+          "majin-you.wav",
+          "majin-im-mad.wav",
+          "majin-laughter1.wav",
+          "no-way.wav"
+        ]
+      }
+    },
+    "captain-ginyu-and-force": {
+      "id": "captain-ginyu-and-force",
+      "name": "Captain Ginyu and Force",
+      "dir": "assets/dbz/voices/captain-ginyu-and-force",
+      "files": {
+        "hit": [
+          "hit1.wav",
+          "hit2.wav",
+          "hit3.wav",
+          "hit4.wav"
+        ],
+        "hurt": [
+          "hurt1.wav",
+          "hurt2.wav",
+          "hurt3.wav"
+        ],
+        "defeat": [
+          "cant-be-defeat.wav"
+        ],
+        "charge": [
+          "gethering-energy.wav"
+        ],
+        "attack": [
+          "burter-blasters-fire.wav",
+          "guldo-stop.wav",
+          "jeice-crusher-ball-aim.wav",
+          "jeice-crusher-ball-fire.wav",
+          "recoome-eraser-gun-aim.wav",
+          "recoome-eraser-gun-fire.wav"
+        ],
+        "quote": [
+          "change.wav"
+        ]
+      }
+    },
+    "cell": {
+      "id": "cell",
+      "name": "Cell",
+      "dir": "assets/dbz/voices/cell",
+      "files": {
+        "hit": [
+          "hit1.wav",
+          "hit2.wav",
+          "hit3.wav"
+        ],
+        "hurt": [
+          "hurt1.wav",
+          "hurt2.wav",
+          "hurt3.wav",
+          "hurt4.wav"
+        ],
+        "defeat": [
+          "defeat.wav"
+        ],
+        "charge": [
+          "gathering-energy.wav"
+        ],
+        "attack": [
+          "kamehameha-aim.wav",
+          "kamehameha-fire.wav",
+          "perfect-barrier.wav"
+        ],
+        "quote": []
+      }
+    },
+    "dr-gero": {
+      "id": "dr-gero",
+      "name": "Dr. Gero",
+      "dir": "assets/dbz/voices/dr-gero",
+      "files": {
+        "hit": [
+          "hit1.wav",
+          "hit2.wav",
+          "hit3.wav",
+          "hit4.wav"
+        ],
+        "hurt": [
+          "hurt1.wav",
+          "hurt2.wav",
+          "hurt3.wav",
+          "hurt4.wav"
+        ],
+        "defeat": [
+          "whyyyyyyy-defeat.wav"
+        ],
+        "charge": [
+          "gathering-energy.wav"
+        ],
+        "attack": [],
+        "quote": [
+          "fools.wav",
+          "now.wav"
+        ]
+      }
+    },
+    "frieza": {
+      "id": "frieza",
+      "name": "Frieza",
+      "dir": "assets/dbz/voices/frieza",
+      "files": {
+        "hit": [
+          "hit1.wav",
+          "hit2.wav",
+          "hit3.wav",
+          "hit4.wav"
+        ],
+        "hurt": [
+          "hurt1.wav",
+          "hurt2.wav",
+          "hurt3.wav",
+          "hurt4.wav"
+        ],
+        "defeat": [
+          "defeat.wav"
+        ],
+        "charge": [
+          "gathering-energy.wav"
+        ],
+        "attack": [
+          "fly-away.wav",
+          "your-mistake.wav"
+        ],
+        "quote": []
+      }
+    },
+    "goku": {
+      "id": "goku",
+      "name": "Goku",
+      "dir": "assets/dbz/voices/goku",
+      "files": {
+        "hit": [
+          "hit1.wav",
+          "hit2.wav",
+          "hit3.wav",
+          "hit4.wav"
+        ],
+        "hurt": [
+          "hurt1.wav",
+          "hurt2.wav",
+          "hurt3.wav",
+          "hurt4.wav"
+        ],
+        "defeat": [
+          "defeat.wav"
+        ],
+        "charge": [
+          "gathering-energy.wav"
+        ],
+        "attack": [
+          "kamehameha-aim.wav",
+          "kamehameha-fire.wav"
+        ],
+        "quote": [
+          "did-it.wav"
+        ]
+      }
+    },
+    "gotenks": {
+      "id": "gotenks",
+      "name": "Gotenks",
+      "dir": "assets/dbz/voices/gotenks",
+      "files": {
+        "hit": [
+          "hit1.wav",
+          "hit2.wav",
+          "hit3.wav",
+          "hit4.wav"
+        ],
+        "hurt": [
+          "hurt1.wav",
+          "hurt2.wav",
+          "hurt3.wav",
+          "hurt4.wav"
+        ],
+        "defeat": [
+          "that-hurts-defeat.wav"
+        ],
+        "charge": [
+          "gathering-energy.wav"
+        ],
+        "attack": [
+          "galactic-donut.wav",
+          "super-go-kamakaze-attack.wav"
+        ],
+        "quote": []
+      }
+    },
+    "krillin": {
+      "id": "krillin",
+      "name": "Krillin",
+      "dir": "assets/dbz/voices/krillin",
+      "files": {
+        "hit": [
+          "hit1.wav",
+          "hit2.wav",
+          "hit3.wav",
+          "hit4.wav"
+        ],
+        "hurt": [
+          "hurt1.wav",
+          "hurt2.wav",
+          "hurt3.wav",
+          "hurt4.wav"
+        ],
+        "defeat": [
+          "defeat.wav",
+          "goku-defeat.wav"
+        ],
+        "charge": [
+          "gathering-energy.wav"
+        ],
+        "attack": [
+          "destructo-disk.wav",
+          "get-this.wav"
+        ],
+        "quote": [
+          "result-of-my-training.wav"
+        ]
+      }
+    },
+    "mystic-gohan": {
+      "id": "mystic-gohan",
+      "name": "Mystic Gohan",
+      "dir": "assets/dbz/voices/mystic-gohan",
+      "files": {
+        "hit": [
+          "hit1.wav",
+          "hit2.wav",
+          "hit3.wav",
+          "hit4.wav"
+        ],
+        "hurt": [
+          "hurt1.wav",
+          "hurt2.wav",
+          "hurt3.wav",
+          "hurt4.wav"
+        ],
+        "defeat": [
+          "defeat.wav"
+        ],
+        "charge": [
+          "gathering-energy.wav"
+        ],
+        "attack": [
+          "haaaa.wav",
+          "kamehameha-aim.wav",
+          "kamehameha-fire.wav"
+        ],
+        "quote": []
+      }
+    },
+    "piccolo": {
+      "id": "piccolo",
+      "name": "Piccolo",
+      "dir": "assets/dbz/voices/piccolo",
+      "files": {
+        "hit": [
+          "hit1.wav",
+          "hit2.wav"
+        ],
+        "hurt": [
+          "hurt1.wav",
+          "hurt2.wav",
+          "hurt3.wav",
+          "hurt4.wav"
+        ],
+        "defeat": [
+          "defeat.wav"
+        ],
+        "charge": [
+          "gathering-energy.wav"
+        ],
+        "attack": [
+          "no-place-to-hide.wav",
+          "special-beam-cannon.wav"
+        ],
+        "quote": [
+          "are-you-ready.wav"
+        ]
+      }
+    },
+    "trunks": {
+      "id": "trunks",
+      "name": "Trunks",
+      "dir": "assets/dbz/voices/trunks",
+      "files": {
+        "hit": [
+          "hit1.wav",
+          "hit2.wav"
+        ],
+        "hurt": [
+          "hurt1.wav",
+          "hurt2.wav",
+          "hurt3.wav",
+          "hurt4.wav"
+        ],
+        "defeat": [
+          "defeat.wav"
+        ],
+        "charge": [
+          "gathering-energy.wav"
+        ],
+        "attack": [
+          "get-lost.wav",
+          "take-this.wav"
+        ],
+        "quote": []
+      }
+    },
+    "vegeta": {
+      "id": "vegeta",
+      "name": "Vegeta",
+      "dir": "assets/dbz/voices/vegeta",
+      "files": {
+        "hit": [
+          "hit1.wav",
+          "hit2.wav",
+          "hit3.wav",
+          "hit4.wav"
+        ],
+        "hurt": [
+          "hurt1.wav",
+          "hurt2.wav",
+          "hurt3.wav",
+          "hurt4.wav"
+        ],
+        "defeat": [
+          "darn-it-defeat.wav"
+        ],
+        "charge": [
+          "gathering-energy.wav"
+        ],
+        "attack": [
+          "final-flash.wav",
+          "how-bout-this.wav",
+          "take-this.wav"
+        ],
+        "quote": []
+      }
+    },
+    "young-gohan": {
+      "id": "young-gohan",
+      "name": "Young Gohan",
+      "dir": "assets/dbz/voices/young-gohan",
+      "files": {
+        "hit": [
+          "hit1.wav",
+          "hit2.wav"
+        ],
+        "hurt": [
+          "hurt1.wav",
+          "hurt2.wav",
+          "hurt3.wav"
+        ],
+        "defeat": [
+          "defeat.wav"
+        ],
+        "charge": [
+          "gathering-energy.wav"
+        ],
+        "attack": [
+          "full-power.wav",
+          "kamehameha-aim.wav",
+          "kamehameha-fire.wav"
+        ],
+        "quote": []
+      }
+    }
+  },
+  "fighterVoices": {
+    "kofa-goku": "goku",
+    "mugen-dbz-android-18": "android-18",
+    "mugen-dbz-burter": "captain-ginyu-and-force",
+    "mugen-dbz-cell-perfect": "cell",
+    "mugen-dbz-dr-gero": "dr-gero",
+    "mugen-dbz-frieza": "frieza",
+    "mugen-dbz-ginyu": "captain-ginyu-and-force",
+    "mugen-dbz-gogeta": "goku",
+    "mugen-dbz-gohan": "mystic-gohan",
+    "mugen-dbz-goku": "goku",
+    "mugen-dbz-goku-ss": "goku",
+    "mugen-dbz-krillin": "krillin",
+    "mugen-dbz-piccolo": "piccolo",
+    "mugen-dbz-super-buu": "buu",
+    "mugen-dbz-trunks": "trunks",
+    "mugen-dbz-vegeta": "vegeta",
+    "mugen-svc-balance-ssj4vegeta": "vegeta"
+  },
+  "unmappedVoicePacks": [
+    "gotenks",
+    "young-gohan"
+  ],
+  "counts": {
+    "tracks": 33,
+    "maps": 6,
+    "portraits": 4,
+    "voicePacks": 14,
+    "voiceFiles": 181,
+    "fightersWithVoices": 17
+  }
+}

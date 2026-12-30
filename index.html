@@ -1,0 +1,226 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Sheet Fighter - a MUGEN style arcade fighter</title>
+<link rel="icon" href="data:,">
+<meta name="description" content="A browser arcade fighter built from sprite sheets: SFA3, KOF AllStar KOFA, and M.U.G.E.N archive packs, best of three rounds on the VANISH graveyard stage.">
+<link rel="preload" href="assets/fonts/anton-latin.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="css/game.css">
+</head>
+<body>
+<div class="cabinet">
+  <div class="utility-bar">
+    <div class="audio-bar" aria-label="Music and voice controls">
+      <button class="fs-toggle" id="music-prev" type="button" aria-label="Previous track">Prev</button>
+      <button class="fs-toggle" id="music-toggle" type="button" aria-label="Toggle music">Music: On</button>
+      <button class="fs-toggle" id="music-next" type="button" aria-label="Next track">Next</button>
+      <span class="now-playing" id="music-now" aria-live="polite">Title Theme</span>
+      <button class="fs-toggle" id="voices-toggle" type="button" aria-label="Toggle voice lines">Voices: On</button>
+    </div>
+    <button class="fs-toggle" id="fullscreen-toggle" type="button" aria-label="Enter fullscreen" aria-pressed="false">Fullscreen</button>
+  </div>
+
+  <header class="marquee">
+    <div class="marquee-title">
+      <p class="kicker">M.U.G.E.N rules, browser engine</p>
+      <h1>Sheet<br><span>Fighter</span></h1>
+    </div>
+    <p class="marquee-note" id="marquee-note">Street Fighter Alpha 3, KOF AllStar KOFA sheets, and M.U.G.E.N archive packs. Best of three rounds on the VANISH graveyard stage.</p>
+  </header>
+
+  <main class="cab">
+    <div class="screen" id="screen">
+      <canvas id="playfield" width="640" height="360" role="img" aria-label="Fight stage. Two fighters face each other in the VANISH graveyard at night."></canvas>
+      <div class="crt" aria-hidden="true"></div>
+
+      <div class="hud" id="hud" hidden>
+        <div class="hud-side" data-side="p1">
+          <div class="hud-line">
+            <span class="hud-name" id="name-p1">FIGHTER</span>
+            <span class="pips" id="pips-p1" aria-label="Rounds won"><i></i><i></i></span>
+          </div>
+          <div class="bar"><span class="bar-ghost" id="ghost-p1"></span><span class="bar-fill" id="fill-p1"></span></div>
+          <div class="meter"><span class="meter-fill" id="meter-p1"></span><span class="meter-mark" aria-hidden="true"></span></div>
+          <div class="tag-bench" id="tag-p1" hidden><span class="tag-bench-name"></span><span class="tag-bench-bar"><i></i></span></div>
+        </div>
+        <div class="hud-center">
+          <div class="timer" id="timer" aria-label="Time left">60</div>
+          <div class="mode-badge" id="mode-badge">SOLO</div>
+        </div>
+        <div class="hud-side flip" data-side="p2">
+          <div class="hud-line">
+            <span class="hud-name" id="name-p2">FIGHTER</span>
+            <span class="pips" id="pips-p2" aria-label="Rounds won"><i></i><i></i></span>
+          </div>
+          <div class="bar"><span class="bar-ghost" id="ghost-p2"></span><span class="bar-fill" id="fill-p2"></span></div>
+          <div class="meter"><span class="meter-fill" id="meter-p2"></span><span class="meter-mark" aria-hidden="true"></span></div>
+          <div class="tag-bench" id="tag-p2" hidden><span class="tag-bench-name"></span><span class="tag-bench-bar"><i></i></span></div>
+        </div>
+      </div>
+
+      <div class="training-bar" id="training-bar" hidden aria-label="Training controls">
+        <button class="chip" type="button" data-dummy="idle">Dummy: Idle</button>
+        <button class="chip" type="button" data-dummy="block">Dummy: Block</button>
+        <button class="chip" type="button" data-dummy="cpu">Dummy: CPU</button>
+        <button class="chip" type="button" data-action="hitboxes">Hitboxes: Off</button>
+        <button class="chip" type="button" data-action="reset">Reset</button>
+      </div>
+
+      <section class="panel" id="panel-loading" aria-live="polite">
+        <p class="panel-kicker">Loading sheets</p>
+        <h2>Cutting sprites</h2>
+        <div class="loadbar"><span id="loadbar-fill"></span></div>
+        <p class="panel-note" id="load-note">Reading rows and knocking out flat backgrounds.</p>
+      </section>
+
+      <section class="panel" id="panel-error" hidden aria-labelledby="error-title">
+        <p class="panel-kicker">Load failed</p>
+        <h2 id="error-title">The sheets did not load</h2>
+        <p class="panel-note" id="error-note">Check that assets/raw and assets/frames are in the project.</p>
+        <button class="btn" id="retry-load" type="button">Try again</button>
+      </section>
+
+      <section class="panel panel-title" id="panel-title" hidden aria-labelledby="title-heading">
+        <img class="title-logo" src="assets/kof-tm/story/future-is-now.png" alt="The Future Is Now">
+        <p class="panel-kicker">Cabinet ready</p>
+        <h2 id="title-heading">Pick a corner and call your fighter</h2>
+        <p class="panel-note" id="title-note">SFA3, KOFA, and M.U.G.E.N archive packs. Best of three rounds, 60 seconds each. Quarter-circle forward + attack: special. Double quarter-circle + attack: super.</p>
+        <div class="panel-actions">
+          <button class="btn" id="start-solo" type="button">Solo vs CPU</button>
+          <button class="btn secondary" id="start-twin" type="button">2P</button>
+        </div>
+        <div class="title-modes">
+          <button class="btn secondary" id="start-training" type="button">Training</button>
+          <button class="btn secondary" id="start-tag" type="button">Tag Team</button>
+          <button class="btn secondary" id="start-spectator" type="button">Spectator</button>
+          <button class="btn secondary" id="start-tournament" type="button">Tournament</button>
+          <button class="btn secondary" id="start-ai-tournament" type="button">AI Tournament</button>
+          <button class="btn secondary" id="open-gallery" type="button">Portraits</button>
+        </div>
+        <div class="title-settings">
+          <label class="setting-field" for="stage-select">
+            <span>Map</span>
+            <select id="stage-select"></select>
+          </label>
+          <label class="setting-field" for="track-select">
+            <span>Music</span>
+            <select id="track-select"></select>
+          </label>
+        </div>
+      </section>
+
+      <section class="panel panel-select" id="panel-select" hidden aria-labelledby="select-heading">
+        <p class="panel-kicker" id="select-turn">Player 1</p>
+        <h2 id="select-heading">Pick your fighter</h2>
+        <div class="roster-tools">
+          <label class="sr-only" for="roster-search">Search fighters</label>
+          <input id="roster-search" type="search" placeholder="Search fighters" autocomplete="off" spellcheck="false">
+          <span class="roster-count" id="roster-count"></span>
+        </div>
+        <div class="roster" id="roster"></div>
+        <div class="select-nav">
+          <div class="roster-pager">
+            <button class="btn secondary" id="roster-prev" type="button">Prev</button>
+            <span class="roster-page" id="roster-page"></span>
+            <button class="btn secondary" id="roster-next" type="button">Next</button>
+          </div>
+          <div class="panel-actions">
+            <button class="btn secondary" id="select-back" type="button">Back to cabinet</button>
+          </div>
+        </div>
+      </section>
+
+      <section class="panel panel-pause" id="panel-pause" hidden aria-labelledby="pause-heading">
+        <p class="panel-kicker">Break in the action</p>
+        <h2 id="pause-heading">Paused</h2>
+        <p class="panel-note">↓↘→ + P: special (25 meter). ↓↙← + K: launcher (25). ←↙↓↘→ + P: grab (25). ↓↘→↓↘→ + P / ↓↙←↓↙← + K: super (100). → + HP: overhead. ↓ + HK: sweep. →↓↘ + HP: free launcher.</p>
+        <details class="move-details">
+          <summary>Move list &amp; inputs</summary>
+          <div class="move-list" id="move-list"></div>
+        </details>
+        <div class="panel-actions column">
+          <button class="btn" id="resume" type="button">Resume</button>
+          <button class="btn secondary" id="restart-round" type="button">Restart round</button>
+          <button class="btn secondary" id="to-select" type="button">Character select</button>
+          <button class="btn secondary" id="to-menu" type="button">Main menu</button>
+        </div>
+      </section>
+
+      <section class="panel panel-result" id="panel-result" hidden aria-labelledby="result-heading">
+        <p class="panel-kicker" id="result-kicker">Match over</p>
+        <h2 id="result-heading">Winner</h2>
+        <p class="panel-note" id="result-note">2 - 0</p>
+        <div class="panel-actions">
+          <button class="btn" id="rematch" type="button">Rematch</button>
+          <button class="btn secondary" id="result-select" type="button">Pick again</button>
+        </div>
+      </section>
+
+      <section class="panel panel-bracket" id="panel-bracket" hidden aria-labelledby="bracket-heading">
+        <p class="panel-kicker" id="bracket-kicker">Tournament bracket</p>
+        <h2 id="bracket-heading">Bracket</h2>
+        <p class="panel-note" id="bracket-note"></p>
+        <div class="bracket" id="bracket"></div>
+        <div class="panel-actions">
+          <button class="btn" id="bracket-primary" type="button">Play match</button>
+          <button class="btn secondary" id="bracket-new" type="button">New bracket</button>
+          <button class="btn secondary" id="bracket-menu" type="button">Main menu</button>
+        </div>
+      </section>
+
+      <section class="panel panel-gallery" id="panel-gallery" hidden aria-labelledby="gallery-heading">
+        <p class="panel-kicker">Google Drive portraits</p>
+        <h2 id="gallery-heading">Portrait sheets</h2>
+        <div class="gallery-tabs" id="gallery-tabs" role="tablist" aria-label="Portrait sheets"></div>
+        <div class="gallery-stage" id="gallery-stage">
+          <img id="gallery-image" alt="">
+        </div>
+        <p class="gallery-caption"><strong id="gallery-title"></strong><span id="gallery-credit"></span></p>
+        <div class="panel-actions">
+          <button class="btn secondary" id="gallery-zoom" type="button" aria-pressed="false">Zoom</button>
+          <button class="btn" id="gallery-back" type="button">Back to cabinet</button>
+        </div>
+      </section>
+
+      <p class="sr-only" id="announcer" aria-live="polite"></p>
+    </div>
+  </main>
+
+  <section class="touch" id="touch" aria-label="Touch controls">
+    <div class="touch-pad">
+      <button type="button" class="key" data-code="left" aria-label="Walk left">◀</button>
+      <button type="button" class="key" data-code="right" aria-label="Walk right">▶</button>
+      <button type="button" class="key" data-code="up" aria-label="Jump">▲</button>
+      <button type="button" class="key" data-code="down" aria-label="Down">▼</button>
+      <button type="button" class="key" data-code="tag" aria-label="Tag partner">Tag</button>
+      <button type="button" class="key" data-code="taunt" aria-label="Taunt">Taunt</button>
+    </div>
+    <div class="touch-hits">
+      <button type="button" class="key hit" data-code="lp" aria-label="Light punch">LP</button>
+      <button type="button" class="key hit" data-code="mp" aria-label="Medium punch">MP</button>
+      <button type="button" class="key hit" data-code="hp" aria-label="Hard punch">HP</button>
+      <button type="button" class="key hit" data-code="lk" aria-label="Light kick">LK</button>
+      <button type="button" class="key hit" data-code="mk" aria-label="Medium kick">MK</button>
+      <button type="button" class="key hit" data-code="hk" aria-label="Hard kick">HK</button>
+    </div>
+  </section>
+
+  <footer class="coinop">
+    <div class="control-block">
+      <p class="control-title">Player 1</p>
+      <p class="control-line"><kbd>A</kbd><kbd>D</kbd> move <kbd>W</kbd> jump <kbd>S</kbd> down <kbd>J</kbd> LP <kbd>K</kbd> MP <kbd>L</kbd> HP <kbd>U</kbd> LK <kbd>I</kbd> MK <kbd>O</kbd> HK <kbd>Q</kbd> tag <kbd>T</kbd> taunt</p>
+    </div>
+    <div class="control-block">
+      <p class="control-title">Player 2</p>
+      <p class="control-line"><kbd>←</kbd><kbd>→</kbd> move <kbd>↑</kbd> jump <kbd>↓</kbd> down <kbd>1</kbd> LP <kbd>2</kbd> MP <kbd>3</kbd> HP <kbd>4</kbd> LK <kbd>5</kbd> MK <kbd>6</kbd> HK <kbd>8</kbd> tag <kbd>7</kbd> taunt</p>
+    </div>
+    <p class="credit">Hold back to block. <kbd>Esc</kbd> pauses. <kbd>F</kbd> toggles fullscreen. Moves: <kbd>↓</kbd><kbd>↘</kbd><kbd>→</kbd> + P special (25 meter), <kbd>↓</kbd><kbd>↙</kbd><kbd>←</kbd> + K launcher (25), <kbd>←</kbd><kbd>↙</kbd><kbd>↓</kbd><kbd>↘</kbd><kbd>→</kbd> + P command grab (25), <kbd>→</kbd><kbd>↓</kbd><kbd>↘</kbd> + HP free launcher, <kbd>→</kbd> + HP overhead, <kbd>↓</kbd> + HK sweep, two quarter-circles + P or two reverse quarter-circles + K super (100). On a controller: A light punch, X light kick, B medium punch, Y medium kick, LT hard punch, RT hard kick; d-pad or left stick moves; Select taunts; Start pauses. SFA3 sprites from The Spriters Resource, rows extracted by tools/extract_labeled_rows.py. KOFA packs from the shared Drive folder, converted by tools/import_kofa.py. M.U.G.E.N packs from linked archives (MediaFire put in chars².rar / chars.rar and the Google Drive SvC roster RAR5), stream-extracted and converted by tools/import_mugen.py. UI: <a href="https://wenrexa.itch.io/holoui" target="_blank" rel="noopener">HoloUI by Wenrexa</a> and <a href="https://bdragon1727.itch.io/basic-pixel-health-bar-and-scroll-bar" target="_blank" rel="noopener">pixel bars by BDragon1727</a>. VANISH stage, title/select art, lifebar hues and storyboards from the KOF TM Special Ver Final screenpack, converted by tools/import_kof_tm.py. DBZ Supersonic Warriors 2 OST, English character voice lines ripped by LDEJRuff, map GIFs and arcade portrait sheets come from the shared Google Drive Main assets folder, imported by tools/import_drive_assets.py.</p>
+    <p class="pad-status" id="pad-status">Add a controller and press a button.</p>
+  </footer>
+</div>
+
+<script type="module" src="js/app.js"></script>
+</body>
+</html>
