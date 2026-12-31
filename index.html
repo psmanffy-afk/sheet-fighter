@@ -86,7 +86,7 @@
         <img class="title-logo" src="assets/kof-tm/story/future-is-now.png" alt="The Future Is Now">
         <p class="panel-kicker">Cabinet ready</p>
         <h2 id="title-heading">Pick a corner and call your fighter</h2>
-        <p class="panel-note" id="title-note">SFA3, KOFA, and M.U.G.E.N archive packs. Best of three rounds, 60 seconds each. Quarter-circle forward + attack: special. Double quarter-circle + attack: super.</p>
+        <p class="panel-note" id="title-note">SFA3, KOFA, and M.U.G.E.N archive packs. Best of three rounds, 60 seconds each. Quarter-circle forward + attack: special. Double quarter-circle + attack: super. Pick 1× to 2× game speed on the title screen.</p>
         <div class="panel-actions">
           <button class="btn" id="start-solo" type="button">Solo vs CPU</button>
           <button class="btn secondary" id="start-twin" type="button">2P</button>
@@ -100,6 +100,10 @@
           <button class="btn secondary" id="open-gallery" type="button">Portraits</button>
         </div>
         <div class="title-settings">
+          <label class="setting-field" for="speed-select">
+            <span>Speed</span>
+            <select id="speed-select"></select>
+          </label>
           <label class="setting-field" for="stage-select">
             <span>Map</span>
             <select id="stage-select"></select>

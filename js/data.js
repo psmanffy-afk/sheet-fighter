@@ -270,6 +270,21 @@ function makeKofaFighter(rec) {
     win: { row: 11, fps: 8, loop: true },
     taunt: { row: 12, fps: 10 },
   };
+  // Real source special/super animations extracted by tools/extract_pack_moves.py.
+  // Their rows live in the fighter's meta JSON under `moveRows` and their
+  // pixels in the separate `moveSheet` image (see js/sprites.js).
+  if (rec.moveAnims) {
+    for (const [name, spec] of Object.entries(rec.moveAnims)) {
+      anims[name] = {
+        row: spec.row,
+        from: spec.from ?? 0,
+        to: spec.to,
+        fps: spec.fps ?? 12,
+        loop: false,
+        extra: true,
+      };
+    }
+  }
   const isMugen = rec.collection === 'mugen';
   return {
     id: rec.id,
@@ -280,6 +295,8 @@ function makeKofaFighter(rec) {
     sheet: rec.sheet,
     meta: rec.meta,
     portrait: rec.portrait,
+    moveSheet: rec.moveSheet || null,
+    extraMoves: rec.extraMoves || null,
     lazy: true,
     source: isMugen
       ? { folder: rec.folder, file: rec.source_file, archiveUrl: rec.source && rec.source.url }
@@ -472,6 +489,25 @@ function withFullMoves(fighter) {
     if (move.projectile === null) delete move.projectile;
     if (move.spawnAt === undefined) delete move.spawnAt;
     if (move.hitFrames === null) move.hitFrames = [];
+  }
+
+  // Map the fighter's real source moves onto the special/super slots. The
+  // melee hit window follows the new animation length; projectile moves keep
+  // their sheet projectile row (`special` / `fireball`) and empty melee window.
+  // qcfP stays on the base `special` row so the sheet's special animation is
+  // always in use.
+  if (fighter.extraMoves) {
+    for (const [id, info] of Object.entries(fighter.extraMoves)) {
+      const move = moveSet[id];
+      const spec = info && fighter.anims[info.anim];
+      if (!move || !spec) continue;
+      if (!move.projectile) {
+        const frames = Math.max(1, (spec.to ?? 0) - (spec.from ?? 0) + 1);
+        move.hitFrames = kofaHitFrames(frames);
+      }
+      move.anim = info.anim;
+      if (info.name) move.name = info.name;
+    }
   }
 
   // Every fighter has a held final KO frame and a held final victory frame.

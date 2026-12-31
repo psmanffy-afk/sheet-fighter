@@ -50,6 +50,7 @@ const el = {
   musicNow: document.getElementById('music-now'),
   voicesToggle: document.getElementById('voices-toggle'),
   stageSelect: document.getElementById('stage-select'),
+  speedSelect: document.getElementById('speed-select'),
   trackSelect: document.getElementById('track-select'),
   openGallery: document.getElementById('open-gallery'),
   galleryTabs: document.getElementById('gallery-tabs'),
@@ -81,6 +82,16 @@ const PANELS = {
 };
 
 const BY_ID = new Map(ROSTER.map((fighter) => [fighter.id, fighter]));
+// Game-speed choices. The simulation always steps at a fixed 60 Hz, so every
+// frame-data rule (hit windows, cancels, juggles) stays identical; the setting
+// only decides how many simulation ticks run per second of real time.
+const SPEED_OPTIONS = [
+  { value: 1, label: '1× Classic' },
+  { value: 1.25, label: '1.25× Fast' },
+  { value: 1.5, label: '1.5× Turbo' },
+  { value: 2, label: '2× Lightning' },
+];
+const DEFAULT_SPEED = 1.5;
 const BRACKET_NAMES = ['Quarterfinals', 'Semifinals', 'Final'];
 const ROUND_LABELS = ['Quarterfinal', 'Semifinal', 'Final'];
 
@@ -114,6 +125,7 @@ const state = {
   stageKey: STAGES[0].key,
   galleryIndex: 0,
   galleryZoom: false,
+  speed: DEFAULT_SPEED,
 };
 
 const padStatus = document.getElementById('pad-status');
@@ -163,8 +175,11 @@ const GALLERY_TAB_LABELS = {
   'mshvsf-select': 'MSHvSF Select',
   'mshvsf-versus': 'MSHvSF Versus',
 };
-const voiceSnapshots = new WeakMap();
 let stageLoadToken = 0;
+const hudCache = {
+  fillP1: -1, fillP2: -1, meterP1: -1, meterP2: -1, ghostP1: -1, ghostP2: -1,
+  timer: '', low: null, pips: '', benchMode: null, bench: {},
+};
 
 function updateAudioUi(snapshot) {
   if (el.musicToggle) {
@@ -252,6 +267,20 @@ function openGallery(index = 0) {
 }
 
 function setupDbzControls() {
+  if (el.speedSelect) {
+    for (const option of SPEED_OPTIONS) {
+      const node = document.createElement('option');
+      node.value = String(option.value);
+      node.textContent = option.label;
+      el.speedSelect.append(node);
+    }
+    el.speedSelect.value = String(state.speed);
+    el.speedSelect.addEventListener('change', () => {
+      const value = Number(el.speedSelect.value);
+      state.speed = SPEED_OPTIONS.some((option) => option.value === value) ? value : DEFAULT_SPEED;
+      announce(`Game speed ${el.speedSelect.selectedOptions[0].textContent}`);
+    });
+  }
   if (el.stageSelect) {
     for (const stage of STAGES) {
       const option = document.createElement('option');
@@ -313,28 +342,29 @@ function setupDbzControls() {
 
 function updateCombatVoices(match) {
   if (!match) return;
-  let snap = voiceSnapshots.get(match);
-  if (!snap) {
-    snap = new Map();
-    voiceSnapshots.set(match, snap);
-  }
-  for (const f of match.fighters) {
-    const prev = snap.get(f);
-    const now = { hp: f.hp, state: f.state, attack: f.attack };
-    snap.set(f, now);
-    if (!prev) continue;
+  const fighters = match.fighters;
+  for (const f of fighters) {
+    // Previous tick values live on the fighter itself: no per-frame object or
+    // Map allocation in the hot loop.
+    const prevHp = f.voiceHp;
+    const prevState = f.voiceState;
+    const prevAttack = f.voiceAttack;
+    f.voiceHp = f.hp;
+    f.voiceState = f.state;
+    f.voiceAttack = f.attack;
+    if (prevHp === undefined) continue;
 
-    if (f.attack && f.attack !== prev.attack && f.attack.move) {
+    if (f.attack && f.attack !== prevAttack && f.attack.move) {
       const type = f.attack.move.type;
       if (type === 'super') audio.playVoice(f.char.id, 'super');
       else if (type === 'special') audio.playVoice(f.char.id, 'special');
     }
-    if (f.hp < prev.hp && f.state !== 'block' && f.state !== 'ko') {
+    if (f.hp < prevHp && f.state !== 'block' && f.state !== 'ko') {
       audio.playVoice(f.char.id, 'hurt');
-      const foe = match.fighters.find((other) => other !== f);
+      const foe = fighters[0] === f ? fighters[1] : fighters[0];
       if (foe) audio.playVoice(foe.char.id, 'hit');
     }
-    if (f.state === 'ko' && prev.state !== 'ko') audio.playVoice(f.char.id, 'defeat');
+    if (f.state === 'ko' && prevState !== 'ko') audio.playVoice(f.char.id, 'defeat');
   }
 }
 
@@ -356,7 +386,7 @@ async function loadAll() {
     const mugenPart = MUGEN_COUNT
       ? ` plus ${MUGEN_COUNT} M.U.G.E.N archive pack${MUGEN_COUNT === 1 ? '' : 's'}`
       : '';
-    el.titleNote.textContent = `${ROSTER.length.toLocaleString()} fighters. ${SFA_COUNT} SFA3 plus ${KOFA_COUNT.toLocaleString()} KOFA packs${mugenPart}. ${MODE_TEXT} Quarter-circle forward + P: special. Launchers, grabs, cancels and juggles use directional inputs.`;
+    el.titleNote.textContent = `${ROSTER.length.toLocaleString()} fighters. ${SFA_COUNT} SFA3 plus ${KOFA_COUNT.toLocaleString()} KOFA packs${mugenPart}. ${MODE_TEXT} Quarter-circle forward + P: special. Double quarter-circle + attack: super. Pick 1× to 2× game speed on the title screen.`;
   }
   try {
     await Promise.all([
@@ -557,7 +587,7 @@ function randomDistinctFighters(count, exclude = []) {
 function chooseFighter(id) {
   if (state.screen !== 'select') return;
   const now = performance.now();
-  if (now - state.lastPick < 220) return;
+  if (now - state.lastPick < 100) return;
   state.lastPick = now;
   const cfg = pickConfig(state.mode);
   if (state.picks.length >= cfg.total) return;
@@ -573,7 +603,7 @@ function chooseFighter(id) {
       if (state.screen !== 'select' || state.picks !== picksRef || picksRef.length !== 1) return;
       picksRef.push(choice.id);
       finishSelection();
-    }, 560);
+    }, 320);
     return;
   }
   if (state.mode === 'tag' && state.picks.length === 2) {
@@ -587,7 +617,7 @@ function chooseFighter(id) {
         p2: cpu,
       };
       beginMatch({ teams, mode: 'tag' });
-    }, 560);
+    }, 320);
     return;
   }
   if (state.picks.length >= cfg.total) finishSelection();
@@ -611,12 +641,14 @@ async function ensureFighterSprites(fighter) {
 }
 
 async function ensureSpritesFor(chars) {
-  for (const fighter of chars) {
-    if (!state.sprites[fighter.id]) {
-      announce(`Loading ${fighter.name}`);
-      await ensureFighterSprites(fighter);
-    }
-  }
+  const missing = chars.filter((fighter) => !state.sprites[fighter.id]);
+  if (!missing.length) return;
+  announce(`Loading ${missing.map((fighter) => fighter.name).join(' and ')}`);
+  // Load both fighters at the same time; js/sprites.js de-duplicates a mirror
+  // match through its pending map.
+  await Promise.all(missing.map(async (fighter) => {
+    if (!state.sprites[fighter.id]) state.sprites[fighter.id] = await loadFighterSprites(fighter);
+  }));
 }
 
 function setMatchHudNames(roster = null) {
@@ -695,10 +727,10 @@ function handleMatchEnd(result) {
     state.resultTimer = window.setTimeout(() => {
       if (!state.match || state.match.result !== result) return;
       onPlayerTournamentResult(result);
-    }, 1400);
+    }, 800);
     return;
   }
-  state.resultTimer = window.setTimeout(() => showResultPanel(result), 1500);
+  state.resultTimer = window.setTimeout(() => showResultPanel(result), 900);
 }
 
 function rematch() {
@@ -783,6 +815,10 @@ function renderMoveList() {
   extra.textContent = state.match.mode === 'tag'
     ? 'Tag partner: Q (P1) / 8 (P2) or the Tag touch button. Taunt: T / 7.'
     : 'Hold back to block. Taunt: T (P1) / 7 (P2). Cancels: normals chain on hit; specials cancel into supers on hit; launchers chain into juggles on hit.';
+  if (fighter.extraMoves) {
+    const count = Object.keys(fighter.extraMoves).length;
+    extra.textContent += ` ${count} signature move${count === 1 ? '' : 's'} use real animations from this fighter's source pack.`;
+  }
   el.moveList.append(extra);
 }
 
@@ -1164,6 +1200,8 @@ function handlePadMenu(edge, stick = { x: 0, y: 0 }) {
 function pollPads() {
   const pads = listPads();
   state.pads = pads;
+  // The status line is cached (no DOM write unless the pad list changes), so
+  // pads can be polled every frame without dropping short taps between polls.
   updatePadStatus(pads);
   const primary = pads[0];
   if (!primary) {
@@ -1279,6 +1317,14 @@ function modeLabel(match) {
   }
 }
 
+function setBarWidth(node, key, pct) {
+  if (!node) return;
+  const value = Math.round(pct * 10) / 10;
+  if (hudCache[key] === value) return;
+  hudCache[key] = value;
+  node.style.width = `${value}%`;
+}
+
 function updateTagBench(match) {
   const sides = ['p1', 'p2'];
   const els = [el.tagP1, el.tagP2];
@@ -1287,57 +1333,81 @@ function updateTagBench(match) {
     if (!bench) return;
     const team = match.teams[side];
     if (!team || team.length < 2) {
-      bench.hidden = true;
+      if (hudCache.bench[side] !== 'hidden') {
+        hudCache.bench[side] = 'hidden';
+        bench.hidden = true;
+      }
       return;
     }
     const active = match.fighters[index];
     const partner = team.find((fighter) => fighter !== active) || team[0];
-    bench.hidden = false;
-    const nameEl = bench.querySelector('.tag-bench-name');
-    const fill = bench.querySelector('.tag-bench-bar i');
     const pct = Math.max(0, Math.round((partner.hp / partner.maxHp) * 100));
-    if (nameEl) nameEl.textContent = `TAG ${partner.char.name} · ${partner.hp > 0 ? `${pct}%` : 'KO'}`;
-    if (fill) fill.style.width = `${pct}%`;
+    const key = `${bench.hidden ? 'h' : 's'}|${partner.char.name}|${pct}|${partner.hp > 0 ? 1 : 0}`;
+    if (hudCache.bench[side] === key) return;
+    hudCache.bench[side] = key;
+    bench.hidden = false;
+    if (!bench._nameEl) bench._nameEl = bench.querySelector('.tag-bench-name');
+    if (!bench._fillEl) bench._fillEl = bench.querySelector('.tag-bench-bar i');
+    if (bench._nameEl) bench._nameEl.textContent = `TAG ${partner.char.name} · ${partner.hp > 0 ? `${pct}%` : 'KO'}`;
+    if (bench._fillEl) bench._fillEl.style.width = `${pct}%`;
   });
 }
 
 function updateHud(match) {
   const [a, b] = match.fighters;
-  // Tag switches swap the active fighter, so refresh names every frame.
+  // Tag switches swap the active fighter, so refresh names when they change.
   if (el.nameP1.textContent !== a.char.name) el.nameP1.textContent = a.char.name;
   if (el.nameP2.textContent !== b.char.name) el.nameP2.textContent = b.char.name;
 
+  // DOM writes are cached: the old loop rewrote every bar width each frame,
+  // which forces style recalculation 60+ times a second for no visual change.
   const hpA = (a.hp / RULES.maxHealth) * 100;
   const hpB = (b.hp / RULES.maxHealth) * 100;
-  el.fillP1.style.width = `${hpA}%`;
-  el.fillP2.style.width = `${hpB}%`;
-  el.meterP1.style.width = `${a.meter}%`;
-  el.meterP2.style.width = `${b.meter}%`;
+  setBarWidth(el.fillP1, 'fillP1', hpA);
+  setBarWidth(el.fillP2, 'fillP2', hpB);
+  setBarWidth(el.meterP1, 'meterP1', a.meter);
+  setBarWidth(el.meterP2, 'meterP2', b.meter);
 
-  state.ghost.p1 += (hpA - state.ghost.p1) * 0.06;
-  state.ghost.p2 += (hpB - state.ghost.p2) * 0.06;
-  el.ghostP1.style.width = `${Math.max(hpA, state.ghost.p1)}%`;
-  el.ghostP2.style.width = `${Math.max(hpB, state.ghost.p2)}%`;
+  if (Math.abs(hpA - state.ghost.p1) > 0.05) state.ghost.p1 += (hpA - state.ghost.p1) * 0.12;
+  else state.ghost.p1 = hpA;
+  if (Math.abs(hpB - state.ghost.p2) > 0.05) state.ghost.p2 += (hpB - state.ghost.p2) * 0.12;
+  else state.ghost.p2 = hpB;
+  setBarWidth(el.ghostP1, 'ghostP1', Math.max(hpA, state.ghost.p1));
+  setBarWidth(el.ghostP2, 'ghostP2', Math.max(hpB, state.ghost.p2));
 
   const seconds = match.timeLeft();
-  if (match.mode === 'training') {
-    el.timer.textContent = '∞';
-    el.timer.classList.remove('low');
-  } else {
-    el.timer.textContent = String(seconds).padStart(2, '0');
-    el.timer.classList.toggle('low', seconds <= 10);
+  const timerText = match.mode === 'training' ? '∞' : String(seconds).padStart(2, '0');
+  if (hudCache.timer !== timerText) {
+    hudCache.timer = timerText;
+    el.timer.textContent = timerText;
+  }
+  const low = match.mode !== 'training' && seconds <= 10;
+  if (hudCache.low !== low) {
+    hudCache.low = low;
+    el.timer.classList.toggle('low', low);
   }
   if (el.modeBadge) {
     const label = modeLabel(match);
     if (el.modeBadge.textContent !== label) el.modeBadge.textContent = label;
   }
-  updateTagBench(match);
+  if (match.mode === 'tag') {
+    hudCache.benchMode = 'tag';
+    updateTagBench(match);
+  } else if (hudCache.benchMode !== 'none') {
+    hudCache.benchMode = 'none';
+    if (el.tagP1) el.tagP1.hidden = true;
+    if (el.tagP2) el.tagP2.hidden = true;
+    hudCache.bench = {};
+  }
 
-  const pips = [el.pipsP1, el.pipsP2];
-  const wins = [match.wins.p1, match.wins.p2];
-  pips.forEach((group, i) => {
-    [...group.children].forEach((pip, j) => pip.classList.toggle('on', j < wins[i]));
-  });
+  const pipKey = `${match.wins.p1}|${match.wins.p2}`;
+  if (hudCache.pips !== pipKey) {
+    hudCache.pips = pipKey;
+    [el.pipsP1, el.pipsP2].forEach((group, i) => {
+      const wins = i === 0 ? match.wins.p1 : match.wins.p2;
+      [...group.children].forEach((pip, j) => pip.classList.toggle('on', j < wins));
+    });
+  }
 
   if (match.phase !== state.lastPhase) {
     if (match.phase === 'ko') announce('Knock out.');
@@ -1630,20 +1700,25 @@ function frame(now) {
   last = now;
   pollPads();
 
-  if (state.match) {
+  const match = state.match;
+  if (match) {
     if (!state.paused && state.screen === 'fight') {
-      acc += dt;
+      // Fixed 60 Hz simulation ticks, scaled by the chosen game speed. Extra
+      // ticks per rendered frame make the whole fight faster without touching
+      // any frame-data rule (hit windows, cancels, juggles stay identical).
+      acc += dt * state.speed;
       let steps = 0;
-      while (acc >= 1 / 60 && steps < 5) {
+      while (acc >= 1 / 60 && steps < 8) {
         simulate();
         acc -= 1 / 60;
         steps += 1;
       }
-      updateCombatVoices(state.match);
+      if (acc >= 1 / 60) acc = 0;
+      updateCombatVoices(match);
+      updateHud(match);
     }
     ctx.clearRect(0, 0, VIEW_W, VIEW_H);
-    state.match.draw(ctx);
-    updateHud(state.match);
+    match.draw(ctx);
   }
 
   requestAnimationFrame(frame);

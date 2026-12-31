@@ -28,6 +28,48 @@ function overlap(a, b) {
   return a.x < b.x + b.w && a.x + a.w > b.x && a.y < b.y + b.h && a.y + a.h > b.y;
 }
 
+// Cached soft glow sprite and combo-text gradients. Creating a radial gradient
+// every frame, or using ctx.shadowBlur / ctx.filter, costs a lot on software
+// canvases; both effects are rendered once and reused.
+const glowCache = new Map();
+function glowSprite(rgb) {
+  let sprite = glowCache.get(rgb);
+  if (sprite) return sprite;
+  const size = 128;
+  sprite = document.createElement('canvas');
+  sprite.width = size;
+  sprite.height = size;
+  const g = sprite.getContext('2d');
+  const grad = g.createRadialGradient(size / 2, size / 2, 2, size / 2, size / 2, size / 2);
+  grad.addColorStop(0, `rgba(${rgb}, 0.9)`);
+  grad.addColorStop(0.45, `rgba(${rgb}, 0.38)`);
+  grad.addColorStop(1, `rgba(${rgb}, 0)`);
+  g.fillStyle = grad;
+  g.fillRect(0, 0, size, size);
+  glowCache.set(rgb, sprite);
+  return sprite;
+}
+function drawGlow(ctx, cx, cy, w, h, rgb) {
+  ctx.drawImage(glowSprite(rgb), cx - w / 2, cy - h / 2, w, h);
+}
+const comboFillCache = new Map();
+function comboTextFill(ctx, hitFont) {
+  let cache = comboFillCache.get(ctx);
+  if (!cache) {
+    cache = new Map();
+    comboFillCache.set(ctx, cache);
+  }
+  let grad = cache.get(hitFont);
+  if (!grad) {
+    grad = ctx.createLinearGradient(0, -hitFont * 0.8, 0, 4);
+    grad.addColorStop(0, '#fffdf2');
+    grad.addColorStop(0.52, '#ffe08a');
+    grad.addColorStop(1, '#ff8a1f');
+    cache.set(hitFont, grad);
+  }
+  return grad;
+}
+
 export class Fighter {
   constructor(char, sprites, x, facing, side, slot = 0) {
     this.char = char;
@@ -292,14 +334,18 @@ export class Match {
   }
 
   shakeOffset() {
+    const out = this._shake || (this._shake = { x: 0, y: 0 });
     const s = this.shakeState;
-    if (!s) return { x: 0, y: 0 };
+    if (!s) {
+      out.x = 0;
+      out.y = 0;
+      return out;
+    }
     const k = Math.max(0, 1 - s.t / s.dur);
     const p = this.step * 0.82 * s.freq + s.phase;
-    return {
-      x: Math.round(Math.sin(p * 1.9) * s.amp * k),
-      y: Math.round(Math.cos(p * 2.7) * s.amp * 0.62 * k),
-    };
+    out.x = Math.round(Math.sin(p * 1.9) * s.amp * k);
+    out.y = Math.round(Math.cos(p * 2.7) * s.amp * 0.62 * k);
+    return out;
   }
 
   // ---------- input & command resolution ----------
@@ -307,7 +353,7 @@ export class Match {
   recordInputs(inputs, prevInputs) {
     for (const f of this.fighters) {
       if (!f || f.state === 'ko') continue;
-      const foe = this.fighters.find((other) => other.side !== f.side);
+      const foe = this.fighters[0] === f ? this.fighters[1] : this.fighters[0];
       if (foe && f.grounded && ['idle', 'walk', 'back', 'taunt', 'crouch'].includes(f.state) && Math.abs(foe.x - f.x) > 2) {
         f.facing = sign(foe.x - f.x);
       }
@@ -1006,6 +1052,7 @@ export class Match {
       hitstop: spec.hitstop ?? 6,
       meterOnHit: spec.meterOnHit ?? 0,
       anim,
+      canvas: anim.canvas || f.sprites.canvas,
       drawScale,
       facing: f.facing,
       art: f.char.artFacing || 1,
@@ -1259,14 +1306,18 @@ export class Match {
   updateCamera() {
     const [a, b] = this.fighters;
     const target = clamp((a.x + b.x) / 2 - VIEW_W / 2, 0, STAGE_W - VIEW_W);
-    this.cameraX += (target - this.cameraX) * 0.12;
+    this.cameraX += (target - this.cameraX) * 0.16;
   }
 
   updateSparks() {
-    this.sparks = this.sparks.filter((s) => {
-      s.t += 1;
-      return s.t < s.life;
-    });
+    const sparks = this.sparks;
+    let write = 0;
+    for (let read = 0; read < sparks.length; read += 1) {
+      const spark = sparks[read];
+      spark.t += 1;
+      if (spark.t < spark.life) sparks[write++] = spark;
+    }
+    sparks.length = write;
   }
 
   timeLeft() {
@@ -1292,11 +1343,19 @@ export class Match {
     const feetY = groundY + f.y;
     const tweak = f.anim.tweak;
     const art = f.char.artFacing || 1;
-    if (f.invuln > 0) ctx.globalAlpha = 0.7 + 0.3 * Math.sin(this.step * 0.9);
-    if (f.flash > 0) ctx.filter = 'brightness(2.4) saturate(0.25)';
-    drawFrame(ctx, f.sprites.canvas, frame, sx + f.facing * tweak.dx, feetY + tweak.dy, scale, f.facing * art);
-    ctx.filter = 'none';
-    ctx.globalAlpha = 1;
+    const sheet = f.anim.canvas || f.sprites.canvas;
+    const px = sx + f.facing * tweak.dx;
+    const py = feetY + tweak.dy;
+    const baseAlpha = f.invuln > 0 ? 0.7 + 0.3 * Math.sin(this.step * 0.9) : 1;
+    drawFrame(ctx, sheet, frame, px, py, scale, f.facing * art, baseAlpha);
+    if (f.flash > 0) {
+      // Hit flash: one additive re-draw at low alpha instead of ctx.filter,
+      // which runs a slow full-sprite filter pass on software canvases.
+      ctx.save();
+      ctx.globalCompositeOperation = 'lighter';
+      drawFrame(ctx, sheet, frame, px, py, scale, f.facing * art, Math.min(0.8, 0.2 * f.flash));
+      ctx.restore();
+    }
 
     if (f.animName === 'block') {
       ctx.save();
@@ -1313,12 +1372,8 @@ export class Match {
 
     if (f.state === 'win') {
       ctx.save();
-      ctx.globalAlpha = 0.5 + 0.3 * Math.sin(this.step * 0.12);
-      const glow = ctx.createRadialGradient(sx, feetY - f.char.bodyHeight * 0.6, 8, sx, feetY - f.char.bodyHeight * 0.6, 92);
-      glow.addColorStop(0, 'rgba(255, 196, 80, 0.34)');
-      glow.addColorStop(1, 'rgba(255, 196, 80, 0)');
-      ctx.fillStyle = glow;
-      ctx.fillRect(sx - 100, feetY - f.char.bodyHeight - 90, 200, f.char.bodyHeight + 100);
+      ctx.globalAlpha = 0.55 + 0.3 * Math.sin(this.step * 0.12);
+      drawGlow(ctx, sx, feetY - f.char.bodyHeight * 0.6, 230, 230, '255, 196, 80');
       ctx.restore();
     }
 
@@ -1364,10 +1419,8 @@ export class Match {
     };
 
     ctx.save();
-    ctx.shadowColor = 'rgba(255, 112, 20, 0.85)';
-    ctx.shadowBlur = 12 + size * 0.35;
+    drawGlow(ctx, sx, baseY - size * 0.72, width * 2.3, size * 2.7, '255, 112, 20');
     flameLayer(width * 1.08, size * 1.92, t, 'rgba(255, 92, 18, 0.94)');
-    ctx.shadowBlur = 0;
     flameLayer(width * 0.78, size * 1.52, t + 1.3, 'rgba(255, 169, 32, 0.96)');
     flameLayer(width * 0.46, size * 1.06, t + 2.6, 'rgba(255, 246, 198, 0.96)');
 
@@ -1385,26 +1438,23 @@ export class Match {
     }
     ctx.globalAlpha = 1;
 
-    ctx.textAlign = 'center';
     const hitFont = Math.round(Math.min(46, 24 + n * 1.7) * (f.comboPop > 0 ? 1 + f.comboPop * 0.018 : 1));
     const textY = baseY - size * 0.86;
+    ctx.translate(sx, textY);
+    ctx.textAlign = 'center';
     ctx.font = `400 ${hitFont}px Anton, Impact, sans-serif`;
     ctx.lineWidth = Math.max(4, hitFont * 0.16);
     ctx.strokeStyle = 'rgba(14, 7, 3, 0.95)';
-    ctx.strokeText(String(n), sx, textY);
-    const grad = ctx.createLinearGradient(0, textY - hitFont * 0.8, 0, textY + 4);
-    grad.addColorStop(0, '#fffdf2');
-    grad.addColorStop(0.52, '#ffe08a');
-    grad.addColorStop(1, '#ff8a1f');
-    ctx.fillStyle = grad;
-    ctx.fillText(String(n), sx, textY);
+    ctx.strokeText(String(n), 0, 0);
+    ctx.fillStyle = comboTextFill(ctx, hitFont);
+    ctx.fillText(String(n), 0, 0);
     ctx.font = '400 13px Anton, Impact, sans-serif';
     ctx.lineWidth = 3;
     ctx.strokeStyle = 'rgba(14, 7, 3, 0.95)';
     const label = n === 1 ? 'HIT' : 'HITS';
-    ctx.strokeText(label, sx, textY + 13);
+    ctx.strokeText(label, 0, 13);
     ctx.fillStyle = '#ffe9b0';
-    ctx.fillText(label, sx, textY + 13);
+    ctx.fillText(label, 0, 13);
     ctx.restore();
   }
 
@@ -1417,15 +1467,9 @@ export class Match {
     const drawW = frame.w * p.drawScale;
     const drawH = frame.h * p.drawScale;
     ctx.save();
-    // Soft glow and short trail behind the projectile art.
-    const glow = ctx.createRadialGradient(sx, sy, 2, sx, sy, Math.max(drawW, drawH) * 0.8);
-    glow.addColorStop(0, p.type === 'super' ? 'rgba(255, 236, 170, 0.85)' : 'rgba(255, 176, 72, 0.62)');
-    glow.addColorStop(0.45, p.type === 'super' ? 'rgba(255, 132, 40, 0.45)' : 'rgba(255, 108, 32, 0.28)');
-    glow.addColorStop(1, 'rgba(255, 100, 20, 0)');
-    ctx.fillStyle = glow;
-    ctx.beginPath();
-    ctx.ellipse(sx, sy, Math.max(drawW, drawH) * 0.85, Math.max(drawW, drawH) * 0.62, 0, 0, Math.PI * 2);
-    ctx.fill();
+    // Cached soft glow and short trail behind the projectile art.
+    const glowSpan = Math.max(drawW, drawH);
+    drawGlow(ctx, sx, sy, glowSpan * 1.9, glowSpan * 1.4, p.type === 'super' ? '255, 214, 130' : '255, 150, 60');
     for (let i = 1; i <= 3; i += 1) {
       const tailX = sx - Math.sign(p.vx) * i * 12;
       ctx.globalAlpha = 0.2 - i * 0.045;
@@ -1439,7 +1483,7 @@ export class Match {
     ctx.scale(p.facing, 1);
     ctx.imageSmoothingEnabled = p.drawScale < 1;
     ctx.drawImage(
-      p.owner.sprites.canvas,
+      p.canvas || p.owner.sprites.canvas,
       frame.x, frame.y, frame.w, frame.h,
       -drawW / 2, -drawH / 2, drawW, drawH,
     );
@@ -1568,8 +1612,14 @@ export class Match {
     this.stage.draw(ctx, cameraX);
     ctx.save();
     ctx.translate(0, off.y);
-    const order = [...this.fighters].sort((a, b) => a.y - b.y);
-    for (const f of order) this.drawFighter(ctx, f, cameraX);
+    const [first, second] = this.fighters;
+    if (first.y <= second.y) {
+      this.drawFighter(ctx, first, cameraX);
+      this.drawFighter(ctx, second, cameraX);
+    } else {
+      this.drawFighter(ctx, second, cameraX);
+      this.drawFighter(ctx, first, cameraX);
+    }
     for (const p of this.projectiles) this.drawProjectile(ctx, p, cameraX);
     this.drawSparks(ctx, cameraX);
     if (this.training && this.training.hitboxes) this.drawHitboxes(ctx, cameraX);

@@ -75,7 +75,7 @@ function loadPoseMeta(file) {
 function frameCount(char, name, meta = loadPoseMeta(char.meta)) {
   const spec = char.anims[name] || {};
   if (Array.isArray(spec.holds)) return spec.holds.length;
-  const rowDef = meta?.rows?.[spec.row];
+  const rowDef = spec.extra ? meta?.moveRows?.[spec.row] : meta?.rows?.[spec.row];
   if (rowDef && Array.isArray(rowDef.frames) && rowDef.frames.length) {
     const from = spec.from ?? 0;
     const to = Math.min(spec.to ?? rowDef.frames.length - 1, rowDef.frames.length - 1);
@@ -271,6 +271,140 @@ if (JSON.stringify([...projectileIds].sort()) !== JSON.stringify(expectedProject
   fail(`projectile fighters ${JSON.stringify(projectileIds.sort())} != ${JSON.stringify(expectedProjectileIds)}`);
 }
 if (projectileFighters !== 8) fail(`projectile fighter count ${projectileFighters} != 8`);
+
+// 1b. Real source move layer: every extraMoves entry must use a special or
+// super slot, an extra anim declared in the roster (moveAnims), a moveRows
+// row in the fighter's meta, and an existing move sheet PNG whose pixels
+// contain every row frame. Extra anims must all be bound to a move.
+const REAL_SLOTS = new Set(['qcbK', 'hcfP', 'rising', 'superP', 'superK']);
+const pngSizeCache = new Map();
+function pngSize(file) {
+  if (!pngSizeCache.has(file)) {
+    let size = null;
+    try {
+      const buf = fs.readFileSync(path.join(PROJECT_ROOT, file));
+      if (buf.length >= 24 && buf.toString('latin1', 1, 4) === 'PNG') {
+        size = { width: buf.readUInt32BE(16), height: buf.readUInt32BE(20) };
+      }
+    } catch {
+      size = null;
+    }
+    pngSizeCache.set(file, size);
+  }
+  return pngSizeCache.get(file);
+}
+// Safety policy for real move names (mirrors tools/extract_pack_moves.py
+// clean_name): display-safe characters, length and display width, no command
+// notation, no wrong-codec (mojibake) artifacts. A generic fallback name must
+// match its slot exactly; any other name must not look generic.
+const NAME_FALLBACK = { sp1: 'Special Move', sp2: 'Special Move 2', sp3: 'Special Move 3', sup1: 'Super Move', sup2: 'Super Move 2' };
+const NAME_ALLOWED_RE = /^[\p{L}\p{N}\p{M} '&+!.\-・]+$/u;
+const NAME_SANDWICH_RE = /[A-Za-z][\u3041-\u30fa\u3400-\u9fff][A-Za-z]/;
+const NAME_LATIN_BEFORE_CJK_RE = /(?<![A-Za-z])([A-Za-z]{2,})(?=[\u3041-\u30fa\u3400-\u9fff])/g;
+const NAME_ACCENT_RUN_RE = /[\u00c0-\u00ff]{3,}/;
+const NAME_NOTATION_RES = [
+  /^s(?:up|p)?\d+$/i,
+  /^[a-z]{1,3}\d+$/i,
+  /^\d*(?:qcf|qcb|dp|hcf|hcb|charge|236|214|623|41236|63214|2626|2424|360|720)+[a-z0-9]*$/i,
+  /^[A-Za-z](?:・[A-Za-z])+$/,
+];
+function namePolicyProblem(name, animSlot) {
+  if (typeof name !== 'string' || !name) return 'name is empty';
+  if (name === NAME_FALLBACK[animSlot]) return null;
+  if (/^(Special|Super) Move/.test(name)) return `generic name does not match fallback ${JSON.stringify(NAME_FALLBACK[animSlot])}`;
+  const chars = [...name];
+  if (chars.length < 2 || chars.length > 26) return `name length ${chars.length} out of range`;
+  let width = 0;
+  for (const ch of chars) width += /[\u1100-\u115f\u2e80-\ua4cf\uac00-\ud7a3\uf900-\ufaff\ufe30-\ufe4f\uff00-\uff60\uffe0-\uffe6]/.test(ch) ? 2 : 1;
+  if (width > 30) return `name display width ${width} > 30`;
+  if (/[\ufffd\x00-\x1f\x7f-\x9f]/.test(name)) return 'name has control or replacement characters';
+  if (!NAME_ALLOWED_RE.test(name)) return 'name has characters outside the allowed set';
+  if (!/^\p{L}/u.test(name)) return 'name does not start with a letter';
+  const low = name.toLowerCase();
+  const compact = low.replace(/ /g, '');
+  const alnum = low.replace(/[^a-z0-9]/g, '');
+  if (NAME_NOTATION_RES.some((rx) => rx.test(compact) || rx.test(alnum))) return 'name looks like command notation';
+  if (NAME_SANDWICH_RE.test(name)) return 'name has a Latin letter glued to CJK (wrong-codec artifact)';
+  if (NAME_ACCENT_RUN_RE.test(name)) return 'name has an accented-letter run (wrong-codec artifact)';
+  if (/^[\u00c0-\u00ff]+$/.test(name)) return 'name is only Latin-1 accent letters (wrong-codec artifact)';
+  for (const match of name.matchAll(NAME_LATIN_BEFORE_CJK_RE)) {
+    const run = match[1];
+    if (!/^[A-Z]+$/.test(run) && !['max', 'ex', 'lv', 'ver'].includes(run.toLowerCase())) {
+      return `Latin run ${JSON.stringify(run)} glued to CJK (wrong-codec artifact)`;
+    }
+  }
+  return null;
+}
+let realMoveFighters = 0;
+let realMoveMoves = 0;
+let realMoveNamed = 0;
+for (const char of ROSTER) {
+  const extra = char.extraMoves;
+  const extraAnims = Object.entries(char.anims).filter(([, spec]) => spec.extra).map(([name]) => name);
+  if (!extra && !extraAnims.length && !char.moveSheet) continue;
+  if (!extra) {
+    fail(`${char.id}: move layer fields without extraMoves`);
+    continue;
+  }
+  const meta = loadPoseMeta(char.meta);
+  const rows = Array.isArray(meta.moveRows) ? meta.moveRows : [];
+  if (!rows.length) fail(`${char.id}: extraMoves without meta.moveRows`);
+  const sheetSize = char.moveSheet ? pngSize(char.moveSheet) : null;
+  if (!sheetSize || !(sheetSize.width > 0) || !(sheetSize.height > 0)) {
+    fail(`${char.id}: move sheet ${char.moveSheet} is missing or not a PNG`);
+  }
+  const entries = Object.entries(extra);
+  if (!entries.length) fail(`${char.id}: empty extraMoves`);
+  realMoveFighters += 1;
+  for (const [slot, info] of entries) {
+    realMoveMoves += 1;
+    if (!REAL_SLOTS.has(slot)) fail(`${char.id}: extraMoves slot ${slot} is not a special or super slot`);
+    const move = char.moves[slot];
+    if (!move) {
+      fail(`${char.id}.${slot}: extraMoves slot has no move`);
+      continue;
+    }
+    if (move.anim !== info.anim) fail(`${char.id}.${slot}: move anim ${move.anim} != extraMoves anim ${info.anim}`);
+    if (move.name !== info.name) fail(`${char.id}.${slot}: move name ${move.name} != ${info.name}`);
+    const nameProblem = namePolicyProblem(info.name, info.anim);
+    if (nameProblem) fail(`${char.id}.${slot}: ${nameProblem} (${JSON.stringify(info.name)})`);
+    else if (info.name !== NAME_FALLBACK[info.anim]) realMoveNamed += 1;
+    const spec = char.anims[info.anim];
+    if (!spec || !spec.extra) {
+      fail(`${char.id}.${slot}: extra anim ${info.anim} is missing or not marked extra`);
+      continue;
+    }
+    if (!char.moveSheet || !info.anim || !char.anims[info.anim]) fail(`${char.id}.${slot}: move layer link is incomplete`);
+    if (!move.projectile) {
+      const max = frameCount(char, move.anim) - 1;
+      const [hf, ht] = move.hitFrames || [];
+      if (!(hf >= 0 && ht >= hf && ht <= max)) fail(`${char.id}.${slot}: hitFrames ${hf}-${ht} outside ${move.anim} (0-${max})`);
+    }
+  }
+  for (const animName of extraAnims) {
+    const spec = char.anims[animName];
+    if (!entries.some(([, info]) => info.anim === animName)) fail(`${char.id}: extra anim ${animName} is not bound to any move`);
+    const row = rows[spec.row];
+    if (!row || !Array.isArray(row.frames) || !row.frames.length) {
+      fail(`${char.id}: moveRows[${spec.row}] missing for ${animName}`);
+      continue;
+    }
+    const from = spec.from ?? 0;
+    const to = Math.min(spec.to ?? row.frames.length - 1, row.frames.length - 1);
+    if (from < 0 || to < from || to >= row.frames.length) {
+      fail(`${char.id}: ${animName} range ${from}-${to} outside moveRows[${spec.row}] (${row.frames.length} frames)`);
+    }
+    if (sheetSize) {
+      for (const f of row.frames) {
+        if (!(f.w > 0) || !(f.h > 0) || f.x < 0 || f.y < 0 || f.x + f.w > sheetSize.width || f.y + f.h > sheetSize.height) {
+          fail(`${char.id}: moveRows[${spec.row}] frame outside ${char.moveSheet} (${sheetSize.width}x${sheetSize.height})`);
+          break;
+        }
+      }
+    }
+  }
+}
+console.log(`Real moves: ${realMoveFighters} fighters with source moves, ${realMoveMoves} moves bound to extra atlases, ${realMoveNamed} with source names`);
 console.log(`Metadata: ${ROSTER.length} fighters, ${totalMoves} moves, ${projectileFighters} sheet-projectile fighters (${totalProjectileMoves} projectile moves)`);
 
 // ---------- 2. every move of every fighter through the real engine ----------
@@ -1779,7 +1913,9 @@ for (let m = 0; m < 6; m += 1) {
   const aiA = createAI();
   const aiB = createAI();
   let prev = { p1: {}, p2: {} };
-  for (let tick = 0; tick < 60 * 210 && match.phase !== 'matchEnd'; tick += 1) {
+  // The engine replays a drawn round until one side has two wins or round 5
+  // ends in a draw, so five full time-out rounds must fit in the budget.
+  for (let tick = 0; tick < 60 * 360 && match.phase !== 'matchEnd'; tick += 1) {
     let p1 = {};
     let p2 = {};
     if (match.phase === 'fight') {

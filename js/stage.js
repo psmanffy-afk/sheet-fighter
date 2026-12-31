@@ -155,6 +155,7 @@ async function createMapStage(def) {
   const drawHeight = VIEW_H;
   const drawWidth = Math.round(img.naturalWidth * (drawHeight / img.naturalHeight));
   const travel = Math.max(0, drawWidth - VIEW_W);
+  let shade = null;
 
   return {
     key: def.key,
@@ -168,12 +169,15 @@ async function createMapStage(def) {
       ctx.fillRect(0, 0, VIEW_W, VIEW_H);
       ctx.drawImage(img, x, 0, drawWidth, drawHeight);
 
-      // Keep the HUD and the fighters readable over bright skies.
-      const shade = ctx.createLinearGradient(0, 0, 0, VIEW_H);
-      shade.addColorStop(0, 'rgba(4, 8, 16, 0.34)');
-      shade.addColorStop(0.22, 'rgba(4, 8, 16, 0)');
-      shade.addColorStop(0.76, 'rgba(4, 8, 16, 0)');
-      shade.addColorStop(1, 'rgba(4, 8, 16, 0.26)');
+      // Keep the HUD and the fighters readable over bright skies. The gradient
+      // is built once per stage instead of once per frame.
+      if (!shade) {
+        shade = ctx.createLinearGradient(0, 0, 0, VIEW_H);
+        shade.addColorStop(0, 'rgba(4, 8, 16, 0.34)');
+        shade.addColorStop(0.22, 'rgba(4, 8, 16, 0)');
+        shade.addColorStop(0.76, 'rgba(4, 8, 16, 0)');
+        shade.addColorStop(1, 'rgba(4, 8, 16, 0.26)');
+      }
       ctx.save();
       ctx.fillStyle = shade;
       ctx.fillRect(0, 0, VIEW_W, VIEW_H);

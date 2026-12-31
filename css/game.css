@@ -18,7 +18,7 @@
   --amber-hot: #ffc95c;
   --blood: #e0483c;
   --ice: #8cd6ff;
-  --display: 'Anton', 'Arial Narrow', Impact, sans-serif;
+  --display: 'Anton', 'Arial Narrow', Impact, 'Hiragino Kaku Gothic ProN', 'Yu Gothic', 'Meiryo', 'Noto Sans CJK JP', 'Noto Sans JP', 'Malgun Gothic', 'Microsoft YaHei', sans-serif;
 }
 
 * { box-sizing: border-box; }
@@ -2344,10 +2344,64 @@ html:fullscreen .audio-bar {
     padding: 2px 7px;
   }
   .title-settings {
-    gap: 4px 8px;
+    display: grid;
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+    gap: 4px 6px;
+    width: 100%;
+    max-width: 100%;
     margin-top: 0;
   }
   .setting-field {
+    min-width: 0;
+    gap: 3px;
     letter-spacing: 0.08em;
+  }
+  .setting-field select {
+    flex: 1 1 auto;
+    width: 0;
+    min-width: 0;
+    max-width: none;
+    padding: 2px 2px;
+  }
+}
+
+/* Short phone screens: keep the title panel on one screen (note hidden). */
+@media (max-height: 700px) {
+  .panel-title {
+    gap: 3px;
+    padding: 5px 8px;
+  }
+  .panel-title .panel-note {
+    display: none;
+  }
+  .title-logo {
+    height: 15px;
+  }
+  .title-modes .btn {
+    min-height: 22px;
+    padding: 1px 6px;
+  }
+  .panel-title .panel-actions .btn {
+    min-height: 24px;
+    padding: 2px 9px;
+  }
+  .setting-field select {
+    min-height: 20px;
+  }
+}
+
+/* Very short screens (small phones held sideways or 320x568): drop the logo. */
+@media (max-height: 590px) {
+  .title-logo {
+    display: none;
+  }
+  .panel-title h2 {
+    font-size: 14px;
+    line-height: 1.1;
+  }
+  .title-modes .btn,
+  .panel-title .panel-actions .btn {
+    min-height: 20px;
+    padding: 1px 5px;
   }
 }
