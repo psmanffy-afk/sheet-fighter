@@ -304,6 +304,7 @@ function makeKofaFighter(rec) {
     portrait: rec.portrait,
     moveSheet: rec.moveSheet || null,
     extraMoves: rec.extraMoves || null,
+    extraMoveList: rec.extraMoveList || null,
     lazy: true,
     source: isMugen
       ? { folder: rec.folder, file: rec.source_file, archiveUrl: rec.source && rec.source.url }
@@ -389,6 +390,50 @@ function makeSuper(special) {
     };
   }
   return move;
+}
+
+// Remove melee-only fields that an extra or projectile move must not inherit
+// from the base special it was copied from.
+function stripMeleeFlags(move) {
+  delete move.projectile;
+  delete move.spawnAt;
+  delete move.box;
+  delete move.grab;
+  delete move.unblockable;
+  delete move.low;
+  delete move.overhead;
+  delete move.knockdown;
+  delete move.launch;
+  delete move.launchVy;
+  delete move.shake;
+}
+
+function applySuperLaunch(move) {
+  if (move.type !== 'super') return;
+  move.launch = true;
+  move.launchVy = -7.2;
+  move.shake = 11;
+}
+
+// A source extra move whose art is only a projectile/effect (no character
+// body) plays the base cast pose and fires its mapped row as a projectile.
+function applyProjectileRow(move, info, castAnim) {
+  stripMeleeFlags(move);
+  const isSuper = move.type === 'super';
+  applySuperLaunch(move);
+  move.projectile = {
+    anim: info.anim,
+    speed: isSuper ? 7.4 : 5.6,
+    damage: move.damage,
+    hitstun: move.hitstun ?? (isSuper ? 40 : 24),
+    blockstun: move.blockstun ?? (isSuper ? 20 : 16),
+    hitstop: move.hitstop ?? (isSuper ? 12 : 7),
+    meterOnHit: 0,
+    scale: 1.0,
+  };
+  move.spawnAt = 0;
+  move.anim = castAnim;
+  move.hitFrames = [];
 }
 
 // Build the full move set from the sheet rows. Every attack row (lp, hp, kick,
@@ -508,12 +553,54 @@ function withFullMoves(fighter) {
       const move = moveSet[id];
       const spec = info && fighter.anims[info.anim];
       if (!move || !spec) continue;
-      if (!move.projectile) {
-        const frames = Math.max(1, (spec.to ?? 0) - (spec.from ?? 0) + 1);
-        move.hitFrames = kofaHitFrames(frames);
+      if (info.projectile) {
+        applyProjectileRow(move, info, castAnim);
+      } else {
+        if (!move.projectile) {
+          const frames = Math.max(1, (spec.to ?? 0) - (spec.from ?? 0) + 1);
+          move.hitFrames = kofaHitFrames(frames);
+        }
+        move.anim = info.anim;
       }
-      move.anim = info.anim;
       if (info.name) move.name = info.name;
+    }
+  }
+
+  // Every other unique source move becomes its own game move with a free
+  // input. Their order in moveOrder puts longer motions before shorter ones
+  // and all extras before the plain normals, so each input reaches its move.
+  const extraOrder = [];
+  if (Array.isArray(fighter.extraMoveList)) {
+    for (const info of fighter.extraMoveList) {
+      const spec = info && fighter.anims[info.anim];
+      if (!info || !info.id || !spec || moveSet[info.id]) continue;
+      const isSuper = info.type === 'super';
+      const frames = Math.max(1, (spec.to ?? 0) - (spec.from ?? 0) + 1);
+      const move = {
+        ...special,
+        id: info.id,
+        anim: info.anim,
+        name: info.name || (isSuper ? 'Super Move' : 'Special Move'),
+        type: isSuper ? 'super' : 'special',
+        chainRank: isSuper ? 4 : 3,
+        input: info.input,
+        cmd: { ...info.cmd },
+        cost: isSuper ? superCost : specialCost,
+        damage: isSuper ? 228 : 108,
+        hitFrames: kofaHitFrames(frames),
+        hitstun: isSuper ? 40 : 24,
+        blockstun: isSuper ? 20 : 16,
+        hitstop: isSuper ? 12 : 7,
+        meter: 0,
+      };
+      stripMeleeFlags(move);
+      move.box = isSuper
+        ? { cx: 80, cy: -102, w: 124, h: 114 }
+        : { cx: 74, cy: -102, w: 112, h: 104 };
+      applySuperLaunch(move);
+      if (info.projectile) applyProjectileRow(move, info, castAnim);
+      moveSet[info.id] = move;
+      extraOrder.push(info);
     }
   }
 
@@ -534,12 +621,23 @@ function withFullMoves(fighter) {
     }
   }
 
+  const baseOrder = MOVE_PRIORITY.filter((id) => moveSet[id]);
+  const extraIds = extraOrder
+    .slice()
+    .sort((a, b) => (a.priority ?? 99) - (b.priority ?? 99)
+      || (parseInt(String(a.id).slice(2), 10) || 0) - (parseInt(String(b.id).slice(2), 10) || 0))
+    .map((info) => info.id);
+  const insertAt = baseOrder.indexOf('overhead');
+  const moveOrder = insertAt < 0
+    ? [...baseOrder, ...extraIds]
+    : [...baseOrder.slice(0, insertAt), ...extraIds, ...baseOrder.slice(insertAt)];
+
   return {
     ...fighter,
     anims: addExtraPoses(anims),
     ...(poseFix && poseFix.note ? { poseNote: poseFix.note } : {}),
     moves: moveSet,
-    moveOrder: MOVE_PRIORITY.filter((id) => moveSet[id]),
+    moveOrder,
   };
 }
 

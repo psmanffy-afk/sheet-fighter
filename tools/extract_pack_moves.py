@@ -24,6 +24,7 @@ run does not download them again.
 """
 import argparse
 import concurrent.futures
+import hashlib
 import io
 import json
 import posixpath
@@ -78,11 +79,20 @@ NOTATION_RES = (
     re.compile(r'(?i)^\d*(?:qcf|qcb|dp|hcf|hcb|charge|236|214|623|41236|63214|2626|2424|360|720)+[a-z0-9]*$'),
     re.compile(r'^[A-Za-z](?:・[A-Za-z])+$'),
 )
+# Command/motion notation that sometimes appears as a [State -1] label. Only
+# reject strings that really look like notation: a motion keyword or number
+# prefix, repeated direction tokens with separators, or a direction token plus
+# digits. Ordinary words that happen to start with d/f/b/u (Double Reppuken,
+# Buster, Fury Shingo) are real move names and must be kept.
 MOTION_NAME_RE = re.compile(
-    r'(?i)^(qcf|qcb|dp|hcf|hcb|charge|236|214|623|41236|412|63214|22|d|f|b|u|db|df|ub|uf)'
-    r'[a-z0-9_]*$'
+    r'(?i)^(?:'
+    r'(?:qcf|qcb|dp|hcf|hcb|charge)(?:x?\d)?[a-z0-9]*'
+    r'|\d*(?:236|214|623|41236|412|63214|22|2626|2424|360|720)+[a-z0-9]*'
+    r'|(?:[udbf]{1,2}[\s,+>/\-]*){2,}[abcxyz0-9]*'
+    r'|[udbf]{1,2}\d+[a-z]*'
+    r')$'
 )
-GENERIC_NAMES = {'ex', 'super', 'special', 'move', 'attack', 'combo', 'state', 'skill', 'cmd', 'command', 'x', 'y', 'z', 'a', 'b', 'c'}
+GENERIC_NAMES = {'ex', 'super', 'special', 'move', 'attack', 'combo', 'state', 'skill', 'cmd', 'command', 'changestate', 'selfstate', 'varset', 'x', 'y', 'z', 'a', 'b', 'c'}
 JUNK_PREFIXES = ('tmp', 'temp', 'test', 'dummy', 'unnamed', 'noname', 'special', 'super', 'sample')
 DIR_DIGITS = {'d': '2', 'df': '3', 'f': '6', 'uf': '9', 'u': '8', 'ub': '7', 'b': '4', 'db': '1'}
 # Motion class -> browser move slot whose input matches the source command.
@@ -122,7 +132,114 @@ NAME_OVERRIDES = {
         'qcbK': 'Big Hakurei Amulet',
         'rising': 'Ying Yang Ball Air',
     },
+    'kofa-shizumaru': {
+        'ex7': 'Umbrella Shield',
+    },
 }
+# (fighter id, AIR action) pairs whose source art is only a projectile/effect
+# with no character body in any frame. The row stays mapped, but the browser
+# game plays a cast pose and fires the row as a projectile instead of hiding
+# the fighter. Filled from the visual defect audit (see tools/audit_move_visual.py).
+EFFECT_ONLY_ACTIONS = {
+    ('kofa-kloss', 32000),          # ex12: yellow/green burst, no Kloss body
+    ('kofa-nakozuki', 8116),        # ex2: cyan/yellow spirit beast, no body
+    ('kofa-shizumaru', 1601),       # ex7: umbrella shield disc, no body
+    ('mugen-lb-okina', 1075),       # sp2: water splash, no Okina body
+    ('mugen-kof-athena-2', 1010),   # sp2: fireball orb, no Athena body
+    ('mugen-kof-athena-2', 2000),   # sup1: slash burst effect, no body
+    ('mugen-kof-athena-2', 1015),   # ex2: pink/blue burst effect, no body
+    ('mugen-kof-athena-2', 3020),   # ex14: Psychoball orb, no body
+    ('kofa-another-iori', 2550),    # ex7: blue/white flame column, no Iori body
+    ('kofa-curly-brace', 3000),     # sup2: white/yellow starburst, no body
+    ('kofa-sandy', 1105),           # ex19: orange fireball orb, no Sandy body
+    ('kofa-yagami-ad', 1750),       # ex12: purple lightning/flame only, no body
+    ('kofa-yagami-ad', 1650),       # ex14: purple lightning wisps only, no body
+    ('mugen-mvc-marrow', 1010),     # sp1: bone projectile, no Marrow body
+    ('mugen-mvc-sonson', 1210),     # sp1: flying-creature projectile, no Sonson body
+    ('mugen-kof-iori-2', 2550),     # ex7: blue/white flame column, no Iori body
+    ('mugen-svc-another-iori-kofa', 2550),  # ex7: flame column, no Iori body
+    ('mugen-svc-akuma', 1302),      # ex8: red storm only, no Akuma body
+}
+
+# Rows that are not fighter moves at all (UI banners and the like).
+DROP_ACTIONS = {
+    ('mugen-mvc-blanka', 8000),     # sup1: "DAN + BLANKA ATTACK!" banner, no body
+}
+
+# Free browser inputs for extra source moves. Base slots already take
+# 236+P, 214+K, 623+HP, 41236+P, 236236+P, 214214+K, 6+HP, 2+HK and the six
+# plain buttons, so the pool avoids those combinations. Families are ordered
+# so a longer motion is checked before a motion that can match its suffix.
+ARROWS = {'1': '↙', '2': '↓', '3': '↘', '4': '←', '6': '→', '7': '↖', '8': '↑', '9': '↗'}
+EXTRA_FAMILY_MOTION = {
+    'super236': '236236', 'super214': '214214', 'hcb': '63214', 'hcf': '41236',
+    'dp': '623', 'qcb': '214', 'qcf': '236',
+}
+EXTRA_FAMILY_BUTTONS = {
+    'super236': ['LK', 'MK', 'HK'],
+    'super214': ['LP', 'MP', 'HP'],
+    'hcb': ['LP', 'MP', 'HP'],
+    'hcf': ['LK', 'MK', 'HK'],
+    'dp': ['LP', 'MP', 'LK', 'MK', 'HK'],
+    'qcb': ['LP', 'MP', 'HP'],
+    'qcf': ['LK', 'MK', 'HK'],
+}
+ALL_BUTTONS = ['LP', 'MP', 'HP', 'LK', 'MK', 'HK']
+EXTRA_DIRECTION_BUTTONS = {
+    '6': ['LP', 'MP', 'LK', 'MK', 'HK'],
+    '2': ['LP', 'MP', 'LK', 'MK'],
+}
+# Diagonals come before the cardinal directions they also satisfy: the game
+# accepts a down-forward press for "6" and a down-left/down-forward press for
+# "2", so exact diagonal moves (3, 1, 7, 9) must be checked first.
+EXTRA_DIRECTIONS = ['3', '1', '7', '9', '6', '2', '4', '8']
+
+
+def input_label(motion, direction, button):
+    seq = motion or direction or ''
+    arrows = ' '.join(ARROWS[digit] for digit in seq if digit in ARROWS)
+    return f'{arrows} + {button}' if arrows else button
+
+
+def extra_command_pool():
+    pool = []
+    priority = 0
+    for family, buttons in EXTRA_FAMILY_BUTTONS.items():
+        motion = EXTRA_FAMILY_MOTION[family]
+        for button in buttons:
+            pool.append({
+                'family': family, 'priority': priority, 'motion': motion, 'direction': None,
+                'button': button, 'input': input_label(motion, None, button),
+            })
+        priority += 1
+    for direction in EXTRA_DIRECTIONS:
+        for button in EXTRA_DIRECTION_BUTTONS.get(direction, ALL_BUTTONS):
+            pool.append({
+                'family': 'direction', 'priority': priority, 'motion': None, 'direction': direction,
+                'button': button, 'input': input_label(None, direction, button),
+            })
+        priority += 1
+    return pool
+
+
+def assign_extra_commands(extras):
+    """Give every extra source move one unique, reachable browser command."""
+    pool = extra_command_pool()
+    assigned = {}
+    for index, (cand, _frames) in enumerate(extras):
+        family = motion_family(cand['cmd_text'], cand['super'])
+        for choice in pool:
+            if choice['family'] == family:
+                assigned[index] = choice
+                pool.remove(choice)
+                break
+    for index in range(len(extras)):
+        if index in assigned:
+            continue
+        if not pool:
+            raise RuntimeError('extra command pool exhausted')
+        assigned[index] = pool.pop(0)
+    return assigned
 
 
 _CJK_GLUE_RE = re.compile(r'[A-Za-z][\u3041-\u30ff\u3400-\u9fff]|[\u3041-\u30ff\u3400-\u9fff][A-Za-z]')
@@ -238,45 +355,101 @@ def split_sections(text):
         yield mark.group(1).strip(), text[mark.end():end]
 
 
-def parse_command_string(raw):
-    """Return (direction tokens, button tokens, numeric motion tokens)."""
+# Motion notation used by some packs (QCF_x, DP_y, ...) mapped to numpad
+# digits so motion commands in that style are read like comma-separated ones.
+MOTION_ALIASES = {
+    'qcf': '236', 'qcb': '214', 'dp': '623', 'hcf': '41236', 'hcb': '63214',
+    'qcf2': '236236', 'qcb2': '214214', 'qcfx2': '236236', 'qcbx2': '214214',
+    'rdp': '2424', 'ddp': '2626', '360': '360', '720': '720',
+}
+NUMPAD_MOTIONS = ('236236', '214214', '41236', '63214', '2626', '2424', '236', '214', '623', '360', '720')
+
+
+def command_tokens(raw):
+    """Split a M.U.G.E.N command into lower-case tokens.
+
+    Commands use comma/plus/arrow separators (D, DF, F, x) or short motion
+    notation (QCF_x); both are split into direction and button tokens. A
+    trailing run of button tokens is the button part, so `D, DF, F, b` keeps
+    `b` as button B instead of reading it as the back direction.
+    """
     compact = raw.strip().lower().replace(' ', '')
     if not compact:
+        return []
+    tokens = []
+    for chunk in re.split(r'[,+>]', compact):
+        for piece in chunk.split('_'):
+            piece = piece.strip('~$<>/()')
+            if piece:
+                tokens.append(piece)
+    return tokens
+
+
+UNAMBIGUOUS_BUTTONS = {'a', 'c', 'x', 'y', 'z', '1', '2', '3', '4', '5', '6'}
+
+
+def split_dir_buttons(tokens):
+    """Return (direction tokens, trailing button tokens).
+
+    `b` is both the back direction and button B. It is a button only when it
+    ends the command (`D, DF, F, b`) or sits in a trailing button run (`a+b`).
+    When another button follows it (`D, B, D, B, a`) it is a direction.
+    """
+    cut = len(tokens)
+    while cut > 0 and tokens[cut - 1] in UNAMBIGUOUS_BUTTONS:
+        cut -= 1
+    if cut == len(tokens) and cut > 0 and tokens[cut - 1] == 'b':
+        cut -= 1
+        while cut > 0 and tokens[cut - 1] in BUTTONS:
+            cut -= 1
+    return tokens[:cut], tokens[cut:]
+
+
+def parse_command_string(raw):
+    """Return (direction tokens, button tokens, numeric motion tokens)."""
+    tokens = command_tokens(raw)
+    if not tokens:
         return 0, 0, 0
-    dirs = buttons = nums = 0
-    for token in re.split(r'[,+>]', compact):
-        token = token.strip('~$<>/()')
-        if not token:
-            continue
-        if re.fullmatch(r'\d+', token):
-            nums += 1
-        elif token in BUTTONS:
-            buttons += 1
-        elif re.fullmatch(r'[udbf]{1,3}', token):
+    dir_tokens, button_tokens = split_dir_buttons(tokens)
+    dirs = nums = 0
+    for token in dir_tokens:
+        if token in MOTION_ALIASES:
+            dirs += 3
+        elif token in DIR_DIGITS or re.fullmatch(r'[udbf]{1,3}', token):
             dirs += 1
-    return dirs, buttons, nums
+        elif token in NUMPAD_MOTIONS:
+            nums += 1
+        elif re.fullmatch(r'\d+', token):
+            nums += 1
+    return dirs, len(button_tokens), nums
 
 
 def is_motion_command(raw):
     dirs, buttons, nums = parse_command_string(raw)
     if buttons < 1:
         return False
-    return dirs + 3 * nums >= 3 or ('$' in raw and dirs >= 2)
+    # Quarter-circles are often written with only two directions (D, F, x or
+    # B, D, DB, x), so two direction tokens plus a button are a motion too.
+    return dirs + 3 * nums >= 3 or dirs >= 2
 
 
 def direction_string(raw):
     """Direction order of a command as numpad digits (e.g. 'D, DF, F' -> '236')."""
-    compact = raw.strip().lower().replace(' ', '')
+    tokens = command_tokens(raw)
+    dir_tokens, _buttons = split_dir_buttons(tokens)
     digits = []
-    for token in re.split(r'[,+>]', compact):
-        token = token.strip('~$<>/()')
+    for token in dir_tokens:
         if token in DIR_DIGITS:
             digits.append(DIR_DIGITS[token])
+        elif token in MOTION_ALIASES:
+            digits.append(MOTION_ALIASES[token])
+        elif token in NUMPAD_MOTIONS:
+            digits.append(token)
     return ''.join(digits)
 
 
-def motion_class(cmd_text, is_super):
-    """Classify a command's motion so the move lands on the matching input."""
+def motion_family(cmd_text, is_super):
+    """Classify the source motion into a browser command family."""
     seq = direction_string(cmd_text)
     if is_super:
         if seq in ('236236', '2626', '23236'):
@@ -288,11 +461,20 @@ def motion_class(cmd_text, is_super):
         return 'dp'
     if seq in ('214', '24'):
         return 'qcb'
-    if seq in ('41236', '63214'):
+    if seq == '41236':
         return 'hcf'
+    if seq in ('63214', '641236'):
+        return 'hcb'
     if seq in ('236', '26'):
         return 'qcf'
     return None
+
+
+def motion_class(cmd_text, is_super):
+    """Classify a command's motion so the move lands on the matching input."""
+    family = motion_family(cmd_text, is_super)
+    # The slot table has one half-circle slot; both half-circles map to hcfP.
+    return 'hcf' if family == 'hcb' else family
 
 
 def parse_statedefs(text):
@@ -345,34 +527,112 @@ def resolve_anim(state, states, depth=0, seen=None):
     return None
 
 
-def parse_moveset(cmd_texts, state_texts):
-    """Return ordered candidate moves declared by the pack's own CMD/CNS."""
+def _var_assignments(body):
+    """Return (var number, numeric value) pairs assigned in a Varset block."""
+    out = []
+    for match in re.finditer(r'(?im)^[ \t]*var\((\d+)\)[ \t]*=[ \t]*(-?\d+)[ \t]*(?:;.*)?$', body):
+        out.append((int(match.group(1)), int(match.group(2))))
+    return out
+
+
+def _var_conditions(body):
+    """Return (var number, low, high) trigger ranges in a ChangeState block."""
+    out = []
+    for match in re.finditer(r'(?im)^[ \t]*trigger\w*[ \t]*=[ \t]*var\((\d+)\)[ \t]*=[ \t]*(\[[^\]]+\]|-?\d+)', body):
+        number = int(match.group(1))
+        token = match.group(2).strip()
+        if token.startswith('['):
+            bounds = [int(x) for x in re.findall(r'-?\d+', token)]
+            if len(bounds) >= 2:
+                out.append((number, min(bounds[0], bounds[1]), max(bounds[0], bounds[1])))
+        else:
+            out.append((number, int(token), int(token)))
+    return out
+
+
+def parse_moveset(cmd_texts, state_texts, acts=None):
+    """Return ordered candidate moves declared by the pack's own CMD/CNS.
+
+    Command-triggered ChangeState / SelfState blocks are read from every CMD
+    section whose header starts with "state" (not "statedef"), because many
+    packs label them `[State SP]`, `[State HP]`, `[State 1000]` or similar.
+    State files additionally contribute `[State -1]` command blocks. Varset
+    routing (command -> var(n) = value -> ChangeState value = var(n)) is
+    followed in both files. A target whose Statedef has no usable anim falls
+    back to the AIR action with the same number as the target state.
+    """
     commands = {}
     raw_states = []
-    for text in cmd_texts:
+    var_sets = {}      # (var number, value) -> command names assigned by Varset
+    var_targets = []   # (var number, low, high) for ChangeState value = var(n)
+
+    def process_text(text, any_state_header):
         for header, body in split_sections(text):
-            low = header.lower()
+            low = header.lower().strip()
             if low == 'command':
-                name = re.search(r'(?im)^[ \t]*name[ \t]*=[ \t]*"([^"]*)"', body)
-                cmd = re.search(r'(?im)^[ \t]*command[ \t]*=[ \t]*(.+)$', body)
-                if name and cmd:
-                    commands.setdefault(name.group(1).strip().lower(), []).append(cmd.group(1).strip())
-            elif re.match(r'state\s+-1\b', low):
-                kind = re.search(r'(?im)^[ \t]*type[ \t]*=[ \t]*(\w+)', body)
-                value = re.search(r'(?im)^[ \t]*value[ \t]*=[ \t]*(\d+)', body)
-                if not kind or kind.group(1).lower() != 'changestate' or not value:
-                    continue
+                if any_state_header:
+                    name = re.search(r'(?im)^[ \t]*name[ \t]*=[ \t]*"([^"]*)"', body)
+                    cmd = re.search(r'(?im)^[ \t]*command[ \t]*=[ \t]*(.+)$', body)
+                    if name and cmd:
+                        commands.setdefault(name.group(1).strip().lower(), []).append(cmd.group(1).strip())
+                continue
+            if not re.match(r'state\b', low) or re.match(r'statedef\b', low):
+                continue
+            if not any_state_header and not re.match(r'state\s*-\s*1\b', low):
+                continue
+            kind = re.search(r'(?im)^[ \t]*type[ \t]*=[ \t]*(\w+)', body)
+            if not kind:
+                continue
+            kind_name = kind.group(1).lower()
+            # Packs route many commands through Varset blocks: a command sets
+            # var(50) = 1500, then a ChangeState with value = var(50) and
+            # trigger var(50) = 1500 changes to state 1500. Follow that chain.
+            if kind_name == 'varset':
                 used = [c.strip().lower() for c in re.findall(r'(?i)command\s*=\s*"([^"]+)"', body)]
-                if not used:
-                    continue
-                power = re.search(r'(?i)power\s*>=?\s*(\d+)', body)
-                label = header.split(',', 1)[1].strip() if ',' in header else ''
-                raw_states.append({
-                    'target': int(value.group(1)),
-                    'cmds': used,
-                    'power': int(power.group(1)) if power else None,
-                    'label': label,
-                })
+                if used:
+                    for var_number, value in _var_assignments(body):
+                        var_sets.setdefault((var_number, value), []).extend(used)
+                continue
+            if kind_name not in ('changestate', 'selfstate'):
+                continue
+            label = header.split(',', 1)[1].strip() if ',' in header else ''
+            if label.lower() in ('changestate', 'selfstate', 'varset', 'change', '0', '-1'):
+                label = ''
+            var_value = re.search(r'(?im)^[ \t]*value[ \t]*=[ \t]*var\((\d+)\)[ \t]*(?:;.*)?$', body)
+            if var_value:
+                var_number = int(var_value.group(1))
+                for number, low_bound, high_bound in _var_conditions(body):
+                    if number == var_number:
+                        var_targets.append((var_number, low_bound, high_bound))
+                continue
+            value = re.search(r'(?im)^[ \t]*value[ \t]*=[ \t]*(\d+)', body)
+            if not value:
+                continue
+            used = [c.strip().lower() for c in re.findall(r'(?i)command\s*=\s*"([^"]+)"', body)]
+            if not used:
+                continue
+            power = re.search(r'(?i)power\s*>=?\s*(\d+)', body)
+            raw_states.append({
+                'target': int(value.group(1)),
+                'cmds': used,
+                'power': int(power.group(1)) if power else None,
+                'label': label,
+            })
+
+    for text in cmd_texts:
+        process_text(text, True)
+    for text in state_texts:
+        process_text(text, False)
+    for var_number, low_bound, high_bound in var_targets:
+        for (set_var, target), cmd_names in var_sets.items():
+            if set_var != var_number or not (low_bound <= target <= high_bound):
+                continue
+            raw_states.append({
+                'target': target,
+                'cmds': cmd_names,
+                'power': None,
+                'label': cmd_names[0] if cmd_names else '',
+            })
     states = {}
     for text in state_texts:
         for key, value in parse_statedefs(text).items():
@@ -400,12 +660,14 @@ def parse_moveset(cmd_texts, state_texts):
                 break
         if not motion:
             continue
-        info = states.get(target)
-        if not info:
-            continue
         anim = resolve_anim(target, states)
         if not anim or anim <= 0:
-            continue
+            # Runtime ChangeAnim or no Statedef source: use the AIR action with
+            # the same number as the target state when the pack has one.
+            if acts is None or target in acts:
+                anim = target
+            else:
+                continue
         is_super = (item['power'] is not None and item['power'] >= 1000) or (2000 <= target < 5000)
         seen_targets.add(target)
         out.append({
@@ -488,12 +750,25 @@ def clean_name(label, command, fallback):
     return fallback
 
 
-def extract_frames(acts, sff, anim_id, idle_h):
-    """Decode usable frames for one AIR action, cropping only when needed."""
+def extract_frames(acts, sff, anim_id, idle_h, factor=1.0):
+    """Decode usable frames for one AIR action, cropping only when needed.
+
+    `factor` matches the uniform downscale used for scaled M.U.G.E.N packs so
+    move rows draw at the same sprite size as the 13 pose rows.
+    """
     for macro in (False, True):
         frames = im.refine_frames(acts, sff, anim_id, MAX_MOVE_FRAMES, macro=macro)
-        if len(frames) < 2:
+        # A one-frame strike (or single-frame summon) is still a real move.
+        if not frames:
             continue
+        if factor != 1.0:
+            for frame in frames:
+                image = frame['img']
+                nw = max(1, int(round(image.width * factor)))
+                nh = max(1, int(round(image.height * factor)))
+                frame['img'] = image.resize((nw, nh), Image.Resampling.LANCZOS)
+                frame['ox'] = int(round(frame.get('ox', 0) * factor))
+                frame['oy'] = int(round(frame.get('oy', 0) * factor))
         dims = [max(f['img'].width, f['img'].height) for f in frames]
         if max(dims) > MAX_MOVE_SIDE:
             continue
@@ -607,39 +882,60 @@ def process_one(job):
     meta = json.loads(meta_path.read_text(encoding='utf-8'))
     if meta.get('moveScan') and not force:
         return {'id': slug, 'status': 'skipped', 'moves': len(meta.get('moveRows', []))}
-    if collection == 'mugen' and entry.get('scaled'):
-        return {'id': slug, 'status': 'skipped-scaled', 'moves': 0}
     try:
         _, acts, sff, cmd_texts, state_texts = read_pack(collection, entry)
-        candidates = parse_moveset(cmd_texts, state_texts)
+        candidates = parse_moveset(cmd_texts, state_texts, acts)
     except Exception as exc:
         return {'id': slug, 'status': 'fail', 'moves': 0, 'error': f'{type(exc).__name__}: {exc}'}
 
     idle_h = int(meta['rows'][0]['frames'][0]['h'])
+    scale_factor = 1.0
+    if entry.get('scaled'):
+        raw_idle = im.refine_frames(acts, sff, entry.get('actions', {}).get('idle'), 4, macro=True)
+        if raw_idle:
+            heights = sorted(f['img'].height for f in raw_idle)
+            raw_h = heights[len(heights) // 2]
+            if raw_h > 0 and idle_h > 0:
+                scale_factor = idle_h / raw_h
     base_actions = set()
     for value in entry.get('actions', {}).values():
         if isinstance(value, int):
             base_actions.add(value)
-    pools = {'special': [], 'super': []}
+    valid = []
     used_anims = set()
     used_sigs = set()
     for cand in candidates:
         if cand['anim'] in used_anims or cand['anim'] in base_actions:
             continue
-        frames = extract_frames(acts, sff, cand['anim'], idle_h)
+        if (entry['id'], cand['anim']) in DROP_ACTIONS:
+            continue
+        frames = extract_frames(acts, sff, cand['anim'], idle_h, scale_factor)
         if not frames:
             continue
-        signature = tuple((f['img'].size, f['img'].tobytes()) for f in frames[:3])
+        # Fingerprint every frame, not just the first three: strength variants
+        # with identical full animations stay deduped, while moves that differ
+        # in later frames are kept as separate moves.
+        digest = hashlib.sha1()
+        for frame in frames:
+            image = frame['img']
+            digest.update(f'{image.width}x{image.height}:'.encode())
+            digest.update(image.tobytes())
+        signature = digest.digest()
         if signature in used_sigs:
             continue
         used_anims.add(cand['anim'])
         used_sigs.add(signature)
-        pools['super' if cand['super'] else 'special'].append((cand, frames))
+        valid.append((cand, frames))
 
+    pools = {
+        'special': [(c, f) for c, f in valid if not c['super']],
+        'super': [(c, f) for c, f in valid if c['super']],
+    }
     # 1) Put every move whose source motion has a matching input on that slot
     #    (623 -> rising, 214 -> qcbK, 41236/63214 -> hcfP, 236236 -> superP,
-    #    214214 -> superK). 2) Fill still-open slots with the remaining moves
-    #    in CMD order (qcf specials and other motions without a slot).
+    #    214214 -> superK). 2) Fill still-open slots with the next moves in CMD
+    #    order. 3) Every remaining unique valid move gets its own move id and
+    #    its own free input, so the full source move set is in the game.
     move_to_slot = {move_id: slot for slot, move_id, _ in SLOT_PLAN}
     chosen = {}
     for pool in (pools['special'], pools['super']):
@@ -658,10 +954,13 @@ def process_one(job):
                 chosen[slot] = item
                 taken.add(id(item[0]))
                 break
+    remaining = [item for item in valid if id(item[0]) not in taken]
+    extra_commands = assign_extra_commands(remaining)
 
     rows = []
     move_anims = {}
     extra_moves = {}
+    extra_move_list = []
     sources = {}
     for slot, move_id, _pool_name in SLOT_PLAN:
         item = chosen.get(slot)
@@ -671,17 +970,57 @@ def process_one(job):
         rows.append((slot, frames))
         move_anims[slot] = {'row': len(rows) - 1, 'from': 0, 'to': len(frames) - 1, 'fps': 12, 'extra': True}
         name_override = NAME_OVERRIDES.get(entry['id'], {}).get(move_id)
+        effect_only = (entry['id'], cand['anim']) in EFFECT_ONLY_ACTIONS
         extra_moves[move_id] = {
             'anim': slot,
             'name': name_override or clean_name(cand['label'], cand['cmd'], FALLBACK_NAMES[slot]),
         }
+        if effect_only:
+            extra_moves[move_id]['projectile'] = True
         sources[slot] = {
             'state': cand['state'], 'action': cand['anim'], 'command': cand['cmd_text'],
             'power': cand['power'], 'super': cand['super'],
             'motion': motion_class(cand['cmd_text'], cand['super']),
         }
+        if effect_only:
+            sources[slot]['projectile'] = True
+    special_fallback = super_fallback = 0
+    for index, (cand, frames) in enumerate(remaining):
+        anim = f'ex{index + 1}'
+        choice = extra_commands[index]
+        rows.append((anim, frames))
+        move_anims[anim] = {'row': len(rows) - 1, 'from': 0, 'to': len(frames) - 1, 'fps': 12, 'extra': True}
+        if cand['super']:
+            super_fallback += 1
+            fallback = 'Super Move' if super_fallback == 1 else f'Super Move {super_fallback}'
+        else:
+            special_fallback += 1
+            fallback = 'Special Move' if special_fallback == 1 else f'Special Move {special_fallback}'
+        name_override = NAME_OVERRIDES.get(entry['id'], {}).get(anim)
+        name = name_override or clean_name(cand['label'], cand['cmd'], fallback)
+        cmd = ({'motion': choice['motion'], 'button': choice['button']} if choice['motion']
+               else {'direction': choice['direction'], 'button': choice['button']})
+        effect_only = (entry['id'], cand['anim']) in EFFECT_ONLY_ACTIONS
+        extra_info = {
+            'id': anim, 'anim': anim, 'name': name,
+            'type': 'super' if cand['super'] else 'special',
+            'input': choice['input'], 'cmd': cmd, 'priority': choice['priority'],
+        }
+        if effect_only:
+            extra_info['projectile'] = True
+        extra_move_list.append(extra_info)
+        sources[anim] = {
+            'state': cand['state'], 'action': cand['anim'], 'command': cand['cmd_text'],
+            'power': cand['power'], 'super': cand['super'],
+            'motion': motion_family(cand['cmd_text'], cand['super']),
+        }
+        if effect_only:
+            sources[anim]['projectile'] = True
 
-    meta['moveScan'] = {'version': 6, 'moves': len(rows), 'candidates': len(candidates)}
+    meta['moveScan'] = {
+        'version': 7, 'moves': len(rows), 'slots': len(extra_moves),
+        'extras': len(extra_move_list), 'candidates': len(candidates),
+    }
     if rows:
         atlas, move_rows = build_atlas(rows)
         moves_dir = (K_OUT if collection == 'kofa' else M_OUT) / 'moves'
@@ -691,16 +1030,21 @@ def process_one(job):
         entry['moveSheet'] = f'assets/{collection}/moves/{slug}.png'
         entry['moveAnims'] = move_anims
         entry['extraMoves'] = extra_moves
+        if extra_move_list:
+            entry['extraMoveList'] = extra_move_list
+        else:
+            entry.pop('extraMoveList', None)
         meta['moveRows'] = move_rows
         meta['moveSources'] = sources
     else:
         entry = meta['entry']
-        for key in ('moveSheet', 'moveAnims', 'extraMoves'):
+        for key in ('moveSheet', 'moveAnims', 'extraMoves', 'extraMoveList'):
             entry.pop(key, None)
         meta.pop('moveRows', None)
         meta.pop('moveSources', None)
     meta_path.write_text(json.dumps(meta, separators=(',', ':')), encoding='utf-8')
-    return {'id': slug, 'status': 'ok' if rows else 'none', 'moves': len(rows), 'candidates': len(candidates)}
+    return {'id': slug, 'status': 'ok' if rows else 'none', 'moves': len(rows),
+            'extras': len(extra_move_list), 'candidates': len(candidates)}
 
 
 def load_entries(collection):
@@ -751,12 +1095,14 @@ def run_collection(collection, args):
     summary = {
         'collection': collection, 'scanned': len(results), 'status': by_status,
         'with_moves': len(ok), 'moves_total': sum(r['moves'] for r in ok),
+        'extras_total': sum(r.get('extras', 0) for r in ok),
         'elapsed_seconds': elapsed,
         'failures': [r for r in results if r['status'] == 'fail'][:200],
     }
     REPORT_DIR.mkdir(parents=True, exist_ok=True)
     (REPORT_DIR / f'moves-report-{collection}.json').write_text(json.dumps({**summary, 'results': results}, indent=1), encoding='utf-8')
-    print(f'[{collection}] done in {elapsed}s: {by_status}, fighters with real moves {len(ok)}, extra move rows {summary["moves_total"]}', flush=True)
+    print(f'[{collection}] done in {elapsed}s: {by_status}, fighters with real moves {len(ok)}, '
+          f'move rows {summary["moves_total"]} (extra moves {summary["extras_total"]})', flush=True)
     return summary
 
 

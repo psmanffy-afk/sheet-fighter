@@ -512,7 +512,8 @@ and `run_mugen_live.mjs` also exports `preparePage`, `runBatch`, `runLive`,
     every atlas row with 20 review agents and added `tools/pose_overrides.mjs`.
     Fourteen KOFA/M.U.G.E.N fighters whose special row is a projectile/effect
     animation only are listed in `PURE_PROJECTILE_IDS` (with SFA3 Dhalsim, 15
-    projectile fighters in total): the game spawns that row as the moving
+    sheet-projectile fighters in total; extra projectile rows in the move layer
+    are counted separately in Source move layer): the game spawns that row as the moving
     projectile attack and the special pose uses the hp casting row. The
     `mugen-mvc-onslaught-symbiote` special row is a super portrait, so its pose
     uses the hp row (`SPECIAL_ROW_OVERRIDES`). Twenty-one fighters had an
@@ -552,6 +553,109 @@ and `run_mugen_live.mjs` also exports `preparePage`, `runBatch`, `runLive`,
   Dhalsim rows) plus 1,789 persistent live pose rows (773 M.U.G.E.N + 1,011
   KOFA + 5 SFA3) with rendered intro/crouch/run frames and 5,367 pose JPEGs
   (7,686 valid live proof JPEGs total).
+
+## Source move layer
+
+`tools/extract_pack_moves.py` adds every real special/super move from each
+KOFA and M.U.G.E.N pack (source `.cmd` commands plus `.cns`/`.st` states and
+AIR actions) next to the 14 base moves. The 14 base moves (six buttons, special,
+overhead, sweep, three special slots, two super slots) are unchanged. Up to
+five source moves fill the slot moves (`qcbK`, `hcfP`, `rising`, `superP`,
+`superK`); every remaining unique valid source action becomes an extra move
+(`ex1`..`exN`) in `entry.extraMoveList`, `entry.moveOrder` and the shared
+`assets/<collection>/moves/<id>.png` move atlas. The meta records
+`entry.moveAnims`, `entry.moveRows`, `entry.moveSources` (`state`, `action`,
+`command`, `power`, `super`, `motion`), `entry.extraMoves`,
+`entry.extraMoveList` and `moveScan` (version 7: `moves`, `slots`, `extras`,
+`candidates`).
+
+Final counts (2026-12-31):
+
+| collection | fighters | with source moves | source rows | slot rows | extra moves | at 14 moves |
+| --- | ---: | ---: | ---: | ---: | ---: | ---: |
+| KOFA | 1,011 | 1,011 | 11,596 | 4,775 | 6,821 | 32 |
+| M.U.G.E.N | 773 | 751 | 7,960 | 3,385 | 4,575 | 92 |
+| SFA3 | 5 | 0 | 0 | 0 | 0 | 5 |
+| **total** | **1,789** | **1,762** | **19,556** | **8,160** | **11,396** | **129** |
+
+Every fighter without extra moves is at 14 moves: 32 KOFA and 70 M.U.G.E.N
+packs have at most five unique valid source actions (rest are base actions,
+empty actions, unreadable states, or full-frame duplicates), and 22 M.U.G.E.N
+packs have no readable source moves. Five of those 22 (`mugen-mb-tohno-nanaya`,
+`mugen-mvc-akuma-ex`, `mugen-mvc-cable`, `mugen-mvc-leo`,
+`mugen-mvc-tron-bonne`) have no `.def`-named command file in the extracted
+folder (the source MediaFire archive returns HTTP 403 without browser cookies),
+so they stay at 14 moves as a known source limitation.
+
+Extra move inputs come from a shared free-input pool: after motion families
+(super 236, super 214, hcb, hcf, dp, qcb, qcf), direction commands are handed
+out as `3, 1, 7, 9, 6, 2, 4, 8` with buttons, so a diagonal press always starts
+an exact diagonal move (the engine accepts down-forward for `6` and down-left
+or down-forward for `2`). Extra moves are sorted in `moveOrder` by their input
+priority between `qcbK` and `overhead`, so the most specific inputs match first.
+
+Parser and data rules:
+
+- Command routing follows `Varset` chains and state-file `[State -1]` blocks,
+  and reads direct command `ChangeState`/`SelfState` blocks under any
+  `[State ...]` header (including the `state - 1` variant); commands with two
+directions plus a button are accepted.
+- A target state without a `Statedef` or animation falls back to the AIR action
+  equal to the target state id.
+- Duplicate moves are detected by a SHA1 of every extracted frame, not only
+  the first three frames, so strength variants with different late frames are
+  kept and full-frame clones are dropped.
+- `EFFECT_ONLY_ACTIONS` lists 18 source rows (14 fighters) that show only a
+  projectile or effect in every frame (`kofa-kloss` ex12, `kofa-nakozuki` ex2,
+  `kofa-shizumaru` ex7, `kofa-another-iori` ex7, `kofa-curly-brace` sup2,
+  `kofa-sandy` ex19, `kofa-yagami-ad` ex12/ex14, `mugen-lb-okina` sp2,
+  `mugen-kof-athena-2` sp2/sup1/ex2/ex14, `mugen-mvc-marrow` sp1,
+  `mugen-mvc-sonson` sp1, `mugen-kof-iori-2` ex7,
+  `mugen-svc-another-iori-kofa` ex7, `mugen-svc-akuma` ex8). These rows set
+  `projectile: true` in `extraMoves`/`extraMoveList` and `moveSources`;
+  `applyProjectileRow` in `js/data.js` plays the base cast pose (base
+  `special`, or `hp` for pure sheet-projectile packs), strips all melee-only
+  fields (box, grab, unblockable, low, overhead, knockdown, launch, launchVy,
+  shake), clears the melee hit window, and spawns the row as a projectile
+  (speed 5.6 or 7.4, spawn at frame 0). Slot moves use the slot's base
+  damage/stun/hitstop values (for example `hcfP` 140/38/16/10, `qcbK`
+  116/32/15/8); extra moves use the extra move template (damage 108 special /
+  228 super, hitstun 24/40, blockstun 16/20, hitstop 7/12). Super projectiles
+  keep `launch`, `launchVy` -7.2 and `shake` 11. The move list marks these
+  moves as projectile and shows `launcher` only for super projectiles. `DROP_ACTIONS` drops non-move rows
+  (`mugen-mvc-blanka` action 8000, the "DAN + BLANKA ATTACK!" banner).
+- `NAME_OVERRIDES` and `GENERIC_NAMES` keep real source names (including
+  non-Latin names) and reject parser artifacts (`ChangeState`, `SelfState`,
+  `Varset`, `Change`, `0`, `-1`).
+
+Rebuild and audit commands:
+
+```bash
+# Full KOFA extraction and rebuild (M.U.G.E.N archive packs: --collection mugen
+# --packs-dir build/mugen/extracted; DMC packs are under the same directory).
+python3 tools/extract_pack_moves.py --collection kofa
+# Targeted re-extraction of changed packs, then rebuild the roster JS.
+python3 tools/extract_pack_moves.py --collection kofa --only kofa-kloss --force
+python3 -c "import sys; sys.path.insert(0,'tools'); import extract_pack_moves as em; em.rebuild('kofa')"
+npm run build
+# Audit tools.
+python3 tools/audit_move_meta.py --collection all --out build/audit_moves/meta-all
+python3 tools/audit_move_visual.py --collection all --out build/audit_moves/visual-all.json --quiet
+python3 tools/make_move_contacts.py --collection kofa --out build/audit_moves/contacts-kofa
+node tools/audit_move_engine.mjs   # every move input through the real engine
+node tools/verify_movesets.mjs     # full roster, move, pose and AI checks
+```
+
+`tools/audit_move_meta.py` checks metadata shape, ids, inputs, ordering,
+names and atlas rows and fails on any issue (warnings are fallback names or
+unused action notes). `tools/audit_move_visual.py` flags low-palette,
+no-character, one-frame, single-pose and height-outlier rows for manual
+review. `tools/make_move_contacts.py` renders contact-sheet pages.
+`tools/audit_move_engine.mjs` starts every move through the real input matcher
+and game engine and checks that the started move is the requested one and
+connects. `tools/verify_movesets.mjs` adds sheet-projectile checks for the 14
+`PURE_PROJECTILE_IDS` fighters plus Dhalsim, extra-projectile move checks for
+the 18 projectile rows, and checks every extra move resolves to its atlas row.
 
 ## Row overrides and observed skips
 

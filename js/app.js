@@ -782,7 +782,7 @@ function resetTrainingMatch() {
 function moveTag(move) {
   const tags = [];
   if (move.projectile) tags.push('projectile');
-  if (move.grab) tags.push('unblockable grab');
+  if (move.grab && !move.projectile) tags.push('unblockable grab');
   if (move.launch && !move.grab) tags.push('launcher');
   if (move.type === 'super') tags.push(`${move.cost} meter`);
   else if (move.cost) tags.push(`${move.cost} meter`);
@@ -815,9 +815,11 @@ function renderMoveList() {
   extra.textContent = state.match.mode === 'tag'
     ? 'Tag partner: Q (P1) / 8 (P2) or the Tag touch button. Taunt: T / 7.'
     : 'Hold back to block. Taunt: T (P1) / 7 (P2). Cancels: normals chain on hit; specials cancel into supers on hit; launchers chain into juggles on hit.';
-  if (fighter.extraMoves) {
-    const count = Object.keys(fighter.extraMoves).length;
-    extra.textContent += ` ${count} signature move${count === 1 ? '' : 's'} use real animations from this fighter's source pack.`;
+  const slotMoves = fighter.extraMoves ? Object.keys(fighter.extraMoves).length : 0;
+  const extraMoves = fighter.extraMoveList ? fighter.extraMoveList.length : 0;
+  const sourceMoves = slotMoves + extraMoves;
+  if (sourceMoves) {
+    extra.textContent += ` ${sourceMoves} move${sourceMoves === 1 ? '' : 's'} use real animations from this fighter's source pack (${order.length} moves listed).`;
   }
   el.moveList.append(extra);
 }

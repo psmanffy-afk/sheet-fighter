@@ -9,7 +9,7 @@ import { EFFECT_ONLY_POSES, SPECIAL_ROW_OVERRIDES } from './pose_overrides.mjs';
 import { Match } from '../js/game.js';
 import { createAI, aiInput } from '../js/ai.js';
 import { buildBracket, advanceBracketRound } from '../js/bracket.js';
-import { commandInputs } from '../js/commands.js';
+import { commandInputs, MOTIONS } from '../js/commands.js';
 import fs from 'node:fs';
 import path from 'node:path';
 import { fileURLToPath } from 'node:url';
@@ -54,6 +54,8 @@ import {
 } from './pose_art.mjs';
 
 const MOVE_IDS = ['lp', 'mp', 'hp', 'lk', 'mk', 'hk', 'overhead', 'sweep', 'rising', 'qcfP', 'qcbK', 'hcfP', 'superP', 'superK'];
+const EXTRA_MOVE_ID_RE = /^ex[1-9]\d*$/;
+const EXTRA_NAME_FALLBACK_RE = /^(Special|Super) Move( \d+)?$/; // generated fallback names for extra moves
 const EXTRA_POSES = JSON.parse(fs.readFileSync(new URL('../assets/extra-poses.json', import.meta.url), 'utf8'));
 const EXTRA_POSE_NAMES = [...new Set([...Object.keys(POSE_EXTRA_CONTRACT), ...Object.keys(EXTRA_POSES)])];
 const REQUIRED_ANIMS = ['idle', 'walk', 'back', 'jump', 'lp', 'hp', 'kick', 'special', 'block', 'hurt', 'ko', 'win', 'taunt', ...EXTRA_POSE_NAMES];
@@ -197,8 +199,28 @@ for (const char of ROSTER) {
   for (const id of MOVE_IDS) {
     if (!char.moves[id]) fail(`${char.id}: missing move ${id}`);
   }
-  if (!Array.isArray(char.moveOrder) || char.moveOrder.length !== MOVE_IDS.length) {
-    fail(`${char.id}: moveOrder length ${char.moveOrder?.length}`);
+  const extraList = Array.isArray(char.extraMoveList) ? char.extraMoveList : [];
+  const extraIds = extraList.map((info) => info && info.id);
+  for (const id of extraIds) {
+    if (!EXTRA_MOVE_ID_RE.test(String(id))) fail(`${char.id}: bad extra move id ${id}`);
+    if (!char.moves[id]) fail(`${char.id}: extra move ${id} missing from moves`);
+    if (extraIds.indexOf(id) !== extraIds.lastIndexOf(id)) fail(`${char.id}: duplicate extra move id ${id}`);
+  }
+  for (const id of Object.keys(char.moves)) {
+    if (!MOVE_IDS.includes(id) && !extraIds.includes(id)) fail(`${char.id}: undeclared move ${id}`);
+  }
+  const basePriority = MOVE_PRIORITY.filter((id) => char.moves[id]);
+  const sortedExtras = extraList.slice().sort((a, b) => (a.priority ?? 99) - (b.priority ?? 99)
+    || (parseInt(String(a.id).slice(2), 10) || 0) - (parseInt(String(b.id).slice(2), 10) || 0));
+  const insertAt = basePriority.indexOf('overhead');
+  const expectedOrder = insertAt < 0
+    ? [...basePriority, ...sortedExtras.map((info) => info.id)]
+    : [...basePriority.slice(0, insertAt), ...sortedExtras.map((info) => info.id), ...basePriority.slice(insertAt)];
+  if (!Array.isArray(char.moveOrder) || JSON.stringify(char.moveOrder) !== JSON.stringify(expectedOrder)) {
+    fail(`${char.id}: moveOrder ${JSON.stringify(char.moveOrder)} != ${JSON.stringify(expectedOrder)}`);
+  }
+  if (Array.isArray(char.moveOrder) && char.moveOrder.length !== Object.keys(char.moves).length) {
+    fail(`${char.id}: moveOrder length ${char.moveOrder.length} != move count ${Object.keys(char.moves).length}`);
   }
   if (MOVE_PRIORITY.some((id) => !char.moveOrder?.includes(id))) {
     fail(`${char.id}: moveOrder missing priority ids`);
@@ -252,21 +274,26 @@ for (const char of ROSTER) {
   }
   if (char.anims.fireball && !usedAnims.has('fireball')) fail(`${char.id}: fireball row is not used`);
   if (hasProjectile) {
-    projectileFighters += 1;
-    projectileIds.push(char.id);
-    const sheet = char.sheetProjectile;
-    if (!sheet) fail(`${char.id}: projectile moves without sheetProjectile metadata`);
-    else {
+    const hasExtraProjectile = Object.values(char.extraMoves || {}).some((info) => info && info.projectile)
+      || extraList.some((info) => info && info.projectile);
+    if (char.sheetProjectile) {
+      projectileFighters += 1;
+      projectileIds.push(char.id);
+      const sheet = char.sheetProjectile;
       for (const id of ['qcfP', 'superP']) {
         const move = char.moves[id];
         if (!move.projectile || move.projectile.anim !== sheet.anim) {
           fail(`${char.id}.${id}: projectile does not use sheet anim ${sheet.anim}`);
         }
       }
+    } else if (!hasExtraProjectile) {
+      fail(`${char.id}: projectile moves without sheetProjectile metadata or projectile extra`);
     }
   }
 }
 
+const extraProjectileIds = ROSTER.filter((char) => Object.values(char.extraMoves || {}).some((info) => info && info.projectile)
+  || (Array.isArray(char.extraMoveList) ? char.extraMoveList : []).some((info) => info && info.projectile)).map((char) => char.id).sort();
 const expectedProjectileIds = ['dhalsim', ...PURE_PROJECTILE_IDS].sort();
 if (JSON.stringify([...projectileIds].sort()) !== JSON.stringify(expectedProjectileIds)) {
   fail(`projectile fighters ${JSON.stringify(projectileIds.sort())} != ${JSON.stringify(expectedProjectileIds)}`);
@@ -311,8 +338,9 @@ const NAME_NOTATION_RES = [
   /^\d*(?:qcf|qcb|dp|hcf|hcb|charge|236|214|623|41236|63214|2626|2424|360|720)+[a-z0-9]*$/i,
   /^[A-Za-z](?:・[A-Za-z])+$/,
 ];
-function namePolicyProblem(name, animSlot) {
+function namePolicyProblem(name, animSlot, extra = false) {
   if (typeof name !== 'string' || !name) return 'name is empty';
+  if (extra && EXTRA_NAME_FALLBACK_RE.test(name)) return null;
   if (name === NAME_FALLBACK[animSlot]) return null;
   if (/^(Special|Super) Move/.test(name)) return `generic name does not match fallback ${JSON.stringify(NAME_FALLBACK[animSlot])}`;
   const chars = [...name];
@@ -340,11 +368,14 @@ function namePolicyProblem(name, animSlot) {
 }
 let realMoveFighters = 0;
 let realMoveMoves = 0;
+let realExtraMoves = 0;
 let realMoveNamed = 0;
 for (const char of ROSTER) {
   const extra = char.extraMoves;
+  const castPose = char.sheetProjectile && char.sheetProjectile.pure ? 'hp' : 'special';
+  const extraList = Array.isArray(char.extraMoveList) ? char.extraMoveList : [];
   const extraAnims = Object.entries(char.anims).filter(([, spec]) => spec.extra).map(([name]) => name);
-  if (!extra && !extraAnims.length && !char.moveSheet) continue;
+  if (!extra && !extraList.length && !extraAnims.length && !char.moveSheet) continue;
   if (!extra) {
     fail(`${char.id}: move layer fields without extraMoves`);
     continue;
@@ -367,7 +398,19 @@ for (const char of ROSTER) {
       fail(`${char.id}.${slot}: extraMoves slot has no move`);
       continue;
     }
-    if (move.anim !== info.anim) fail(`${char.id}.${slot}: move anim ${move.anim} != extraMoves anim ${info.anim}`);
+    if (info.projectile) {
+      if (move.anim !== castPose) fail(`${char.id}.${slot}: projectile move anim ${move.anim} != cast pose ${castPose}`);
+      if (!move.projectile || move.projectile.anim !== info.anim) fail(`${char.id}.${slot}: projectile anim does not point at ${info.anim}`);
+      if ((move.hitFrames || []).length) fail(`${char.id}.${slot}: projectile move has a melee hit window`);
+      if (move.box || move.grab || move.unblockable || move.low || move.overhead || move.knockdown) {
+        fail(`${char.id}.${slot}: projectile move keeps melee-only flags`);
+      }
+      if (move.type !== 'super' && (move.launch || move.launchVy != null || move.shake)) {
+        fail(`${char.id}.${slot}: non-super projectile move keeps launch or shake`);
+      }
+    } else if (move.anim !== info.anim) {
+      fail(`${char.id}.${slot}: move anim ${move.anim} != extraMoves anim ${info.anim}`);
+    }
     if (move.name !== info.name) fail(`${char.id}.${slot}: move name ${move.name} != ${info.name}`);
     const nameProblem = namePolicyProblem(info.name, info.anim);
     if (nameProblem) fail(`${char.id}.${slot}: ${nameProblem} (${JSON.stringify(info.name)})`);
@@ -384,9 +427,59 @@ for (const char of ROSTER) {
       if (!(hf >= 0 && ht >= hf && ht <= max)) fail(`${char.id}.${slot}: hitFrames ${hf}-${ht} outside ${move.anim} (0-${max})`);
     }
   }
+  for (const info of extraList) {
+    realMoveMoves += 1;
+    realExtraMoves += 1;
+    if (!info || !EXTRA_MOVE_ID_RE.test(String(info.id))) {
+      fail(`${char.id}: extra move bad id ${JSON.stringify(info && info.id)}`);
+      continue;
+    }
+    if (info.anim !== info.id) fail(`${char.id}.${info.id}: extra anim ${info.anim} != id`);
+    const move = char.moves[info.id];
+    if (!move) continue;
+    if (info.projectile) {
+      if (move.anim !== castPose) fail(`${char.id}.${info.id}: projectile move anim ${move.anim} != cast pose ${castPose}`);
+      if (!move.projectile || move.projectile.anim !== info.anim) fail(`${char.id}.${info.id}: projectile anim does not point at ${info.anim}`);
+      if ((move.hitFrames || []).length) fail(`${char.id}.${info.id}: projectile move has a melee hit window`);
+      if (move.box || move.grab || move.unblockable || move.low || move.overhead || move.knockdown) {
+        fail(`${char.id}.${info.id}: projectile move keeps melee-only flags`);
+      }
+      if (move.type !== 'super' && (move.launch || move.launchVy != null || move.shake)) {
+        fail(`${char.id}.${info.id}: non-super projectile move keeps launch or shake`);
+      }
+    } else if (move.anim !== info.anim) {
+      fail(`${char.id}.${info.id}: move anim ${move.anim} != extraMoveList anim ${info.anim}`);
+    }
+    if (move.name !== info.name) fail(`${char.id}.${info.id}: move name ${move.name} != ${info.name}`);
+    if (move.input !== info.input) fail(`${char.id}.${info.id}: move input ${move.input} != ${info.input}`);
+    if (move.type !== info.type) fail(`${char.id}.${info.id}: move type ${move.type} != ${info.type}`);
+    const wantCost = info.type === 'super' ? RULES.superCost : RULES.specialCost;
+    if (move.cost !== wantCost) fail(`${char.id}.${info.id}: cost ${move.cost} != ${wantCost}`);
+    if (!move.cmd || JSON.stringify(move.cmd) !== JSON.stringify(info.cmd)) fail(`${char.id}.${info.id}: cmd drift`);
+    if (move.cmd && move.cmd.motion && !MOTIONS[move.cmd.motion]) fail(`${char.id}.${info.id}: unsupported motion ${move.cmd.motion}`);
+    if (move.cmd && !move.cmd.motion && !['1', '2', '3', '4', '6', '7', '8', '9'].includes(String(move.cmd.direction))) {
+      fail(`${char.id}.${info.id}: bad direction ${move.cmd.direction}`);
+    }
+    const nameProblem = namePolicyProblem(info.name, info.anim, true);
+    if (nameProblem) fail(`${char.id}.${info.id}: ${nameProblem} (${JSON.stringify(info.name)})`);
+    else if (!EXTRA_NAME_FALLBACK_RE.test(info.name)) realMoveNamed += 1;
+    const spec = char.anims[info.anim];
+    if (!spec || !spec.extra) {
+      fail(`${char.id}.${info.id}: extra anim ${info.anim} is missing or not marked extra`);
+      continue;
+    }
+    if (!char.moveSheet) fail(`${char.id}.${info.id}: move layer has no moveSheet`);
+    if (!info.projectile) {
+      const max = frameCount(char, move.anim) - 1;
+      const [hf, ht] = move.hitFrames || [];
+      if (!(hf >= 0 && ht >= hf && ht <= max)) fail(`${char.id}.${info.id}: hitFrames ${hf}-${ht} outside ${move.anim} (0-${max})`);
+    }
+  }
   for (const animName of extraAnims) {
     const spec = char.anims[animName];
-    if (!entries.some(([, info]) => info.anim === animName)) fail(`${char.id}: extra anim ${animName} is not bound to any move`);
+    if (!entries.some(([, info]) => info.anim === animName) && !extraList.some((info) => info.anim === animName)) {
+      fail(`${char.id}: extra anim ${animName} is not bound to any move`);
+    }
     const row = rows[spec.row];
     if (!row || !Array.isArray(row.frames) || !row.frames.length) {
       fail(`${char.id}: moveRows[${spec.row}] missing for ${animName}`);
@@ -407,8 +500,21 @@ for (const char of ROSTER) {
     }
   }
 }
-console.log(`Real moves: ${realMoveFighters} fighters with source moves, ${realMoveMoves} moves bound to extra atlases, ${realMoveNamed} with source names`);
-console.log(`Metadata: ${ROSTER.length} fighters, ${totalMoves} moves, ${projectileFighters} sheet-projectile fighters (${totalProjectileMoves} projectile moves)`);
+const moveCounts = ROSTER.map((char) => char.moveOrder.length);
+const moveHistogram = {};
+for (const n of moveCounts) moveHistogram[n] = (moveHistogram[n] || 0) + 1;
+const fightersOverBase = moveCounts.filter((n) => n > MOVE_IDS.length).length;
+console.log(`Real moves: ${realMoveFighters} fighters with source moves, ${realMoveMoves} moves bound to extra atlases (${realExtraMoves} extra moves), ${realMoveNamed} with source names`);
+console.log(`Metadata: ${ROSTER.length} fighters, ${totalMoves} moves, ${projectileFighters} sheet-projectile fighters, ${extraProjectileIds.length} extra-projectile fighters (${totalProjectileMoves} projectile moves)`);
+console.log(`Move spread: min ${Math.min(...moveCounts)}, max ${Math.max(...moveCounts)}, fighters over ${MOVE_IDS.length} moves ${fightersOverBase}, histogram ${JSON.stringify(moveHistogram)}`);
+if (!(totalMoves > ROSTER.length * MOVE_IDS.length)) fail(`no extra source moves were added (${totalMoves} <= ${ROSTER.length * MOVE_IDS.length})`);
+if (fightersOverBase < 1) fail('no fighter has more moves than the base move set');
+if (Math.min(...moveCounts) < MOVE_IDS.length) fail(`a fighter has fewer than ${MOVE_IDS.length} moves`);
+for (const char of ROSTER) {
+  if (char.collection !== 'sfa' && char.moveOrder.length < MOVE_IDS.length + 1 && char.extraMoveList?.length) {
+    fail(`${char.id}: extraMoveList did not raise its move count`);
+  }
+}
 
 // ---------- 2. every move of every fighter through the real engine ----------
 
@@ -432,7 +538,7 @@ for (let index = 0; index < ROSTER.length; index += 1) {
   match.resetTraining();
 
   // 2a. Every move must start from its directional input and connect.
-  for (const id of MOVE_IDS) {
+  for (const id of char.moveOrder) {
     const move = char.moves[id];
     const [p1, p2] = resetFight(match, 760, 838);
     const prevRef = { prev: { p1: {}, p2: {} } };
