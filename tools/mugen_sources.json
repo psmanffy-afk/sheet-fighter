@@ -5300,5 +5300,82 @@
   "folder": "Reimu Hakurei",
   "series": "TH",
   "archive": "Reimu_Hakurei_V3_0.zip (M.U.G.E.N Archive)"
+ },
+ {
+  "id": "mugen-dmc-dante-bugya",
+  "name": "DANTE (BUGYA)",
+  "folder": "DMC_Dante_Bugya",
+  "series": "DMC",
+  "archive": "Devil May Cry packs (M.U.G.E.N Archive)"
+ },
+ {
+  "id": "mugen-dmc-vergil-bugya",
+  "name": "VERGIL (BUGYA)",
+  "folder": "DMC_Vergil_Bugya",
+  "series": "DMC",
+  "archive": "Devil May Cry packs (M.U.G.E.N Archive)"
+ },
+ {
+  "id": "mugen-dmc-nero-cawo4",
+  "name": "NERO (CAWO4)",
+  "folder": "DMC_Nero_CaWO4",
+  "series": "DMC",
+  "archive": "Devil May Cry packs (M.U.G.E.N Archive)"
+ },
+ {
+  "id": "mugen-dmc-dante-alexlexus",
+  "name": "DANTE (ALEXLEXUS)",
+  "folder": "DMC_Dante_Alexlexus",
+  "series": "DMC",
+  "archive": "Devil May Cry packs (M.U.G.E.N Archive)"
+ },
+ {
+  "id": "mugen-dmc-cliff-dante",
+  "name": "DANTE DMC1 (CLIFF-A)",
+  "folder": "DMC_Cliff_Dante",
+  "series": "DMC",
+  "archive": "Devil May Cry packs (M.U.G.E.N Archive)"
+ },
+ {
+  "id": "mugen-dmc-trish-arumikan",
+  "name": "TRISH (ARUMIKAN)",
+  "folder": "DMC_Trish_Arumikan",
+  "series": "DMC",
+  "archive": "Devil May Cry packs (M.U.G.E.N Archive)"
+ },
+ {
+  "id": "mugen-dmc-dante-shin-mako",
+  "name": "DANTE SJVC (SHIN MAKO)",
+  "folder": "DMC_Dante_ShinMako",
+  "series": "DMC",
+  "archive": "Devil May Cry packs (M.U.G.E.N Archive)"
+ },
+ {
+  "id": "mugen-dmc-lady-betalille",
+  "name": "LADY (BETALILLE)",
+  "folder": "DMC_Lady_Betalille",
+  "series": "DMC",
+  "archive": "Devil May Cry packs (M.U.G.E.N Archive)"
+ },
+ {
+  "id": "mugen-dmc-nelo-angelo",
+  "name": "NELO ANGELO (BETALILLE)",
+  "folder": "DMC_Nelo_Angelo",
+  "series": "DMC",
+  "archive": "Devil May Cry packs (M.U.G.E.N Archive)"
+ },
+ {
+  "id": "mugen-dmc-dante-jus",
+  "name": "DANTE JUS (PROTOZOARK)",
+  "folder": "DMC_Dante_JUS",
+  "series": "DMC",
+  "archive": "Devil May Cry packs (M.U.G.E.N Archive)"
+ },
+ {
+  "id": "mugen-dmc-vergil-resentone",
+  "name": "VERGIL (RESENTONE)",
+  "folder": "DMC_Vergil_Resentone",
+  "series": "DMC",
+  "archive": "Devil May Cry packs (M.U.G.E.N Archive)"
  }
 ]

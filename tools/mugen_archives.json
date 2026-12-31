@@ -327,6 +327,18 @@
    "listing_file": "mugenarchive_reimu.json",
    "listing_scope": "Member listing of the 25 files in the 85,601,975-byte ZIP (single folder 'Reimu Hakurei') from the Internet Archive item mugen-archive-nov-9-2026-backup-files, the M.U.G.E.N Archive rollback backup posted by its administrator. The M.U.G.E.N Archive page for the file (site_url) refuses this network with Cloudflare HTTP 403, so the file bytes come from that backup item (SHA-256 recorded in tools/listings/mugenarchive_reimu.json).",
    "extraction": "Archive.org serves each ZIP member separately; tools/fetch_mugenarchive.py downloads the 22 importer files (.def/.air/.sff/.cns/.st/.cmd/.act) and skips the 122.9 MB sound bank, the .jpg artwork and the moveset .txt. The pack is the full Reimu Hakurei V3.0 character by Boo Gamers: 13 mapped poses with no fallback rows."
+  },
+  {
+   "name": "Devil May Cry packs (M.U.G.E.N Archive)",
+   "url": "https://mugenarchive.com/forums/downloads.php?do=cat&id=423-devil-may-cry",
+   "format": "PACKSET",
+   "origin": "M.U.G.E.N Archive (mirror downloads)",
+   "host": "MediaFire / Google Drive / Doom Joshua Boy",
+   "site_url": "https://mugenarchive.com/forums/downloads.php?do=cat&id=423-devil-may-cry",
+   "archive_bytes": 251394807,
+   "listing_file": "mugenarchive_dmc.json",
+   "listing_scope": "Pack listing of the 11 Devil May Cry packs (251,394,807 bytes total) in tools/listings/mugenarchive_dmc.json, one row per pack with folder, archive file, true archive format (ZIP, RAR4, RAR5), byte size, MD5, SHA-256, host and stable source URL. The M.U.G.E.N Archive Devil May Cry category page (site_url) refuses this network with Cloudflare HTTP 403, so bytes come from public mirror downloads (MediaFire file pages, Google Drive files from the Mugenation PXZ and Mugen Free For All DMC lists, and the Doom Joshua Boy resource download for Vergil by Bugya). Three packs have confirmed M.A. file page URLs recorded per pack (Vergil Bugya id=951, Nero CaWO4 id=1682, Dante Alexlexus id=218825); other packs are listed under the DMC category page only.",
+   "extraction": "tools/fetch_mugenarchive.py --listing tools/listings/mugenarchive_dmc.json resolves each stable mirror URL (MediaFire file page to its direct download link; Google Drive file page to the usercontent download; Doom Joshua Boy resource download directly), checks the listed byte size and SHA-256, then extracts ZIP packs with Python zipfile and RAR4/RAR5 packs with tools/bin/unrar into <packs>/mugenarchive/<folder>. All 11 packs extract; each imports 13/13 mapped poses with 0 fallback rows."
   }
  ]
 }

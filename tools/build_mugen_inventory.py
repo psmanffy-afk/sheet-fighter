@@ -4,8 +4,9 @@
 Inputs (all checked in):
   tools/mugen_archives.json     archive metadata / archive order (single owner)
   tools/listings/                raw listing JSON from the list stage:
-    rar4_put_in_chars2.json, rar4_chars.json, drive_r5.json and
+    rar4_put_in_chars2.json, rar4_chars.json, drive_r5.json,
     mugenarchive_reimu.json (ZIP member listing of the M.U.G.E.N Archive pack)
+    and mugenarchive_dmc.json (PACKSET listing of the Devil May Cry mirror packs)
   tools/mugen_sources.json      exact added-pack manifest
   tools/mugen_skip_reasons.json observed reason + evidence for each skipped pack
 
@@ -123,6 +124,28 @@ def derive_listed_from_raw(raw_dir, registry_path=REGISTRY):
                     folders.add(parts[0])
             if sorted(data.get('folders', [])) != sorted(folders):
                 errors.append(f'ZIP listing folders do not match entries: {filename}')
+                continue
+            derived['archives'][name] = {'listed': len(folders), 'packs': sorted(folders)}
+        elif archive['format'] == 'PACKSET':
+            filename = archive.get('listing_file')
+            if not filename:
+                errors.append(f'missing PACKSET listing_file for {name}')
+                continue
+            path = raw_dir / filename
+            if not path.exists():
+                errors.append(f'missing PACKSET listing {path}')
+                continue
+            data = load_json(path)
+            if data.get('archive') != name:
+                errors.append(f'PACKSET listing archive mismatch: {filename}')
+                continue
+            packs = data.get('packs', [])
+            folders = [p.get('folder') for p in packs]
+            if not folders or any(not f for f in folders) or len(set(folders)) != len(folders):
+                errors.append(f'PACKSET listing has empty/duplicate pack folders: {filename}')
+                continue
+            if sorted(data.get('folders', [])) != sorted(folders):
+                errors.append(f'PACKSET listing folders do not match packs: {filename}')
                 continue
             derived['archives'][name] = {'listed': len(folders), 'packs': sorted(folders)}
         else:

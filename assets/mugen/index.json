@@ -796,11 +796,30 @@
     "folders": [
      "Reimu Hakurei"
     ]
+   },
+   {
+    "name": "Devil May Cry packs (M.U.G.E.N Archive)",
+    "url": "https://mugenarchive.com/forums/downloads.php?do=cat&id=423-devil-may-cry",
+    "format": "PACKSET",
+    "origin": "M.U.G.E.N Archive (mirror downloads)",
+    "folders": [
+     "DMC_Dante_Bugya",
+     "DMC_Vergil_Bugya",
+     "DMC_Nero_CaWO4",
+     "DMC_Dante_Alexlexus",
+     "DMC_Cliff_Dante",
+     "DMC_Trish_Arumikan",
+     "DMC_Dante_ShinMako",
+     "DMC_Lady_Betalille",
+     "DMC_Nelo_Angelo",
+     "DMC_Dante_JUS",
+     "DMC_Vergil_Resentone"
+    ]
    }
   ],
-  "expected": 762
+  "expected": 773
  },
- "count": 762,
+ "count": 773,
  "characters": [
   {
    "id": "mugen-kof-k-ultimate",
@@ -76758,6 +76777,1031 @@
     "superK": {
      "anim": "sup2",
      "name": "Small Demon Binding Circle"
+    }
+   }
+  },
+  {
+   "id": "mugen-dmc-dante-bugya",
+   "name": "DANTE (BUGYA)",
+   "folder": "DMC_Dante_Bugya",
+   "source_file": "Devil May Cry packs (M.U.G.E.N Archive)",
+   "collection": "mugen",
+   "origin": "M.U.G.E.N Archive (mirror downloads)",
+   "tagline": "DMC pack \u00b7 DMC_Dante_Bugya folder \u00b7 13 mapped poses.",
+   "sheet": "assets/mugen/sheets/mugen-dmc-dante-bugya.png",
+   "meta": "assets/mugen/meta/mugen-dmc-dante-bugya.json",
+   "portrait": "assets/mugen/portraits/mugen-dmc-dante-bugya.png",
+   "scale": 0.9,
+   "counts": {
+    "idle": 10,
+    "walk": 10,
+    "back": 7,
+    "jump": 5,
+    "lp": 10,
+    "hp": 10,
+    "kick": 10,
+    "special": 12,
+    "block": 1,
+    "hurt": 2,
+    "ko": 1,
+    "win": 8,
+    "taunt": 6
+   },
+   "actions": {
+    "idle": 0,
+    "walk": 20,
+    "back": 21,
+    "jump": 41,
+    "lp": 200,
+    "hp": 204,
+    "kick": 250,
+    "special": 1000,
+    "block": 150,
+    "hurt": 5000,
+    "ko": 5100,
+    "win": 181,
+    "taunt": 195
+   },
+   "sprite_bytes": 9527860,
+   "sff_bytes": 20593564,
+   "air_file": "dante.air",
+   "sff_file": "dante.sff",
+   "def_file": "dante/dante.def",
+   "palette": "embedded_palette_0_v1",
+   "source": {
+    "archive": "Devil May Cry packs (M.U.G.E.N Archive)",
+    "url": "https://mugenarchive.com/forums/downloads.php?do=cat&id=423-devil-may-cry",
+    "folder": "DMC_Dante_Bugya"
+   },
+   "series": "DMC",
+   "action_overrides": {
+    "hp": 204
+   },
+   "moveSheet": "assets/mugen/moves/mugen-dmc-dante-bugya.png",
+   "moveAnims": {
+    "sup1": {
+     "row": 0,
+     "from": 0,
+     "to": 11,
+     "fps": 12,
+     "extra": true
+    },
+    "sup2": {
+     "row": 1,
+     "from": 0,
+     "to": 11,
+     "fps": 12,
+     "extra": true
+    }
+   },
+   "extraMoves": {
+    "superP": {
+     "anim": "sup1",
+     "name": "Triple Kung Fu Palm"
+    },
+    "superK": {
+     "anim": "sup2",
+     "name": "Triple Kung Fu Palm"
+    }
+   }
+  },
+  {
+   "id": "mugen-dmc-vergil-bugya",
+   "name": "VERGIL (BUGYA)",
+   "folder": "DMC_Vergil_Bugya",
+   "source_file": "Devil May Cry packs (M.U.G.E.N Archive)",
+   "collection": "mugen",
+   "origin": "M.U.G.E.N Archive (mirror downloads)",
+   "tagline": "DMC pack \u00b7 DMC_Vergil_Bugya folder \u00b7 13 mapped poses.",
+   "sheet": "assets/mugen/sheets/mugen-dmc-vergil-bugya.png",
+   "meta": "assets/mugen/meta/mugen-dmc-vergil-bugya.json",
+   "portrait": "assets/mugen/portraits/mugen-dmc-vergil-bugya.png",
+   "scale": 0.9,
+   "counts": {
+    "idle": 10,
+    "walk": 10,
+    "back": 8,
+    "jump": 4,
+    "lp": 10,
+    "hp": 10,
+    "kick": 10,
+    "special": 12,
+    "block": 1,
+    "hurt": 2,
+    "ko": 1,
+    "win": 8,
+    "taunt": 6
+   },
+   "actions": {
+    "idle": 0,
+    "walk": 20,
+    "back": 21,
+    "jump": 41,
+    "lp": 200,
+    "hp": 210,
+    "kick": 230,
+    "special": 1000,
+    "block": 150,
+    "hurt": 5000,
+    "ko": 5100,
+    "win": 181,
+    "taunt": 195
+   },
+   "sprite_bytes": 7709516,
+   "sff_bytes": 18136771,
+   "air_file": "vergil.air",
+   "sff_file": "vergil.sff",
+   "def_file": "vergil/vergil.def",
+   "palette": "embedded_palette_0_v1",
+   "source": {
+    "archive": "Devil May Cry packs (M.U.G.E.N Archive)",
+    "url": "https://mugenarchive.com/forums/downloads.php?do=cat&id=423-devil-may-cry",
+    "folder": "DMC_Vergil_Bugya"
+   },
+   "series": "DMC",
+   "moveSheet": "assets/mugen/moves/mugen-dmc-vergil-bugya.png",
+   "moveAnims": {
+    "sp1": {
+     "row": 0,
+     "from": 0,
+     "to": 11,
+     "fps": 12,
+     "extra": true
+    },
+    "sp3": {
+     "row": 1,
+     "from": 0,
+     "to": 10,
+     "fps": 12,
+     "extra": true
+    },
+    "sup1": {
+     "row": 2,
+     "from": 0,
+     "to": 10,
+     "fps": 12,
+     "extra": true
+    },
+    "sup2": {
+     "row": 3,
+     "from": 0,
+     "to": 11,
+     "fps": 12,
+     "extra": true
+    }
+   },
+   "extraMoves": {
+    "qcbK": {
+     "anim": "sp1",
+     "name": "\u30e9\u30a6\u30f3\u30c9\u30c8\u30ea\u30c3\u30d7"
+    },
+    "rising": {
+     "anim": "sp3",
+     "name": "\u98db\u3073\u9053\u5177\u304b\u304d\u6d88\u3057"
+    },
+    "superP": {
+     "anim": "sup1",
+     "name": "DT\u515c\u5272\u308a"
+    },
+    "superK": {
+     "anim": "sup2",
+     "name": "DT\u75be\u8d70\u5c45\u5408\u3044"
+    }
+   }
+  },
+  {
+   "id": "mugen-dmc-nero-cawo4",
+   "name": "NERO (CAWO4)",
+   "folder": "DMC_Nero_CaWO4",
+   "source_file": "Devil May Cry packs (M.U.G.E.N Archive)",
+   "collection": "mugen",
+   "origin": "M.U.G.E.N Archive (mirror downloads)",
+   "tagline": "DMC pack \u00b7 DMC_Nero_CaWO4 folder \u00b7 13 mapped poses.",
+   "sheet": "assets/mugen/sheets/mugen-dmc-nero-cawo4.png",
+   "meta": "assets/mugen/meta/mugen-dmc-nero-cawo4.json",
+   "portrait": "assets/mugen/portraits/mugen-dmc-nero-cawo4.png",
+   "scale": 0.9,
+   "counts": {
+    "idle": 5,
+    "walk": 10,
+    "back": 8,
+    "jump": 6,
+    "lp": 7,
+    "hp": 10,
+    "kick": 10,
+    "special": 12,
+    "block": 1,
+    "hurt": 1,
+    "ko": 1,
+    "win": 8,
+    "taunt": 6
+   },
+   "actions": {
+    "idle": 0,
+    "walk": 20,
+    "back": 21,
+    "jump": 41,
+    "lp": 200,
+    "hp": 210,
+    "kick": 220,
+    "special": 1200,
+    "block": 150,
+    "hurt": 5000,
+    "ko": 5100,
+    "win": 181,
+    "taunt": 195
+   },
+   "sprite_bytes": 3340733,
+   "sff_bytes": 8744849,
+   "air_file": "N.air",
+   "sff_file": "N.sff",
+   "def_file": "nero_DMC4/nero_DMC4.def",
+   "palette": "embedded_palette_0_v1",
+   "source": {
+    "archive": "Devil May Cry packs (M.U.G.E.N Archive)",
+    "url": "https://mugenarchive.com/forums/downloads.php?do=cat&id=423-devil-may-cry",
+    "folder": "DMC_Nero_CaWO4"
+   },
+   "series": "DMC",
+   "moveSheet": "assets/mugen/moves/mugen-dmc-nero-cawo4.png",
+   "moveAnims": {
+    "sp1": {
+     "row": 0,
+     "from": 0,
+     "to": 11,
+     "fps": 12,
+     "extra": true
+    },
+    "sup1": {
+     "row": 1,
+     "from": 0,
+     "to": 11,
+     "fps": 12,
+     "extra": true
+    }
+   },
+   "extraMoves": {
+    "qcbK": {
+     "anim": "sp1",
+     "name": "\u30b7\u30e3\u30c3\u30d5\u30eb"
+    },
+    "superP": {
+     "anim": "sup1",
+     "name": "Super Move"
+    }
+   }
+  },
+  {
+   "id": "mugen-dmc-dante-alexlexus",
+   "name": "DANTE (ALEXLEXUS)",
+   "folder": "DMC_Dante_Alexlexus",
+   "source_file": "Devil May Cry packs (M.U.G.E.N Archive)",
+   "collection": "mugen",
+   "origin": "M.U.G.E.N Archive (mirror downloads)",
+   "tagline": "DMC pack \u00b7 DMC_Dante_Alexlexus folder \u00b7 13 mapped poses.",
+   "sheet": "assets/mugen/sheets/mugen-dmc-dante-alexlexus.png",
+   "meta": "assets/mugen/meta/mugen-dmc-dante-alexlexus.json",
+   "portrait": "assets/mugen/portraits/mugen-dmc-dante-alexlexus.png",
+   "scale": 1.28,
+   "counts": {
+    "idle": 10,
+    "walk": 6,
+    "back": 8,
+    "jump": 6,
+    "lp": 4,
+    "hp": 7,
+    "kick": 10,
+    "special": 12,
+    "block": 1,
+    "hurt": 2,
+    "ko": 1,
+    "win": 8,
+    "taunt": 5
+   },
+   "actions": {
+    "idle": 0,
+    "walk": 20,
+    "back": 21,
+    "jump": 41,
+    "lp": 200,
+    "hp": 210,
+    "kick": 220,
+    "special": 1000,
+    "block": 150,
+    "hurt": 5000,
+    "ko": 5100,
+    "win": 180,
+    "taunt": 195
+   },
+   "sprite_bytes": 3004234,
+   "sff_bytes": 6268140,
+   "air_file": "Dante.air",
+   "sff_file": "Dante.sff",
+   "def_file": "dante/Dante.def",
+   "palette": "embedded_palette_0_v1",
+   "source": {
+    "archive": "Devil May Cry packs (M.U.G.E.N Archive)",
+    "url": "https://mugenarchive.com/forums/downloads.php?do=cat&id=423-devil-may-cry",
+    "folder": "DMC_Dante_Alexlexus"
+   },
+   "series": "DMC",
+   "moveSheet": "assets/mugen/moves/mugen-dmc-dante-alexlexus.png",
+   "moveAnims": {
+    "sp1": {
+     "row": 0,
+     "from": 0,
+     "to": 4,
+     "fps": 12,
+     "extra": true
+    },
+    "sp2": {
+     "row": 1,
+     "from": 0,
+     "to": 4,
+     "fps": 12,
+     "extra": true
+    },
+    "sp3": {
+     "row": 2,
+     "from": 0,
+     "to": 11,
+     "fps": 12,
+     "extra": true
+    },
+    "sup1": {
+     "row": 3,
+     "from": 0,
+     "to": 3,
+     "fps": 12,
+     "extra": true
+    },
+    "sup2": {
+     "row": 4,
+     "from": 0,
+     "to": 10,
+     "fps": 12,
+     "extra": true
+    }
+   },
+   "extraMoves": {
+    "qcbK": {
+     "anim": "sp1",
+     "name": "Starfall Kick"
+    },
+    "hcfP": {
+     "anim": "sp2",
+     "name": "Vaper Slast S"
+    },
+    "rising": {
+     "anim": "sp3",
+     "name": "Vaper Slast S"
+    },
+    "superP": {
+     "anim": "sup1",
+     "name": "Million Stab"
+    },
+    "superK": {
+     "anim": "sup2",
+     "name": "Ride The Lightning"
+    }
+   }
+  },
+  {
+   "id": "mugen-dmc-cliff-dante",
+   "name": "DANTE DMC1 (CLIFF-A)",
+   "folder": "DMC_Cliff_Dante",
+   "source_file": "Devil May Cry packs (M.U.G.E.N Archive)",
+   "collection": "mugen",
+   "origin": "M.U.G.E.N Archive (mirror downloads)",
+   "tagline": "DMC pack \u00b7 DMC_Cliff_Dante folder \u00b7 13 mapped poses.",
+   "sheet": "assets/mugen/sheets/mugen-dmc-cliff-dante.png",
+   "meta": "assets/mugen/meta/mugen-dmc-cliff-dante.json",
+   "portrait": "assets/mugen/portraits/mugen-dmc-cliff-dante.png",
+   "scale": 1.38,
+   "counts": {
+    "idle": 6,
+    "walk": 8,
+    "back": 8,
+    "jump": 1,
+    "lp": 8,
+    "hp": 9,
+    "kick": 10,
+    "special": 4,
+    "block": 2,
+    "hurt": 1,
+    "ko": 2,
+    "win": 1,
+    "taunt": 6
+   },
+   "actions": {
+    "idle": 0,
+    "walk": 20,
+    "back": 21,
+    "jump": 41,
+    "lp": 200,
+    "hp": 210,
+    "kick": 220,
+    "special": 1195,
+    "block": 150,
+    "hurt": 5000,
+    "ko": 5100,
+    "win": 180,
+    "taunt": 195
+   },
+   "sprite_bytes": 17943646,
+   "sff_bytes": 35923188,
+   "air_file": "Cliff-Dante.air",
+   "sff_file": "Cliff-Dante.sff",
+   "def_file": "Cliff-Dante/Cliff-Dante.def",
+   "palette": "embedded_palette_0_v1",
+   "source": {
+    "archive": "Devil May Cry packs (M.U.G.E.N Archive)",
+    "url": "https://mugenarchive.com/forums/downloads.php?do=cat&id=423-devil-may-cry",
+    "folder": "DMC_Cliff_Dante"
+   },
+   "series": "DMC",
+   "moveSheet": "assets/mugen/moves/mugen-dmc-cliff-dante.png",
+   "moveAnims": {
+    "sup1": {
+     "row": 0,
+     "from": 0,
+     "to": 7,
+     "fps": 12,
+     "extra": true
+    },
+    "sup2": {
+     "row": 1,
+     "from": 0,
+     "to": 2,
+     "fps": 12,
+     "extra": true
+    }
+   },
+   "extraMoves": {
+    "superP": {
+     "anim": "sup1",
+     "name": "Super Move"
+    },
+    "superK": {
+     "anim": "sup2",
+     "name": "Super Move 2"
+    }
+   }
+  },
+  {
+   "id": "mugen-dmc-trish-arumikan",
+   "name": "TRISH (ARUMIKAN)",
+   "folder": "DMC_Trish_Arumikan",
+   "source_file": "Devil May Cry packs (M.U.G.E.N Archive)",
+   "collection": "mugen",
+   "origin": "M.U.G.E.N Archive (mirror downloads)",
+   "tagline": "DMC pack \u00b7 DMC_Trish_Arumikan folder \u00b7 13 mapped poses.",
+   "sheet": "assets/mugen/sheets/mugen-dmc-trish-arumikan.png",
+   "meta": "assets/mugen/meta/mugen-dmc-trish-arumikan.json",
+   "portrait": "assets/mugen/portraits/mugen-dmc-trish-arumikan.png",
+   "scale": 1.29,
+   "counts": {
+    "idle": 3,
+    "walk": 9,
+    "back": 8,
+    "jump": 7,
+    "lp": 4,
+    "hp": 7,
+    "kick": 8,
+    "special": 5,
+    "block": 2,
+    "hurt": 2,
+    "ko": 1,
+    "win": 6,
+    "taunt": 5
+   },
+   "actions": {
+    "idle": 0,
+    "walk": 20,
+    "back": 21,
+    "jump": 41,
+    "lp": 200,
+    "hp": 210,
+    "kick": 230,
+    "special": 1000,
+    "block": 150,
+    "hurt": 5000,
+    "ko": 5100,
+    "win": 181,
+    "taunt": 195
+   },
+   "sprite_bytes": 878932,
+   "sff_bytes": 2365799,
+   "air_file": "Trish.air",
+   "sff_file": "Trish.sff",
+   "def_file": "Trish/Trish.def",
+   "palette": "embedded_palette_356_v1",
+   "source": {
+    "archive": "Devil May Cry packs (M.U.G.E.N Archive)",
+    "url": "https://mugenarchive.com/forums/downloads.php?do=cat&id=423-devil-may-cry",
+    "folder": "DMC_Trish_Arumikan"
+   },
+   "series": "DMC",
+   "moveSheet": "assets/mugen/moves/mugen-dmc-trish-arumikan.png",
+   "moveAnims": {
+    "sp1": {
+     "row": 0,
+     "from": 0,
+     "to": 3,
+     "fps": 12,
+     "extra": true
+    },
+    "sp2": {
+     "row": 1,
+     "from": 0,
+     "to": 4,
+     "fps": 12,
+     "extra": true
+    },
+    "sup1": {
+     "row": 2,
+     "from": 0,
+     "to": 4,
+     "fps": 12,
+     "extra": true
+    },
+    "sup2": {
+     "row": 3,
+     "from": 0,
+     "to": 5,
+     "fps": 12,
+     "extra": true
+    }
+   },
+   "extraMoves": {
+    "qcbK": {
+     "anim": "sp1",
+     "name": "Special Move"
+    },
+    "hcfP": {
+     "anim": "sp2",
+     "name": "Special Move 2"
+    },
+    "superP": {
+     "anim": "sup1",
+     "name": "Super Move"
+    },
+    "superK": {
+     "anim": "sup2",
+     "name": "Super Move 2"
+    }
+   }
+  },
+  {
+   "id": "mugen-dmc-dante-shin-mako",
+   "name": "DANTE SJVC (SHIN MAKO)",
+   "folder": "DMC_Dante_ShinMako",
+   "source_file": "Devil May Cry packs (M.U.G.E.N Archive)",
+   "collection": "mugen",
+   "origin": "M.U.G.E.N Archive (mirror downloads)",
+   "tagline": "DMC pack \u00b7 DMC_Dante_ShinMako folder \u00b7 13 mapped poses.",
+   "sheet": "assets/mugen/sheets/mugen-dmc-dante-shin-mako.png",
+   "meta": "assets/mugen/meta/mugen-dmc-dante-shin-mako.json",
+   "portrait": "assets/mugen/portraits/mugen-dmc-dante-shin-mako.png",
+   "scale": 1.1,
+   "counts": {
+    "idle": 10,
+    "walk": 10,
+    "back": 7,
+    "jump": 8,
+    "lp": 10,
+    "hp": 9,
+    "kick": 10,
+    "special": 12,
+    "block": 1,
+    "hurt": 2,
+    "ko": 1,
+    "win": 8,
+    "taunt": 6
+   },
+   "actions": {
+    "idle": 0,
+    "walk": 20,
+    "back": 21,
+    "jump": 41,
+    "lp": 200,
+    "hp": 210,
+    "kick": 220,
+    "special": 1000,
+    "block": 150,
+    "hurt": 5000,
+    "ko": 5100,
+    "win": 181,
+    "taunt": 195
+   },
+   "sprite_bytes": 4802136,
+   "sff_bytes": 8699463,
+   "air_file": "Dante.air",
+   "sff_file": "Dante.sff",
+   "def_file": "Dante/Dante.def",
+   "palette": "sff_v2_palettes",
+   "source": {
+    "archive": "Devil May Cry packs (M.U.G.E.N Archive)",
+    "url": "https://mugenarchive.com/forums/downloads.php?do=cat&id=423-devil-may-cry",
+    "folder": "DMC_Dante_ShinMako"
+   },
+   "series": "DMC",
+   "moveSheet": "assets/mugen/moves/mugen-dmc-dante-shin-mako.png",
+   "moveAnims": {
+    "sp3": {
+     "row": 0,
+     "from": 0,
+     "to": 6,
+     "fps": 12,
+     "extra": true
+    },
+    "sup1": {
+     "row": 1,
+     "from": 0,
+     "to": 11,
+     "fps": 12,
+     "extra": true
+    },
+    "sup2": {
+     "row": 2,
+     "from": 0,
+     "to": 3,
+     "fps": 12,
+     "extra": true
+    }
+   },
+   "extraMoves": {
+    "rising": {
+     "anim": "sp3",
+     "name": "Special Move 3"
+    },
+    "superP": {
+     "anim": "sup1",
+     "name": "Super Move"
+    },
+    "superK": {
+     "anim": "sup2",
+     "name": "Teleport"
+    }
+   }
+  },
+  {
+   "id": "mugen-dmc-lady-betalille",
+   "name": "LADY (BETALILLE)",
+   "folder": "DMC_Lady_Betalille",
+   "source_file": "Devil May Cry packs (M.U.G.E.N Archive)",
+   "collection": "mugen",
+   "origin": "M.U.G.E.N Archive (mirror downloads)",
+   "tagline": "DMC pack \u00b7 DMC_Lady_Betalille folder \u00b7 13 mapped poses.",
+   "sheet": "assets/mugen/sheets/mugen-dmc-lady-betalille.png",
+   "meta": "assets/mugen/meta/mugen-dmc-lady-betalille.json",
+   "portrait": "assets/mugen/portraits/mugen-dmc-lady-betalille.png",
+   "scale": 1.28,
+   "counts": {
+    "idle": 2,
+    "walk": 4,
+    "back": 4,
+    "jump": 1,
+    "lp": 2,
+    "hp": 3,
+    "kick": 4,
+    "special": 6,
+    "block": 1,
+    "hurt": 1,
+    "ko": 1,
+    "win": 6,
+    "taunt": 2
+   },
+   "actions": {
+    "idle": 0,
+    "walk": 20,
+    "back": 21,
+    "jump": 41,
+    "lp": 200,
+    "hp": 210,
+    "kick": 230,
+    "special": 6000,
+    "block": 150,
+    "hurt": 5000,
+    "ko": 5100,
+    "win": 180,
+    "taunt": 195
+   },
+   "sprite_bytes": 6744922,
+   "sff_bytes": 11511390,
+   "air_file": "Lady.air",
+   "sff_file": "Lady.sff",
+   "def_file": "Lady/Lady.def",
+   "palette": "embedded_palette_5_v1",
+   "source": {
+    "archive": "Devil May Cry packs (M.U.G.E.N Archive)",
+    "url": "https://mugenarchive.com/forums/downloads.php?do=cat&id=423-devil-may-cry",
+    "folder": "DMC_Lady_Betalille"
+   },
+   "series": "DMC",
+   "cns_actions": {
+    "lp": {
+     "state": 200,
+     "anim": 200
+    },
+    "hp": {
+     "state": 210,
+     "anim": 210
+    },
+    "kick": {
+     "state": 230,
+     "anim": 230
+    },
+    "special": {
+     "state": 6000,
+     "anim": 6000
+    }
+   },
+   "moveSheet": "assets/mugen/moves/mugen-dmc-lady-betalille.png",
+   "moveAnims": {
+    "sp1": {
+     "row": 0,
+     "from": 0,
+     "to": 4,
+     "fps": 12,
+     "extra": true
+    }
+   },
+   "extraMoves": {
+    "qcbK": {
+     "anim": "sp1",
+     "name": "Last Resort"
+    }
+   }
+  },
+  {
+   "id": "mugen-dmc-nelo-angelo",
+   "name": "NELO ANGELO (BETALILLE)",
+   "folder": "DMC_Nelo_Angelo",
+   "source_file": "Devil May Cry packs (M.U.G.E.N Archive)",
+   "collection": "mugen",
+   "origin": "M.U.G.E.N Archive (mirror downloads)",
+   "tagline": "DMC pack \u00b7 DMC_Nelo_Angelo folder \u00b7 13 mapped poses.",
+   "sheet": "assets/mugen/sheets/mugen-dmc-nelo-angelo.png",
+   "meta": "assets/mugen/meta/mugen-dmc-nelo-angelo.json",
+   "portrait": "assets/mugen/portraits/mugen-dmc-nelo-angelo.png",
+   "scale": 1.26,
+   "counts": {
+    "idle": 1,
+    "walk": 5,
+    "back": 5,
+    "jump": 1,
+    "lp": 3,
+    "hp": 4,
+    "kick": 5,
+    "special": 3,
+    "block": 1,
+    "hurt": 1,
+    "ko": 1,
+    "win": 3,
+    "taunt": 2
+   },
+   "actions": {
+    "idle": 0,
+    "walk": 20,
+    "back": 21,
+    "jump": 41,
+    "lp": 200,
+    "hp": 210,
+    "kick": 220,
+    "special": 1000,
+    "block": 150,
+    "hurt": 5000,
+    "ko": 5100,
+    "win": 180,
+    "taunt": 195
+   },
+   "sprite_bytes": 4830791,
+   "sff_bytes": 8640656,
+   "air_file": "NA.air",
+   "sff_file": "NA.sff",
+   "def_file": "Nelo Angelo/Nelo Angelo.def",
+   "palette": "embedded_palette_0_v1",
+   "source": {
+    "archive": "Devil May Cry packs (M.U.G.E.N Archive)",
+    "url": "https://mugenarchive.com/forums/downloads.php?do=cat&id=423-devil-may-cry",
+    "folder": "DMC_Nelo_Angelo"
+   },
+   "series": "DMC",
+   "moveSheet": "assets/mugen/moves/mugen-dmc-nelo-angelo.png",
+   "moveAnims": {
+    "sup1": {
+     "row": 0,
+     "from": 0,
+     "to": 4,
+     "fps": 12,
+     "extra": true
+    }
+   },
+   "extraMoves": {
+    "superP": {
+     "anim": "sup1",
+     "name": "Super Move"
+    }
+   }
+  },
+  {
+   "id": "mugen-dmc-dante-jus",
+   "name": "DANTE JUS (PROTOZOARK)",
+   "folder": "DMC_Dante_JUS",
+   "source_file": "Devil May Cry packs (M.U.G.E.N Archive)",
+   "collection": "mugen",
+   "origin": "M.U.G.E.N Archive (mirror downloads)",
+   "tagline": "DMC pack \u00b7 DMC_Dante_JUS folder \u00b7 13 mapped poses.",
+   "sheet": "assets/mugen/sheets/mugen-dmc-dante-jus.png",
+   "meta": "assets/mugen/meta/mugen-dmc-dante-jus.json",
+   "portrait": "assets/mugen/portraits/mugen-dmc-dante-jus.png",
+   "scale": 1.38,
+   "counts": {
+    "idle": 6,
+    "walk": 8,
+    "back": 8,
+    "jump": 1,
+    "lp": 4,
+    "hp": 9,
+    "kick": 10,
+    "special": 10,
+    "block": 2,
+    "hurt": 1,
+    "ko": 2,
+    "win": 1,
+    "taunt": 6
+   },
+   "actions": {
+    "idle": 0,
+    "walk": 20,
+    "back": 21,
+    "jump": 41,
+    "lp": 400,
+    "hp": 210,
+    "kick": 220,
+    "special": 1000,
+    "block": 150,
+    "hurt": 5000,
+    "ko": 5100,
+    "win": 180,
+    "taunt": 195
+   },
+   "sprite_bytes": 26854641,
+   "sff_bytes": 28723258,
+   "air_file": "Dante.air",
+   "sff_file": "Dante.sff",
+   "def_file": "Dante/Dante.def",
+   "palette": "sff_v2_palettes",
+   "source": {
+    "archive": "Devil May Cry packs (M.U.G.E.N Archive)",
+    "url": "https://mugenarchive.com/forums/downloads.php?do=cat&id=423-devil-may-cry",
+    "folder": "DMC_Dante_JUS"
+   },
+   "series": "DMC",
+   "moveSheet": "assets/mugen/moves/mugen-dmc-dante-jus.png",
+   "moveAnims": {
+    "sup1": {
+     "row": 0,
+     "from": 0,
+     "to": 6,
+     "fps": 12,
+     "extra": true
+    },
+    "sup2": {
+     "row": 1,
+     "from": 0,
+     "to": 6,
+     "fps": 12,
+     "extra": true
+    }
+   },
+   "extraMoves": {
+    "superP": {
+     "anim": "sup1",
+     "name": "Super Move"
+    },
+    "superK": {
+     "anim": "sup2",
+     "name": "Kamehameha Kaiokenx20"
+    }
+   }
+  },
+  {
+   "id": "mugen-dmc-vergil-resentone",
+   "name": "VERGIL (RESENTONE)",
+   "folder": "DMC_Vergil_Resentone",
+   "source_file": "Devil May Cry packs (M.U.G.E.N Archive)",
+   "collection": "mugen",
+   "origin": "M.U.G.E.N Archive (mirror downloads)",
+   "tagline": "DMC pack \u00b7 DMC_Vergil_Resentone folder \u00b7 13 mapped poses.",
+   "sheet": "assets/mugen/sheets/mugen-dmc-vergil-resentone.png",
+   "meta": "assets/mugen/meta/mugen-dmc-vergil-resentone.json",
+   "portrait": "assets/mugen/portraits/mugen-dmc-vergil-resentone.png",
+   "scale": 0.9,
+   "counts": {
+    "idle": 10,
+    "walk": 10,
+    "back": 8,
+    "jump": 8,
+    "lp": 10,
+    "hp": 10,
+    "kick": 10,
+    "special": 12,
+    "block": 1,
+    "hurt": 2,
+    "ko": 1,
+    "win": 8,
+    "taunt": 6
+   },
+   "actions": {
+    "idle": 0,
+    "walk": 20,
+    "back": 21,
+    "jump": 41,
+    "lp": 200,
+    "hp": 210,
+    "kick": 320,
+    "special": 1000,
+    "block": 150,
+    "hurt": 5000,
+    "ko": 5100,
+    "win": 181,
+    "taunt": 195
+   },
+   "sprite_bytes": 10204841,
+   "sff_bytes": 26630973,
+   "air_file": "Vergil.air",
+   "sff_file": "Vergil.sff",
+   "def_file": "Vergil/Vergil.def",
+   "palette": "sff_v2_palettes",
+   "source": {
+    "archive": "Devil May Cry packs (M.U.G.E.N Archive)",
+    "url": "https://mugenarchive.com/forums/downloads.php?do=cat&id=423-devil-may-cry",
+    "folder": "DMC_Vergil_Resentone"
+   },
+   "series": "DMC",
+   "cns_actions": {
+    "lp": {
+     "state": 200,
+     "anim": 200
+    },
+    "hp": {
+     "state": 210,
+     "anim": 210
+    },
+    "kick": {
+     "state": 220,
+     "anim": 320
+    }
+   },
+   "moveSheet": "assets/mugen/moves/mugen-dmc-vergil-resentone.png",
+   "moveAnims": {
+    "sp1": {
+     "row": 0,
+     "from": 0,
+     "to": 11,
+     "fps": 12,
+     "extra": true
+    },
+    "sp2": {
+     "row": 1,
+     "from": 0,
+     "to": 11,
+     "fps": 12,
+     "extra": true
+    },
+    "sp3": {
+     "row": 2,
+     "from": 0,
+     "to": 11,
+     "fps": 12,
+     "extra": true
+    },
+    "sup1": {
+     "row": 3,
+     "from": 0,
+     "to": 7,
+     "fps": 12,
+     "extra": true
+    }
+   },
+   "extraMoves": {
+    "qcbK": {
+     "anim": "sp1",
+     "name": "Lunar Phase"
+    },
+    "hcfP": {
+     "anim": "sp2",
+     "name": "Special Move 2"
+    },
+    "rising": {
+     "anim": "sp3",
+     "name": "Rising Sun"
+    },
+    "superP": {
+     "anim": "sup1",
+     "name": "Super Move"
     }
    }
   }

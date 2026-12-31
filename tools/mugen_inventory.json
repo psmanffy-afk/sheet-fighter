@@ -4358,12 +4358,65 @@
      "status": "added"
     }
    ]
+  },
+  "Devil May Cry packs (M.U.G.E.N Archive)": {
+   "listed": 11,
+   "attempted": 11,
+   "added": 11,
+   "skipped": 0,
+   "skip_codes": {},
+   "packs": [
+    {
+     "folder": "DMC_Cliff_Dante",
+     "status": "added"
+    },
+    {
+     "folder": "DMC_Dante_Alexlexus",
+     "status": "added"
+    },
+    {
+     "folder": "DMC_Dante_Bugya",
+     "status": "added"
+    },
+    {
+     "folder": "DMC_Dante_JUS",
+     "status": "added"
+    },
+    {
+     "folder": "DMC_Dante_ShinMako",
+     "status": "added"
+    },
+    {
+     "folder": "DMC_Lady_Betalille",
+     "status": "added"
+    },
+    {
+     "folder": "DMC_Nelo_Angelo",
+     "status": "added"
+    },
+    {
+     "folder": "DMC_Nero_CaWO4",
+     "status": "added"
+    },
+    {
+     "folder": "DMC_Trish_Arumikan",
+     "status": "added"
+    },
+    {
+     "folder": "DMC_Vergil_Bugya",
+     "status": "added"
+    },
+    {
+     "folder": "DMC_Vergil_Resentone",
+     "status": "added"
+    }
+   ]
   }
  },
  "totals": {
-  "listed": 812,
-  "attempted": 812,
-  "added": 762,
+  "listed": 823,
+  "attempted": 823,
+  "added": 773,
   "skipped": 50
  }
 }

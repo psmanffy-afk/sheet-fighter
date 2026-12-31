@@ -41,7 +41,7 @@ version's look to a rugen folder:
 - **Roster portraits.** Every installed pack gets `rugen_art.png`, the
   browser's 260x144 portrait (`assets/kofa/portraits/<id>.png`,
   `assets/mugen/portraits/<id>.png`) from the same sheets the browser's
-  roster and gallery use (1,011 + 762 files, all 260x144). After
+  roster and gallery use (1,011 + 773 files, all 260x144). After
   `rugen verify` on the 16-pack sample root, all 16 cache manifests carry an
   `art` file (`art.webp` for 15 packs, `art.png` for one); the cached art of
   `kofa-akari` and `mugen-cvs-ken-ex` has the same 260x144 pixels as the
@@ -86,8 +86,17 @@ was installed and checked on its own later (2026-12-31) with the same command:
 `warn`, 183 states, 1,404 controllers, 10 sprite MB, 3,000-frame soak with
 0 simulation warnings (warnings: 1 AIR frame names sprite 9999,0 which is
 missing from the SFF, and unsupported controllers `bindtotarget` x1,
-`displaytoclipboard` x3, `envcolor` x14). The totals below now cover 1,773
-packs (1,011 KOFA + 762 M.U.G.E.N).
+`displaytoclipboard` x3, `envcolor` x14). The 11 Devil May Cry packs
+(`mugen-dmc-*`) were installed together into the same scratch root on
+2026-12-31 and checked with `tools/rugen_game.py verify` (with the checked-in
+`tools/browser_libs/lib` runtime): 9 `warn` and 2 `broken`. `mugen-dmc-nero-cawo4`
+loads (53 states, 318 controllers, 46 sprite MB) after the exporter included
+its `.def`-named command file `N.cmd.txt`; its soak is `broken` (stuck in
+state 195 for 1801 frames, 200 simulation warnings, 25 frames name sprites
+missing from its SFF). `mugen-dmc-dante-alexlexus` is `broken` (stuck in state
+1400 for 1801 frames, 22 simulation warnings, 1220 frames name sprites missing
+from its SFF, unsupported `envcolor` x2). The totals below now cover 1,784
+packs (1,011 KOFA + 773 M.U.G.E.N).
 
 `rugen verify` returns `verified` only for a pack with no warning at all.
 No pack reached that level: every pack shows at least one warning, mostly
@@ -102,8 +111,8 @@ Results with the installer as delivered (`tools/rugen_game.py install`):
 | Collection | Packs | `warn` | `broken` | timeout / error |
 | --- | --- | --- | --- | --- |
 | KOFA | 1,011 | 1,011 | 0 | 0 |
-| M.U.G.E.N | 762 | 745 | 17 | 0 |
-| **Total** | **1,773** | **1,756** | **17** | **0** |
+| M.U.G.E.N | 773 | 754 | 19 | 0 |
+| **Total** | **1,784** | **1,765** | **19** | **0** |
 
 ### Def cleanup in the installer
 
@@ -117,10 +126,11 @@ missing files, while rugen refuses to load the pack.
 `install_mugen` in `tools/rugen_game.py` now comments out `[Files]` lines
 whose file is not in the zip (`stN`, and `cns` when a usable `st` file
 stays). `stcommon` is never touched because it comes from rugen's `data/`
-folder. With this cleanup, 102 of the 119 packs load and pass the soak:
-1,756 of 1,773 packs (99.0 %) are at `warn`.
+folder. With this cleanup, 102 of the 119 packs load and pass the soak. With
+the later Reimu and Devil May Cry packs included, 1,765 of 1,784 packs
+(98.9 %) are at `warn`.
 
-### The 17 packs that stay `broken`
+### The 19 packs that stay `broken`
 
 15 packs are missing a required file (`cmd`, `cns`/`st` or `sprite`) in the
 source archive. They cannot run in M.U.G.E.N either:
@@ -147,6 +157,14 @@ source archive. They cannot run in M.U.G.E.N either:
 
 - `mugen-mvc-spiral-ex`: simulation panicked at frame 370 (state 1410 / 420)
 - `mugen-mvc-strider-hiryu-2`: simulation panicked at frame 924 (state 1465 / 50)
+
+2 Devil May Cry packs load but stall during the soak and stay `broken`:
+
+- `mugen-dmc-nero-cawo4`: stuck in state 195 for 1801 frames, 200 simulation
+  warnings, 25 frames name sprites missing from its SFF
+- `mugen-dmc-dante-alexlexus`: stuck in state 1400 for 1801 frames, 22
+  simulation warnings, 1220 frames name sprites missing from its SFF,
+  unsupported `envcolor` x2
 
 rugen refuses `broken` packs in `play` unless `--force` is given.
 

@@ -7,8 +7,9 @@ All stage inputs and outputs default to the work directory build/mugen/
 Stages:
   list     Remote archive listings (RAR4 header walk + one RAR5 merge pass).
   extract  Stream-extract every listed pack into the pack layout (RAR4/RAR5
-           via --access; ZIP packs from their checked-in archive.org member
-           listing via tools/fetch_mugenarchive.py).
+           via --access; M.U.G.E.N Archive ZIP member packs from their
+           checked-in archive.org listing and PACKSET mirror packs from their
+           checked-in mirror listing via tools/fetch_mugenarchive.py).
   import   Build assets/mugen/{sheets,meta,portraits,index.json} + js/mugen-roster.js.
   inventory Rebuild tools/mugen_listed_packs.json and tools/mugen_inventory.json from raw
            listings (work/listings if present, else checked-in tools/listings) + manifest + skip reasons.
@@ -205,11 +206,11 @@ def stage_extract(args, work, access, packs):
            '--resume', '--workers', args.drive_workers]
     add_io_args(cmd, drive_conf)
     run(cmd)
-    for archive in archives_by_format('ZIP'):
+    for archive in archives_by_format('ZIP') + archives_by_format('PACKSET'):
         name = archive['name']
         listing_file = archive.get('listing_file')
         if not listing_file:
-            raise SystemExit(f'ZIP archive {name!r} has no listing_file in tools/mugen_archives.json')
+            raise SystemExit(f'{archive["format"]} archive {name!r} has no listing_file in tools/mugen_archives.json')
         zip_listing = listings / listing_file
         if not zip_listing.exists():
             zip_listing = TOOLS / 'listings' / listing_file
@@ -229,7 +230,7 @@ def stage_import(args, packs):
 def stage_inventory(work):
     cmd = [sys.executable, TOOLS / 'build_mugen_inventory.py']
     listings = work / 'listings'
-    zip_listings = [a['listing_file'] for a in archives_by_format('ZIP')]
+    zip_listings = [a['listing_file'] for a in archives_by_format('ZIP') + archives_by_format('PACKSET')]
     raw_names = (*RAR4_LISTINGS.values(), DRIVE_LISTING, *zip_listings)
     raw_files = [listings / name for name in raw_names]
     checked_in = TOOLS / 'listings'

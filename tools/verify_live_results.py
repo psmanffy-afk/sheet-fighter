@@ -2,10 +2,10 @@
 """Check the live proof records for every roster collection.
 
 Frozen SFA3 baseline rows and the 16 legacy rows are checked unchanged, the
-M.U.G.E.N attack rows are checked for all 762 M.U.G.E.N fighters, and the
-persistent browser pose proof is checked for all 1,778 roster fighters:
+M.U.G.E.N attack rows are checked for all 773 M.U.G.E.N fighters, and the
+persistent browser pose proof is checked for all 1,789 roster fighters:
 
-  M.U.G.E.N  762 rows in shots/mugen/live-results.json `pose_results`
+  M.U.G.E.N  773 rows in shots/mugen/live-results.json `pose_results`
   KOFA     1,011 rows in shots/kofa/live-results.json `pose_results`
   SFA3         5 rows in shots/sfa/live-results.json `pose_results`
 
@@ -46,7 +46,7 @@ DATA_JS = ROOT / 'js/data.js'
 EXPECTED_SFA = 5
 EXPECTED_SFA_LIVE_ROWS = 20
 EXPECTED_KOFA = 1011
-EXPECTED_MUGEN = 762
+EXPECTED_MUGEN = 773
 EXPECTED_ROSTER = EXPECTED_SFA + EXPECTED_KOFA + EXPECTED_MUGEN
 EXPECTED_POSE_ROWS = EXPECTED_ROSTER
 EXPECTED_LIVE_JPEGS = 6 * EXPECTED_MUGEN + 3 * EXPECTED_KOFA + 3 * EXPECTED_SFA
@@ -55,6 +55,9 @@ EXPECTED_EARLY_LIVE_IDS_SHA256 = '1f6e5d6527bd3a5b7932390b9978cee899c42be4d4e73a
 EXPECTED_EARLY_LIVE_JSON_SHA256 = 'ebf2d836b8cd59bd76873dd022e1adc4c31271dc743510efcfdb78e38b5e0530'
 EXPECTED_PRIOR_LIVE_ROWS = 729
 EXPECTED_PRIOR_LIVE_JSON_SHA256 = 'd79e99f0ff33218c4c4d8855362011847f278cde8af0561aec7c93854ea377cb'
+EXPECTED_PRIOR_MUGEN_ROWS = 762
+EXPECTED_PRIOR_MUGEN_ATTACK_SHA256 = '14a319e1cdad81924cba7e4981806867d7f5ca6491d728227ea6bfc978ad0653'
+EXPECTED_PRIOR_MUGEN_POSE_SHA256 = '8b957a1f089b9a0e4c7aa533efe76b0df1f22dc3c612819d971d9c38eea70c54'
 # Rows recorded before 2026-12-16 use the earlier balance (special cost 50 /
 # 134 damage, super 235 damage) and have no balance_epoch field. Rows written by
 # the current live harness are self-describing with balance_epoch
@@ -268,6 +271,12 @@ def verify_mugen_live():
         json.dumps(prior, separators=(',', ':'), ensure_ascii=False).encode()
     ).hexdigest()
     assert prior_json_hash == EXPECTED_PRIOR_LIVE_JSON_SHA256, 'prior 729 live rows changed'
+    prior_mugen = results[:EXPECTED_PRIOR_MUGEN_ROWS]
+    assert len(prior_mugen) == EXPECTED_PRIOR_MUGEN_ROWS, 'prior 762 live rows are missing'
+    prior_mugen_hash = hashlib.sha256(
+        json.dumps(prior_mugen, separators=(',', ':'), ensure_ascii=False).encode()
+    ).hexdigest()
+    assert prior_mugen_hash == EXPECTED_PRIOR_MUGEN_ATTACK_SHA256, 'prior 762 live rows changed'
     seen = set()
     for row in results:
         fid = row['fighter']
@@ -309,6 +318,12 @@ def verify_mugen_live():
         check_shot(super_.get('shot'), seen, MUGEN_SHOT_PREFIX, f'mugen-live_{fid}_super.jpg')
     assert len(seen) == 3 * len(chars), f'{len(seen)} live shots for {len(chars)} fighters'
     mugen_pose_rows = verify_pose_proof(live, chars, 'mugen', MUGEN_SHOT_PREFIX, seen)
+    prior_pose = mugen_pose_rows[:EXPECTED_PRIOR_MUGEN_ROWS]
+    assert len(prior_pose) == EXPECTED_PRIOR_MUGEN_ROWS, 'prior 762 pose rows are missing'
+    prior_pose_hash = hashlib.sha256(
+        json.dumps(prior_pose, separators=(',', ':'), ensure_ascii=False).encode()
+    ).hexdigest()
+    assert prior_pose_hash == EXPECTED_PRIOR_MUGEN_POSE_SHA256, 'prior 762 pose rows changed'
     assert len(seen) == 6 * len(chars), f'{len(seen)} live+pose shots for {len(chars)} fighters'
     shot_files = list(MUGEN_SHOTS.glob('*.jpg'))
     assert len(shot_files) == 6 * len(chars), \

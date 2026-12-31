@@ -26,6 +26,7 @@ import argparse
 import concurrent.futures
 import io
 import json
+import posixpath
 import re
 import sys
 import time
@@ -539,7 +540,8 @@ def build_atlas(rows):
 def load_source_bytes(collection, entry):
     """Return the pack bytes (and the importer download path for KOFA)."""
     if collection == 'mugen':
-        folder = im.find_pack_folder(M_PACKS, entry['folder'], entry.get('archive'))
+        folder = im.find_pack_folder(
+            M_PACKS, entry['folder'], entry.get('archive') or entry.get('source_file'))
         data, _ = im.pack_zip(folder)
         return data
     name = Path(entry.get('source_file') or f"{entry['id']}.zip").name
@@ -574,13 +576,26 @@ def read_pack(collection, entry):
     else:
         acts = ik.parse_air(air_text)
         sff = ik.open_sff(zf.read(sff_name))
+    cmd_names = set()
+    for name in zf.namelist():
+        if name.lower().endswith('.cmd'):
+            cmd_names.add(name)
+    if collection == 'mugen':
+        def_name = chosen.get('def')
+        if def_name:
+            names_lower = {n.lower(): n for n in zf.namelist()}
+            def_text = zf.read(def_name).decode('latin1', 'replace')
+            for match in re.finditer(r'(?im)^\s*cmd\s*=\s*([^;\r\n]+)', def_text):
+                target = ik.resolve_member(posixpath.dirname(def_name), match.group(1), names_lower)
+                if target:
+                    cmd_names.add(target)
     cmd_texts = []
     state_texts = []
     for name in zf.namelist():
         low = name.lower()
-        if low.endswith('.cmd'):
+        if name in cmd_names:
             cmd_texts.append(normalize_text(decode_pack_text(zf.read(name))))
-        elif low.endswith(('.cns', '.st')):
+        if low.endswith(('.cns', '.st')):
             state_texts.append(normalize_text(decode_pack_text(zf.read(name))))
     return zf, acts, sff, cmd_texts, state_texts
 
@@ -746,13 +761,17 @@ def run_collection(collection, args):
 
 
 def main():
+    global M_PACKS
     parser = argparse.ArgumentParser()
     parser.add_argument('--collection', choices=['kofa', 'mugen', 'all'], required=True)
     parser.add_argument('--workers', type=int, default=4)
     parser.add_argument('--only', action='append', default=[])
     parser.add_argument('--limit', type=int, default=0)
     parser.add_argument('--force', action='store_true')
+    parser.add_argument('--packs-dir', type=Path, default=M_PACKS,
+                        help='extracted M.U.G.E.N pack directory (default: tmpdownloads/newchars/extracted)')
     args = parser.parse_args()
+    M_PACKS = args.packs_dir.resolve()
     collections = ['mugen', 'kofa'] if args.collection == 'all' else [args.collection]
     failed = False
     for collection in collections:

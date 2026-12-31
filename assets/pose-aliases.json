@@ -16709,6 +16709,296 @@
     "evidence": "all frames of win are exact frames of hp (pixel-identical shared frames, not row reuse)"
    }
   ],
+  "mugen-dmc-cliff-dante": [
+   {
+    "poses": [
+     "block",
+     "taunt"
+    ],
+    "kind": "row-reuse",
+    "rows": [
+     8,
+     8
+    ],
+    "sourcePose": "block",
+    "sourceRow": 8,
+    "sourceAction": 150,
+    "originalPose": "taunt",
+    "originalRow": 12,
+    "originalAction": 195,
+    "evidence": "original taunt row 12 duplicates idle/KO/win artwork; using block row 8"
+   },
+   {
+    "poses": [
+     "walk",
+     "back"
+    ],
+    "kind": "source-art",
+    "rows": [
+     1,
+     2
+    ],
+    "actions": [
+     20,
+     21
+    ],
+    "relation": "reverse",
+    "frames": [
+     8,
+     8
+    ],
+    "evidence": "source actions 20 and 21 render the exact same frame set (reverse)"
+   },
+   {
+    "poses": [
+     "win",
+     "taunt"
+    ],
+    "kind": "row-reuse",
+    "rows": [
+     12,
+     8
+    ],
+    "sourcePose": "taunt",
+    "sourceRow": 12,
+    "sourceAction": 195,
+    "originalPose": "win",
+    "originalRow": 11,
+    "originalAction": 180,
+    "evidence": "original win row 11 duplicates idle/KO artwork; using taunt row 12"
+   }
+  ],
+  "mugen-dmc-dante-alexlexus": [
+   {
+    "poses": [
+     "walk",
+     "back"
+    ],
+    "kind": "frame-sharing",
+    "subsetPose": "walk",
+    "supersetPose": "back",
+    "rows": [
+     1,
+     2
+    ],
+    "actions": [
+     20,
+     21
+    ],
+    "frames": [
+     6,
+     8
+    ],
+    "evidence": "all frames of walk are exact frames of back (pixel-identical shared frames, not row reuse)"
+   }
+  ],
+  "mugen-dmc-dante-bugya": [
+   {
+    "poses": [
+     "block",
+     "taunt"
+    ],
+    "kind": "row-reuse",
+    "rows": [
+     8,
+     8
+    ],
+    "sourcePose": "block",
+    "sourceRow": 8,
+    "sourceAction": 150,
+    "originalPose": "taunt",
+    "originalRow": 12,
+    "originalAction": 195,
+    "evidence": "original taunt row 12 duplicates idle/KO/win artwork; using block row 8"
+   },
+   {
+    "poses": [
+     "win",
+     "taunt"
+    ],
+    "kind": "row-reuse",
+    "rows": [
+     12,
+     8
+    ],
+    "sourcePose": "taunt",
+    "sourceRow": 12,
+    "sourceAction": 195,
+    "originalPose": "win",
+    "originalRow": 11,
+    "originalAction": 181,
+    "evidence": "original win row 11 duplicates idle/KO artwork; using taunt row 12"
+   }
+  ],
+  "mugen-dmc-dante-jus": [
+   {
+    "poses": [
+     "block",
+     "taunt"
+    ],
+    "kind": "row-reuse",
+    "rows": [
+     8,
+     8
+    ],
+    "sourcePose": "block",
+    "sourceRow": 8,
+    "sourceAction": 150,
+    "originalPose": "taunt",
+    "originalRow": 12,
+    "originalAction": 195,
+    "evidence": "original taunt row 12 duplicates idle/KO/win artwork; using block row 8"
+   },
+   {
+    "poses": [
+     "walk",
+     "back"
+    ],
+    "kind": "source-art",
+    "rows": [
+     1,
+     2
+    ],
+    "actions": [
+     20,
+     21
+    ],
+    "relation": "reverse",
+    "frames": [
+     8,
+     8
+    ],
+    "evidence": "source actions 20 and 21 render the exact same frame set (reverse)"
+   },
+   {
+    "poses": [
+     "win",
+     "taunt"
+    ],
+    "kind": "row-reuse",
+    "rows": [
+     12,
+     8
+    ],
+    "sourcePose": "taunt",
+    "sourceRow": 12,
+    "sourceAction": 195,
+    "originalPose": "win",
+    "originalRow": 11,
+    "originalAction": 180,
+    "evidence": "original win row 11 duplicates idle/KO artwork; using taunt row 12"
+   }
+  ],
+  "mugen-dmc-lady-betalille": [
+   {
+    "poses": [
+     "walk",
+     "back"
+    ],
+    "kind": "source-art",
+    "rows": [
+     1,
+     2
+    ],
+    "actions": [
+     20,
+     21
+    ],
+    "relation": "reverse",
+    "frames": [
+     4,
+     4
+    ],
+    "evidence": "source actions 20 and 21 render the exact same frame set (reverse)"
+   }
+  ],
+  "mugen-dmc-nelo-angelo": [
+   {
+    "poses": [
+     "walk",
+     "back"
+    ],
+    "kind": "source-art",
+    "rows": [
+     1,
+     2
+    ],
+    "actions": [
+     20,
+     21
+    ],
+    "relation": "unordered",
+    "frames": [
+     5,
+     5
+    ],
+    "evidence": "source actions 20 and 21 render the exact same frame set (unordered)"
+   }
+  ],
+  "mugen-dmc-trish-arumikan": [
+   {
+    "poses": [
+     "block",
+     "taunt"
+    ],
+    "kind": "row-reuse",
+    "rows": [
+     8,
+     8
+    ],
+    "sourcePose": "block",
+    "sourceRow": 8,
+    "sourceAction": 150,
+    "originalPose": "taunt",
+    "originalRow": 12,
+    "originalAction": 195,
+    "evidence": "original taunt row 12 duplicates idle/KO/win artwork; using block row 8"
+   },
+   {
+    "poses": [
+     "lp",
+     "special"
+    ],
+    "kind": "frame-sharing",
+    "subsetPose": "lp",
+    "supersetPose": "special",
+    "rows": [
+     4,
+     7
+    ],
+    "actions": [
+     200,
+     1000
+    ],
+    "frames": [
+     4,
+     5
+    ],
+    "evidence": "all frames of lp are exact frames of special (pixel-identical shared frames, not row reuse)"
+   },
+   {
+    "poses": [
+     "walk",
+     "back"
+    ],
+    "kind": "frame-sharing",
+    "subsetPose": "back",
+    "supersetPose": "walk",
+    "rows": [
+     1,
+     2
+    ],
+    "actions": [
+     20,
+     21
+    ],
+    "frames": [
+     9,
+     8
+    ],
+    "evidence": "all frames of back are exact frames of walk (pixel-identical shared frames, not row reuse)"
+   }
+  ],
   "mugen-ds-anakaris": [
    {
     "poses": [
@@ -104448,6 +104738,743 @@
     11,
     0,
     4
+   ],
+   "taunt": [
+    12,
+    0,
+    5
+   ]
+  },
+  "mugen-dmc-cliff-dante": {
+   "idle": [
+    0,
+    0,
+    5
+   ],
+   "walk": [
+    1,
+    0,
+    7
+   ],
+   "back": [
+    2,
+    0,
+    7
+   ],
+   "jump": [
+    3,
+    0,
+    0
+   ],
+   "lp": [
+    4,
+    0,
+    7
+   ],
+   "hp": [
+    5,
+    0,
+    8
+   ],
+   "kick": [
+    6,
+    0,
+    9
+   ],
+   "special": [
+    7,
+    0,
+    3
+   ],
+   "block": [
+    8,
+    0,
+    1
+   ],
+   "hurt": [
+    9,
+    0,
+    0
+   ],
+   "ko": [
+    10,
+    0,
+    1
+   ],
+   "win": [
+    12,
+    0,
+    5
+   ],
+   "taunt": [
+    8,
+    0,
+    0
+   ]
+  },
+  "mugen-dmc-dante-alexlexus": {
+   "idle": [
+    0,
+    0,
+    9
+   ],
+   "walk": [
+    1,
+    0,
+    5
+   ],
+   "back": [
+    2,
+    0,
+    7
+   ],
+   "jump": [
+    3,
+    0,
+    5
+   ],
+   "lp": [
+    4,
+    0,
+    3
+   ],
+   "hp": [
+    5,
+    0,
+    6
+   ],
+   "kick": [
+    6,
+    0,
+    9
+   ],
+   "special": [
+    7,
+    0,
+    11
+   ],
+   "block": [
+    8,
+    0,
+    0
+   ],
+   "hurt": [
+    9,
+    0,
+    1
+   ],
+   "ko": [
+    10,
+    0,
+    0
+   ],
+   "win": [
+    11,
+    0,
+    7
+   ],
+   "taunt": [
+    12,
+    0,
+    4
+   ]
+  },
+  "mugen-dmc-dante-bugya": {
+   "idle": [
+    0,
+    0,
+    9
+   ],
+   "walk": [
+    1,
+    0,
+    9
+   ],
+   "back": [
+    2,
+    0,
+    6
+   ],
+   "jump": [
+    3,
+    0,
+    4
+   ],
+   "lp": [
+    4,
+    0,
+    9
+   ],
+   "hp": [
+    5,
+    0,
+    9
+   ],
+   "kick": [
+    6,
+    0,
+    9
+   ],
+   "special": [
+    7,
+    0,
+    11
+   ],
+   "block": [
+    8,
+    0,
+    0
+   ],
+   "hurt": [
+    9,
+    0,
+    1
+   ],
+   "ko": [
+    10,
+    0,
+    0
+   ],
+   "win": [
+    12,
+    0,
+    5
+   ],
+   "taunt": [
+    8,
+    0,
+    0
+   ]
+  },
+  "mugen-dmc-dante-jus": {
+   "idle": [
+    0,
+    0,
+    5
+   ],
+   "walk": [
+    1,
+    0,
+    7
+   ],
+   "back": [
+    2,
+    0,
+    7
+   ],
+   "jump": [
+    3,
+    0,
+    0
+   ],
+   "lp": [
+    4,
+    0,
+    3
+   ],
+   "hp": [
+    5,
+    0,
+    8
+   ],
+   "kick": [
+    6,
+    0,
+    9
+   ],
+   "special": [
+    7,
+    0,
+    9
+   ],
+   "block": [
+    8,
+    0,
+    1
+   ],
+   "hurt": [
+    9,
+    0,
+    0
+   ],
+   "ko": [
+    10,
+    0,
+    1
+   ],
+   "win": [
+    12,
+    0,
+    5
+   ],
+   "taunt": [
+    8,
+    0,
+    0
+   ]
+  },
+  "mugen-dmc-dante-shin-mako": {
+   "idle": [
+    0,
+    0,
+    9
+   ],
+   "walk": [
+    1,
+    0,
+    9
+   ],
+   "back": [
+    2,
+    0,
+    6
+   ],
+   "jump": [
+    3,
+    0,
+    7
+   ],
+   "lp": [
+    4,
+    0,
+    9
+   ],
+   "hp": [
+    5,
+    0,
+    8
+   ],
+   "kick": [
+    6,
+    0,
+    9
+   ],
+   "special": [
+    7,
+    0,
+    11
+   ],
+   "block": [
+    8,
+    0,
+    0
+   ],
+   "hurt": [
+    9,
+    0,
+    1
+   ],
+   "ko": [
+    10,
+    0,
+    0
+   ],
+   "win": [
+    11,
+    0,
+    6
+   ],
+   "taunt": [
+    12,
+    4,
+    5
+   ]
+  },
+  "mugen-dmc-lady-betalille": {
+   "idle": [
+    0,
+    0,
+    1
+   ],
+   "walk": [
+    1,
+    0,
+    3
+   ],
+   "back": [
+    2,
+    0,
+    3
+   ],
+   "jump": [
+    3,
+    0,
+    0
+   ],
+   "lp": [
+    4,
+    0,
+    1
+   ],
+   "hp": [
+    5,
+    0,
+    2
+   ],
+   "kick": [
+    6,
+    0,
+    3
+   ],
+   "special": [
+    7,
+    0,
+    5
+   ],
+   "block": [
+    8,
+    0,
+    0
+   ],
+   "hurt": [
+    9,
+    0,
+    0
+   ],
+   "ko": [
+    10,
+    0,
+    0
+   ],
+   "win": [
+    11,
+    0,
+    5
+   ],
+   "taunt": [
+    12,
+    1,
+    1
+   ]
+  },
+  "mugen-dmc-nelo-angelo": {
+   "idle": [
+    0,
+    0,
+    0
+   ],
+   "walk": [
+    1,
+    0,
+    4
+   ],
+   "back": [
+    2,
+    0,
+    4
+   ],
+   "jump": [
+    3,
+    0,
+    0
+   ],
+   "lp": [
+    4,
+    0,
+    2
+   ],
+   "hp": [
+    5,
+    0,
+    3
+   ],
+   "kick": [
+    6,
+    0,
+    4
+   ],
+   "special": [
+    7,
+    0,
+    2
+   ],
+   "block": [
+    8,
+    0,
+    0
+   ],
+   "hurt": [
+    9,
+    0,
+    0
+   ],
+   "ko": [
+    10,
+    0,
+    0
+   ],
+   "win": [
+    11,
+    0,
+    2
+   ],
+   "taunt": [
+    12,
+    0,
+    1
+   ]
+  },
+  "mugen-dmc-nero-cawo4": {
+   "idle": [
+    0,
+    0,
+    4
+   ],
+   "walk": [
+    1,
+    0,
+    9
+   ],
+   "back": [
+    2,
+    0,
+    7
+   ],
+   "jump": [
+    3,
+    0,
+    5
+   ],
+   "lp": [
+    4,
+    0,
+    6
+   ],
+   "hp": [
+    5,
+    0,
+    9
+   ],
+   "kick": [
+    6,
+    0,
+    9
+   ],
+   "special": [
+    7,
+    0,
+    11
+   ],
+   "block": [
+    8,
+    0,
+    0
+   ],
+   "hurt": [
+    9,
+    0,
+    0
+   ],
+   "ko": [
+    10,
+    0,
+    0
+   ],
+   "win": [
+    11,
+    0,
+    7
+   ],
+   "taunt": [
+    12,
+    3,
+    4
+   ]
+  },
+  "mugen-dmc-trish-arumikan": {
+   "idle": [
+    0,
+    0,
+    2
+   ],
+   "walk": [
+    1,
+    0,
+    8
+   ],
+   "back": [
+    2,
+    0,
+    7
+   ],
+   "jump": [
+    3,
+    0,
+    6
+   ],
+   "lp": [
+    4,
+    0,
+    3
+   ],
+   "hp": [
+    5,
+    0,
+    6
+   ],
+   "kick": [
+    6,
+    0,
+    7
+   ],
+   "special": [
+    7,
+    0,
+    4
+   ],
+   "block": [
+    8,
+    0,
+    1
+   ],
+   "hurt": [
+    9,
+    0,
+    1
+   ],
+   "ko": [
+    10,
+    0,
+    0
+   ],
+   "win": [
+    11,
+    1,
+    4
+   ],
+   "taunt": [
+    8,
+    0,
+    1
+   ]
+  },
+  "mugen-dmc-vergil-bugya": {
+   "idle": [
+    0,
+    0,
+    9
+   ],
+   "walk": [
+    1,
+    0,
+    9
+   ],
+   "back": [
+    2,
+    0,
+    7
+   ],
+   "jump": [
+    3,
+    0,
+    3
+   ],
+   "lp": [
+    4,
+    0,
+    9
+   ],
+   "hp": [
+    5,
+    0,
+    9
+   ],
+   "kick": [
+    6,
+    0,
+    9
+   ],
+   "special": [
+    7,
+    0,
+    11
+   ],
+   "block": [
+    8,
+    0,
+    0
+   ],
+   "hurt": [
+    9,
+    0,
+    1
+   ],
+   "ko": [
+    10,
+    0,
+    0
+   ],
+   "win": [
+    11,
+    0,
+    7
+   ],
+   "taunt": [
+    12,
+    0,
+    5
+   ]
+  },
+  "mugen-dmc-vergil-resentone": {
+   "idle": [
+    0,
+    0,
+    9
+   ],
+   "walk": [
+    1,
+    0,
+    9
+   ],
+   "back": [
+    2,
+    0,
+    7
+   ],
+   "jump": [
+    3,
+    0,
+    7
+   ],
+   "lp": [
+    4,
+    0,
+    9
+   ],
+   "hp": [
+    5,
+    0,
+    9
+   ],
+   "kick": [
+    6,
+    0,
+    9
+   ],
+   "special": [
+    7,
+    0,
+    11
+   ],
+   "block": [
+    8,
+    0,
+    0
+   ],
+   "hurt": [
+    9,
+    0,
+    1
+   ],
+   "ko": [
+    10,
+    0,
+    0
+   ],
+   "win": [
+    11,
+    0,
+    7
    ],
    "taunt": [
     12,

@@ -150,15 +150,15 @@ function neutralTicks(match, count, prevRef, onTick = null) {
 
 // ---------- 1. roster and metadata checks ----------
 
-if (ROSTER.length !== 1778) fail(`roster count ${ROSTER.length} != 1778`);
+if (ROSTER.length !== 1789) fail(`roster count ${ROSTER.length} != 1789`);
 const counts = { sfa: 0, kofa: 0, mugen: 0 };
 for (const char of ROSTER) {
   if (char.collection === 'mugen') counts.mugen += 1;
   else if (char.collection === 'kofa') counts.kofa += 1;
   else counts.sfa += 1;
 }
-if (counts.sfa !== 5 || counts.kofa !== 1011 || counts.mugen !== 762) {
-  fail(`collection counts ${JSON.stringify(counts)} != 5/1011/762`);
+if (counts.sfa !== 5 || counts.kofa !== 1011 || counts.mugen !== 773) {
+  fail(`collection counts ${JSON.stringify(counts)} != 5/1011/773`);
 }
 for (const [name, want] of Object.entries(POSE_EXTRA_CONTRACT)) {
   const tpl = EXTRA_POSES[name];

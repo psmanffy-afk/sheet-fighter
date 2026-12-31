@@ -1098,6 +1098,22 @@
    "packs": [
     "Reimu Hakurei"
    ]
+  },
+  "Devil May Cry packs (M.U.G.E.N Archive)": {
+   "listed": 11,
+   "packs": [
+    "DMC_Cliff_Dante",
+    "DMC_Dante_Alexlexus",
+    "DMC_Dante_Bugya",
+    "DMC_Dante_JUS",
+    "DMC_Dante_ShinMako",
+    "DMC_Lady_Betalille",
+    "DMC_Nelo_Angelo",
+    "DMC_Nero_CaWO4",
+    "DMC_Trish_Arumikan",
+    "DMC_Vergil_Bugya",
+    "DMC_Vergil_Resentone"
+   ]
   }
  }
 }

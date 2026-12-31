@@ -221,6 +221,10 @@ ROW_OVERRIDES = {
     #     is only the super-flash face close-up; action 225 is the full-body
     #     arms-forward special clip.
     'mugen-mvc-onslaught': {'jump': 0, 'block': 0, 'special': 225},
+    # Devil May Cry mirror packs.
+    #   Dante (Bugya): action 210's frames are only sword effect particles with
+    #     no fighter body; action 204 is the clear big-sword slash clip.
+    'mugen-dmc-dante-bugya': {'hp': 204},
 }
 
 # Rows whose primary hitbox action is a helper/weapon overlay (the source
@@ -237,6 +241,9 @@ ROW_COMPOSITES = {
 # lime/magenta glitch colors.
 PALETTE_OVERRIDES = {
     'mugen-mvd-etrigan': 729,
+    # Trish (Arumikan): embedded palette 296 renders the sprite in flat yellow;
+    # palette 356 is the authored blue/white outfit palette.
+    'mugen-dmc-trish-arumikan': 356,
 }
 
 
@@ -330,7 +337,7 @@ def find_pack_folder(packs_dir, folder, archive=None):
         candidates.insert(0, packs_dir / 'chars_raw' / 'chars' / folder)
     elif archive and 'Google Drive' in archive or archive == 'SvC Ultimate MUGEN Roster -1084 Slots- by@XDeathwingSilenceX.rar':
         candidates = [p / 'chars' / folder for p in packs_dir.glob('drive_raw/*')] + candidates
-    elif archive and any(a['name'] == archive and a['format'] == 'ZIP' for a in ARCHIVE_REGISTRY):
+    elif archive and any(a['name'] == archive and a['format'] in ('ZIP', 'PACKSET') for a in ARCHIVE_REGISTRY):
         candidates.insert(0, packs_dir / 'mugenarchive' / folder)
     for root in sorted(packs_dir.iterdir()) if packs_dir.exists() else []:
         if root.is_dir() and root.name != folder:
@@ -351,10 +358,38 @@ def find_pack_folder(packs_dir, folder, archive=None):
     raise ImportErrorForPack(f'ambiguous pack folder: {folder}')
 
 
+def def_cmd_files(folder, files):
+    """Return existing `.def` `cmd =` targets outside PACK_EXTENSIONS.
+
+    Some packs name their command file with a different extension (for
+    example `N.cmd.txt` or `Trish_cmd.cns`). M.U.G.E.N resolves the path
+    relative to the `.def`, and rugen refuses to load a pack when the named
+    file is absent from the zip.
+    """
+    by_rel = {p.relative_to(folder).as_posix().lower(): p
+              for p in folder.rglob('*') if p.is_file()}
+    wanted = set()
+    for path in files:
+        if path.suffix.lower() != '.def':
+            continue
+        rel_def = path.relative_to(folder).as_posix()
+        text = path.read_text('latin1', 'replace')
+        for match in re.finditer(r'(?im)^\s*cmd\s*=\s*([^;\r\n]+)', text):
+            rel = match.group(1).strip().strip('"').replace('\\', '/')
+            target = posixpath.normpath(posixpath.join(posixpath.dirname(rel_def), rel))
+            found = by_rel.get(target.lower())
+            if found is not None:
+                wanted.add(found)
+    return wanted
+
+
 def pack_zip(folder):
     files = [p for p in sorted(folder.rglob('*')) if p.is_file() and p.suffix.lower() in PACK_EXTENSIONS]
     if not files:
         raise ImportErrorForPack(f'no M.U.G.E.N files in {folder.name}')
+    extra = def_cmd_files(folder, files) - set(files)
+    if extra:
+        files = sorted(set(files) | extra, key=lambda p: p.relative_to(folder).as_posix())
     buf = io.BytesIO()
     with zipfile.ZipFile(buf, 'w', zipfile.ZIP_DEFLATED) as zf:
         for path in files:

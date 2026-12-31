@@ -24,7 +24,12 @@ and M.U.G.E.N fighters. This repository holds two editions:
   [Reimu Hakurei V3.0 by Boo Gamers (M.U.G.E.N Archive)](https://mugenarchive.com/forums/downloads.php?do=file&id=223014-reimu-hakurei-v3-0-boo-gamers)
   (its file bytes come from the
   [M.U.G.E.N Archive rollback backup](https://archive.org/details/mugen-archive-nov-9-2026-backup-files)
-  because mugenarchive.com refuses this network with HTTP 403)
+  because mugenarchive.com refuses this network with HTTP 403),
+  [Devil May Cry packs (M.U.G.E.N Archive DMC category)](https://mugenarchive.com/forums/downloads.php?do=cat&id=423-devil-may-cry)
+  - 11 packs (Dante, Vergil, Nero, Lady, Trish, Nelo Angelo) listed in
+  [tools/listings/mugenarchive_dmc.json](tools/listings/mugenarchive_dmc.json);
+  their file bytes come from MediaFire, Google Drive and Doom Joshua Boy
+  mirrors because mugenarchive.com refuses this network with HTTP 403
 - UI art: [HoloUI by Wenrexa](https://wenrexa.itch.io/holoui) and
   [pixel bars by BDragon1727](https://bdragon1727.itch.io/basic-pixel-health-bar-and-scroll-bar)
 

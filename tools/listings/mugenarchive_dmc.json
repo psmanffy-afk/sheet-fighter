@@ -1,0 +1,154 @@
+{
+ "note": "Pack listing for the Devil May Cry mirror set. The M.U.G.E.N Archive Devil May Cry category page (source.site_url) refuses this network with Cloudflare HTTP 403, so the archive bytes were fetched from public mirror downloads: MediaFire file pages, Google Drive files from the Mugenation PXZ and Mugen Free For All DMC lists, and the Doom Joshua Boy resource page for Vergil (Bugya). Each pack records host, stable source URL, byte size, MD5 and SHA-256. The M.A. file page URL is recorded only for the three packs whose page ID was confirmed; the other packs are listed under the DMC category page only.",
+ "archive": "Devil May Cry packs (M.U.G.E.N Archive)",
+ "source": {
+  "site": "M.U.G.E.N Archive",
+  "site_url": "https://mugenarchive.com/forums/downloads.php?do=cat&id=423-devil-may-cry",
+  "site_http_status": 403,
+  "observed_utc": "2026-12-31",
+  "mirror_collections": [
+   "https://mugenfreeforall.com/topic/48721-devil-may-cry",
+   "https://mugen.doomjoshuaboy.com/"
+  ]
+ },
+ "total": 251394807,
+ "folders": [
+  "DMC_Cliff_Dante",
+  "DMC_Dante_Alexlexus",
+  "DMC_Dante_Bugya",
+  "DMC_Dante_JUS",
+  "DMC_Dante_ShinMako",
+  "DMC_Lady_Betalille",
+  "DMC_Nelo_Angelo",
+  "DMC_Nero_CaWO4",
+  "DMC_Trish_Arumikan",
+  "DMC_Vergil_Bugya",
+  "DMC_Vergil_Resentone"
+ ],
+ "packs": [
+  {
+   "folder": "DMC_Dante_Bugya",
+   "character": "Dante (Bugya)",
+   "file": "dante120324.zip",
+   "format": "ZIP",
+   "bytes": 11838024,
+   "sha256": "03c81b07f6f2c5e01b6401f7c28c43b9bab9c45ef4d391757d41fbe833fe85f9",
+   "md5": "6a5b7886db9a5c0c41a5d74861b3fa83",
+   "host": "MediaFire",
+   "url": "https://www.mediafire.com/file/1tow19x7kg0yn6l/x/file"
+  },
+  {
+   "folder": "DMC_Vergil_Bugya",
+   "character": "Vergil (Bugya)",
+   "file": "vergil.zip",
+   "format": "ZIP",
+   "bytes": 10542693,
+   "sha256": "c0edd99e28c77f7331dfc56e85352488f5e06fddac23b5da9e3673f6028f7a1d",
+   "md5": "82b4af315fec909cdb1c5753639bfb74",
+   "host": "Doom Joshua Boy",
+   "url": "https://mugen.doomjoshuaboy.com/resources/vergil.392/download",
+   "site_url": "https://mugenarchive.com/forums/downloads.php?do=file&id=951-vergil-bugya"
+  },
+  {
+   "folder": "DMC_Nero_CaWO4",
+   "character": "Nero (CaWO4)",
+   "file": "nero.zip",
+   "format": "ZIP",
+   "bytes": 6194670,
+   "sha256": "df26a430b7ce307951a82a370af42c8051ce490e02068f801da38fd2cc17c35e",
+   "md5": "cbadebfc6aa5e527f1f6a19e2e1283de",
+   "host": "MediaFire",
+   "url": "https://www.mediafire.com/file/3aal3ml24eh8zrd/x/file",
+   "site_url": "https://mugenarchive.com/forums/downloads.php?do=file&id=1682-nero-cawo4"
+  },
+  {
+   "folder": "DMC_Dante_Alexlexus",
+   "character": "Dante (Alexlexus)",
+   "file": "dante_alexlexus.zip",
+   "format": "RAR4",
+   "bytes": 7081738,
+   "sha256": "014066e9669177fd3e49c4a00a80c6171f007c283e8815bbd48f0db028752053",
+   "md5": "ecd96e24c1b52feb98db508ca78ace95",
+   "host": "MediaFire",
+   "url": "https://www.mediafire.com/file/ghcqp68pjjcjalq/x/file",
+   "site_url": "https://mugenarchive.com/forums/downloads.php?do=file&id=218825-dante-alexlexus-zeckle-laxxe23-wanted"
+  },
+  {
+   "folder": "DMC_Cliff_Dante",
+   "character": "Dante DMC1 (Cliff-A)",
+   "file": "cliff_dante.zip",
+   "format": "RAR4",
+   "bytes": 76949293,
+   "sha256": "9d44b2faefe8605f51d4142485d6faa3ea548fa8aced0597ee99a98b2ecedc26",
+   "md5": "7964f9136412aace00e8802cda9d9a6e",
+   "host": "MediaFire",
+   "url": "https://www.mediafire.com/file/v9wxxia1ogo1yb2/x/file"
+  },
+  {
+   "folder": "DMC_Trish_Arumikan",
+   "character": "Trish (Arumikan)",
+   "file": "trish_arumikan.zip",
+   "format": "RAR4",
+   "bytes": 1409814,
+   "sha256": "d779579fc6ac97688c60d21c4590c549354215834a8c9ce7e0fcd6d520e770ad",
+   "md5": "3a20f05c26beaa82a5eaf325d8f45011",
+   "host": "MediaFire",
+   "url": "https://www.mediafire.com/file/id8xaycrd7icq0t/x/file"
+  },
+  {
+   "folder": "DMC_Dante_ShinMako",
+   "character": "Dante SJVC (Shin Mako)",
+   "file": "dante_shinmako.zip",
+   "format": "RAR4",
+   "bytes": 9909301,
+   "sha256": "abb1dbc221fa85acc94373962be35927222532ebea67a66c5898148d478ee653",
+   "md5": "e485d635817f5576358e09f88c04d0c7",
+   "host": "MediaFire",
+   "url": "https://www.mediafire.com/file/416lozvvrxw2gdv/x/file"
+  },
+  {
+   "folder": "DMC_Lady_Betalille",
+   "character": "Lady (Betalille)",
+   "file": "Lady.zip",
+   "format": "ZIP",
+   "bytes": 13360756,
+   "sha256": "e4b41412f32aa6d8229001805a35a5e41ad3bbaa812cac52f2ad756a432f6298",
+   "md5": "069846d8befb9205e24d05078ac25786",
+   "host": "Google Drive",
+   "url": "https://drive.google.com/file/d/17KVfuMpYx4jff7pd650Tg-ZLaozurYFj/view"
+  },
+  {
+   "folder": "DMC_Nelo_Angelo",
+   "character": "Nelo Angelo (Betalille)",
+   "file": "Nelo Angelo.rar",
+   "format": "RAR5",
+   "bytes": 12714834,
+   "sha256": "3b33532f3733fb287502fb55485e2d0661f2489ccd4432558fb666d7e7872a61",
+   "md5": "71ee1b81746ece3fa0382ae3812e85b3",
+   "host": "Google Drive",
+   "url": "https://drive.google.com/file/d/1loV8Chd4tYsTIqaMnDQ-qqTa29UVIjBU/view"
+  },
+  {
+   "folder": "DMC_Dante_JUS",
+   "character": "Dante JUS (Protozoark)",
+   "file": "Dante.rar",
+   "format": "RAR5",
+   "bytes": 69090385,
+   "sha256": "4577e30e1ca8c62f3bc0ffc7712e6d32913b3d77a39cfa85901f0ba6352098ca",
+   "md5": "a0108a556eabf95a11c7269f397b1fca",
+   "host": "Google Drive",
+   "url": "https://drive.google.com/file/d/1MaevgyLVHeNKmlczIsVKtJ0uybPqtN2-/view"
+  },
+  {
+   "folder": "DMC_Vergil_Resentone",
+   "character": "Vergil (Resentone)",
+   "file": "Vergil.zip",
+   "format": "ZIP",
+   "bytes": 32303299,
+   "sha256": "6abe8261ad5764693eeb0dd5a7a00b3752cec1e6b9b38122d65807131eeaf06a",
+   "md5": "ff3f9437aebc8f4ca55cd49c9c24d995",
+   "host": "Google Drive",
+   "url": "https://drive.google.com/file/d/1lztARL9418xYZNm1l3DbInB8UxNkXRkd/view"
+  }
+ ]
+}
