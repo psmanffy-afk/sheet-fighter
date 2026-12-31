@@ -4345,12 +4345,25 @@
      "window_complete": true
     }
    }
+  },
+  "Reimu_Hakurei_V3_0.zip (M.U.G.E.N Archive)": {
+   "listed": 1,
+   "attempted": 1,
+   "added": 1,
+   "skipped": 0,
+   "skip_codes": {},
+   "packs": [
+    {
+     "folder": "Reimu Hakurei",
+     "status": "added"
+    }
+   ]
   }
  },
  "totals": {
-  "listed": 811,
-  "attempted": 811,
-  "added": 761,
+  "listed": 812,
+  "attempted": 812,
+  "added": 762,
   "skipped": 50
  }
 }

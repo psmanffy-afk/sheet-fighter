@@ -73,11 +73,13 @@ The browser game in the repository root stays as it is.
      `tmpdownloads/kofa/zips` when present. Missing zips are downloaded from
      the Drive file ids in `assets/kofa/index.json` (this is the default;
      `--no-download-kofa` turns it off).
-   - **M.U.G.E.N packs** (761): zipped from already extracted pack folders,
+   - **M.U.G.E.N packs** (762): zipped from already extracted pack folders,
      default `tmpdownloads/newchars/extracted`. Pass `--mugen-packs DIR` for
-     another folder. The three source archives are listed in
+     another folder. The four source archives are listed in
      `tools/mugen_archives.json`; the installer cannot fetch them, so without
-     those packs only the KOFA roster installs.
+     those packs only the KOFA roster installs. The M.U.G.E.N Archive pack
+     (`mugen-th-reimu-hakurei`) is looked up in `mugenarchive/<folder>` under
+     the packs folder, the layout written by `tools/fetch_mugenarchive.py`.
    - `--ids id1,id2` installs chosen packs instead of `--chars`.
 
    Every installed pack gets `rugen_art.png`, the browser version's portrait

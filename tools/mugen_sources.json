@@ -5293,5 +5293,12 @@
   "folder": "MVC_Onslaught",
   "series": "MVC",
   "archive": "put in chars\u00b2.rar"
+ },
+ {
+  "id": "mugen-th-reimu-hakurei",
+  "name": "REIMU HAKUREI",
+  "folder": "Reimu Hakurei",
+  "series": "TH",
+  "archive": "Reimu_Hakurei_V3_0.zip (M.U.G.E.N Archive)"
  }
 ]

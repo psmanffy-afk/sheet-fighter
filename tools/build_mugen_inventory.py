@@ -4,7 +4,8 @@
 Inputs (all checked in):
   tools/mugen_archives.json     archive metadata / archive order (single owner)
   tools/listings/                raw listing JSON from the list stage:
-    rar4_put_in_chars2.json, rar4_chars.json, drive_r5.json
+    rar4_put_in_chars2.json, rar4_chars.json, drive_r5.json and
+    mugenarchive_reimu.json (ZIP member listing of the M.U.G.E.N Archive pack)
   tools/mugen_sources.json      exact added-pack manifest
   tools/mugen_skip_reasons.json observed reason + evidence for each skipped pack
 
@@ -102,6 +103,28 @@ def derive_listed_from_raw(raw_dir, registry_path=REGISTRY):
             derived['archives'][name] = {
                 'listed': len(folders), 'packs': sorted(folders), 'listing': listing,
             }
+        elif archive['format'] == 'ZIP':
+            filename = archive.get('listing_file')
+            if not filename:
+                errors.append(f'missing ZIP listing_file for {name}')
+                continue
+            path = raw_dir / filename
+            if not path.exists():
+                errors.append(f'missing ZIP listing {path}')
+                continue
+            data = load_json(path)
+            if data.get('archive') != name:
+                errors.append(f'ZIP listing archive mismatch: {filename}')
+                continue
+            folders = set()
+            for e in data.get('entries', []):
+                parts = re.split(r'[\\/]', e.get('name', ''))
+                if len(parts) >= 2 and parts[0]:
+                    folders.add(parts[0])
+            if sorted(data.get('folders', [])) != sorted(folders):
+                errors.append(f'ZIP listing folders do not match entries: {filename}')
+                continue
+            derived['archives'][name] = {'listed': len(folders), 'packs': sorted(folders)}
         else:
             errors.append(f'unsupported archive format for {name}: {archive["format"]}')
             continue

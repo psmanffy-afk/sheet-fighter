@@ -315,6 +315,18 @@
     "evidence": "tools/listings/drive_r5.json -> host_error; mirrored in tools/mugen_listed_packs.json and tools/mugen_inventory.json listing.host_error"
    },
    "extraction": "Google Drive Range requests with the confirm cookie (NID passed via --cookie-file at runtime, never checked in). Mini RAR5 archives (RAR5 signature + clean main header + selected file blocks + computed CRC end block) extracted with tools/bin/unrar. Of the 156 listed folders, 106 are added: the prior 80 plus 26 of the 72 newly listed folders (25 extracted in the resumed pass and BAOM extracted in a retry probe; all 26 imported 13/13 rows with 0 fallback rows and live-proof rows). The other 50 are skipped with observed evidence: the 4 prior skips plus 46 new folders whose extraction requests failed with HTTP 200 2,040-byte 'Google Drive - Quota exceeded' HTML after 160 Range attempts each (exact request_range, timestamps and body SHA-256 recorded in tools/mugen_skip_reasons.json; no pack files obtained). The later 360-second patient listing window confirmed the host refusal persisted at byte 2,285,827,888, so no new packs became reachable. Every listed folder is accounted for in tools/mugen_inventory.json."
+  },
+  {
+   "name": "Reimu_Hakurei_V3_0.zip (M.U.G.E.N Archive)",
+   "url": "https://archive.org/download/mugen-archive-nov-9-2026-backup-files/Reimu_Hakurei_V3_0.zip",
+   "format": "ZIP",
+   "origin": "M.U.G.E.N Archive (rollback backup)",
+   "host": "Internet Archive",
+   "site_url": "https://mugenarchive.com/forums/downloads.php?do=file&id=223014-reimu-hakurei-v3-0-boo-gamers",
+   "archive_bytes": 85601975,
+   "listing_file": "mugenarchive_reimu.json",
+   "listing_scope": "Member listing of the 25 files in the 85,601,975-byte ZIP (single folder 'Reimu Hakurei') from the Internet Archive item mugen-archive-nov-9-2026-backup-files, the M.U.G.E.N Archive rollback backup posted by its administrator. The M.U.G.E.N Archive page for the file (site_url) refuses this network with Cloudflare HTTP 403, so the file bytes come from that backup item (SHA-256 recorded in tools/listings/mugenarchive_reimu.json).",
+   "extraction": "Archive.org serves each ZIP member separately; tools/fetch_mugenarchive.py downloads the 22 importer files (.def/.air/.sff/.cns/.st/.cmd/.act) and skips the 122.9 MB sound bank, the .jpg artwork and the moveset .txt. The pack is the full Reimu Hakurei V3.0 character by Boo Gamers: 13 mapped poses with no fallback rows."
   }
  ]
 }

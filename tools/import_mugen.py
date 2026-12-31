@@ -1,9 +1,11 @@
 #!/usr/bin/env python3
 """Import M.U.G.E.N packs extracted from the linked archives.
 
-Input packs are extracted from all three linked archives: MediaFire's
-`put in chars².rar` and `chars.rar` (RAR4) and the Google Drive SvC roster RAR5
-archive. Pass the extracted-packs directory with `--packs-dir` (the default
+Input packs are extracted from all linked archives: MediaFire's
+`put in chars².rar` and `chars.rar` (RAR4), the Google Drive SvC roster RAR5
+archive and the M.U.G.E.N Archive ZIP `Reimu_Hakurei_V3_0.zip` (fetched by
+tools/fetch_mugenarchive.py into `<packs>/mugenarchive/<folder>`). Pass the
+extracted-packs directory with `--packs-dir` (the default
 `build/mugen/extracted` is the layout used by tools/run_mugen_pipeline.py).
 Each pack is read from its local folder with the same .def/.air/.sff pipeline
 as the KOFA roster: the 13 animations are packed into one PNG atlas with a
@@ -328,6 +330,8 @@ def find_pack_folder(packs_dir, folder, archive=None):
         candidates.insert(0, packs_dir / 'chars_raw' / 'chars' / folder)
     elif archive and 'Google Drive' in archive or archive == 'SvC Ultimate MUGEN Roster -1084 Slots- by@XDeathwingSilenceX.rar':
         candidates = [p / 'chars' / folder for p in packs_dir.glob('drive_raw/*')] + candidates
+    elif archive and any(a['name'] == archive and a['format'] == 'ZIP' for a in ARCHIVE_REGISTRY):
+        candidates.insert(0, packs_dir / 'mugenarchive' / folder)
     for root in sorted(packs_dir.iterdir()) if packs_dir.exists() else []:
         if root.is_dir() and root.name != folder:
             candidates.append(root / folder)

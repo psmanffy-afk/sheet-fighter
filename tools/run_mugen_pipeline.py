@@ -6,7 +6,9 @@ All stage inputs and outputs default to the work directory build/mugen/
 
 Stages:
   list     Remote archive listings (RAR4 header walk + one RAR5 merge pass).
-  extract  Stream-extract every listed pack into the pack layout.
+  extract  Stream-extract every listed pack into the pack layout (RAR4/RAR5
+           via --access; ZIP packs from their checked-in archive.org member
+           listing via tools/fetch_mugenarchive.py).
   import   Build assets/mugen/{sheets,meta,portraits,index.json} + js/mugen-roster.js.
   inventory Rebuild tools/mugen_listed_packs.json and tools/mugen_inventory.json from raw
            listings (work/listings if present, else checked-in tools/listings) + manifest + skip reasons.
@@ -21,7 +23,7 @@ Stages:
            uploads.
   verify   Check the KOFA/SFA3 locks, exact M.U.G.E.N manifest, fallback-free
            sprites/poses, and all live browser proof rows plus live pose proof
-           rows (intro/crouch/run rendered frames) for all 1,777 fighters.
+           rows (intro/crouch/run rendered frames) for all 1,778 fighters.
 
 Archive metadata (URL/format/origin) is read only from tools/mugen_archives.json.
 Per-archive listed/attempted/added/skipped accounting lives in
@@ -203,6 +205,18 @@ def stage_extract(args, work, access, packs):
            '--resume', '--workers', args.drive_workers]
     add_io_args(cmd, drive_conf)
     run(cmd)
+    for archive in archives_by_format('ZIP'):
+        name = archive['name']
+        listing_file = archive.get('listing_file')
+        if not listing_file:
+            raise SystemExit(f'ZIP archive {name!r} has no listing_file in tools/mugen_archives.json')
+        zip_listing = listings / listing_file
+        if not zip_listing.exists():
+            zip_listing = TOOLS / 'listings' / listing_file
+        if not zip_listing.exists():
+            raise SystemExit(f'missing checked-in ZIP listing for {name!r}')
+        run([sys.executable, TOOLS / 'fetch_mugenarchive.py',
+             '--listing', zip_listing, '--dest', packs / 'mugenarchive'])
 
 
 def stage_import(args, packs):
@@ -215,12 +229,14 @@ def stage_import(args, packs):
 def stage_inventory(work):
     cmd = [sys.executable, TOOLS / 'build_mugen_inventory.py']
     listings = work / 'listings'
-    raw_files = [listings / name for name in (*RAR4_LISTINGS.values(), DRIVE_LISTING)]
+    zip_listings = [a['listing_file'] for a in archives_by_format('ZIP')]
+    raw_names = (*RAR4_LISTINGS.values(), DRIVE_LISTING, *zip_listings)
+    raw_files = [listings / name for name in raw_names]
     checked_in = TOOLS / 'listings'
     if all(p.exists() for p in raw_files):
         cmd += ['--raw-listings-dir', listings]
         log(f'inventory: rebuilding listed packs from raw listings in {listings}')
-    elif all((checked_in / name).exists() for name in (*RAR4_LISTINGS.values(), DRIVE_LISTING)):
+    elif all((checked_in / name).exists() for name in raw_names):
         cmd += ['--raw-listings-dir', checked_in]
         log(f'inventory: rebuilding listed packs from checked-in raw listings in {checked_in}')
     else:
@@ -286,7 +302,8 @@ def stage_live(args, work):
             pose_targets_by_collection[collection] = targets
     if not live_targets and not pose_targets_by_collection:
         cleanup_live_relay_jsons()
-        log('live stage: all 1,777 roster fighters already have live/pose proof rows')
+        log(f'live stage: all {sum(len(v) for v in (load_collection_records(c) for c in ("mugen", "kofa", "sfa")))} '
+            'roster fighters already have live/pose proof rows')
         return
     if args.live_input:
         if pose_targets_by_collection:

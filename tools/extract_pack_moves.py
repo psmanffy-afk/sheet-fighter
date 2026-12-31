@@ -113,6 +113,15 @@ FALLBACK_NAMES = {
     'sup1': 'Super Move',
     'sup2': 'Super Move 2',
 }
+# Per-pack display names for slots whose source CMD label clean_name() rejects
+# (a word read as motion notation, or the word "air"). Only listed packs use
+# these; all other packs keep the generic heuristic.
+NAME_OVERRIDES = {
+    'mugen-th-reimu-hakurei': {
+        'qcbK': 'Big Hakurei Amulet',
+        'rising': 'Ying Yang Ball Air',
+    },
+}
 
 
 _CJK_GLUE_RE = re.compile(r'[A-Za-z][\u3041-\u30ff\u3400-\u9fff]|[\u3041-\u30ff\u3400-\u9fff][A-Za-z]')
@@ -646,7 +655,11 @@ def process_one(job):
         cand, frames = item
         rows.append((slot, frames))
         move_anims[slot] = {'row': len(rows) - 1, 'from': 0, 'to': len(frames) - 1, 'fps': 12, 'extra': True}
-        extra_moves[move_id] = {'anim': slot, 'name': clean_name(cand['label'], cand['cmd'], FALLBACK_NAMES[slot])}
+        name_override = NAME_OVERRIDES.get(entry['id'], {}).get(move_id)
+        extra_moves[move_id] = {
+            'anim': slot,
+            'name': name_override or clean_name(cand['label'], cand['cmd'], FALLBACK_NAMES[slot]),
+        }
         sources[slot] = {
             'state': cand['state'], 'action': cand['anim'], 'command': cand['cmd_text'],
             'power': cand['power'], 'super': cand['super'],

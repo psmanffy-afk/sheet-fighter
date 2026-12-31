@@ -1230,4 +1230,5 @@ export const POSE_FIXES = {
   "mugen-svc-duke": {"taunt": [8, 0, 0], "note": "taunt row 8 frame 0: taunt row 12 duplicates win/idle artwork; using distinct block pose from same sheet"},
   "mugen-svc-mexican-hr": {"taunt": [8, 0, 0], "note": "ko row 10 frame 0: pack has no fallen/prone row; keeping pack KO action | taunt row 8 frame 0: taunt row 12 duplicates win/idle artwork; using distinct block pose from same sheet"},
   "mugen-svc-tohno-kamen": {"win": [11, 1, 7], "note": "win row 11 frames 1-7: trimmed to drop idle/KO-identical frames"},
+  "mugen-th-reimu-hakurei": {"ko": [10, 0, 0], "win": [11, 1, 6], "note": "ko row 10 frame 0: trimmed to hold the clearest fallen knockdown frame | win row 11 frames 1-6: trimmed to drop idle/KO-identical frames"},
 };

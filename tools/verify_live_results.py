@@ -2,10 +2,10 @@
 """Check the live proof records for every roster collection.
 
 Frozen SFA3 baseline rows and the 16 legacy rows are checked unchanged, the
-M.U.G.E.N attack rows are checked for all 761 M.U.G.E.N fighters, and the
-persistent browser pose proof is checked for all 1,777 roster fighters:
+M.U.G.E.N attack rows are checked for all 762 M.U.G.E.N fighters, and the
+persistent browser pose proof is checked for all 1,778 roster fighters:
 
-  M.U.G.E.N  761 rows in shots/mugen/live-results.json `pose_results`
+  M.U.G.E.N  762 rows in shots/mugen/live-results.json `pose_results`
   KOFA     1,011 rows in shots/kofa/live-results.json `pose_results`
   SFA3         5 rows in shots/sfa/live-results.json `pose_results`
 
@@ -46,7 +46,7 @@ DATA_JS = ROOT / 'js/data.js'
 EXPECTED_SFA = 5
 EXPECTED_SFA_LIVE_ROWS = 20
 EXPECTED_KOFA = 1011
-EXPECTED_MUGEN = 761
+EXPECTED_MUGEN = 762
 EXPECTED_ROSTER = EXPECTED_SFA + EXPECTED_KOFA + EXPECTED_MUGEN
 EXPECTED_POSE_ROWS = EXPECTED_ROSTER
 EXPECTED_LIVE_JPEGS = 6 * EXPECTED_MUGEN + 3 * EXPECTED_KOFA + 3 * EXPECTED_SFA

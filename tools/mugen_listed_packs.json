@@ -1,5 +1,5 @@
 {
- "note": "Checked-in universe of pack folders returned by the remote archive listings (RAR4 full header walks and the expanded Google Drive RAR5 listing at tools/mugen_archives.json listing_scope). tools/build_mugen_inventory.py combines this universe with tools/mugen_sources.json and tools/mugen_skip_reasons.json to rebuild tools/mugen_inventory.json reproducibly.",
+ "note": "Checked-in universe of pack folders returned by the archive listings (RAR4 full header walks, the expanded Google Drive RAR5 listing and the ZIP member listing of the M.U.G.E.N Archive pack, see tools/mugen_archives.json listing_scope). tools/build_mugen_inventory.py combines this universe with tools/mugen_sources.json and tools/mugen_skip_reasons.json to rebuild tools/mugen_inventory.json reproducibly.",
  "archives": {
   "put in chars\u00b2.rar": {
    "listed": 332,
@@ -1092,6 +1092,12 @@
      "window_complete": true
     }
    }
+  },
+  "Reimu_Hakurei_V3_0.zip (M.U.G.E.N Archive)": {
+   "listed": 1,
+   "packs": [
+    "Reimu Hakurei"
+   ]
   }
  }
 }

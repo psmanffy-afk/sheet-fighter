@@ -787,11 +787,20 @@
      "Akiha Tohno",
      "Arcueid Brunestud"
     ]
+   },
+   {
+    "name": "Reimu_Hakurei_V3_0.zip (M.U.G.E.N Archive)",
+    "url": "https://archive.org/download/mugen-archive-nov-9-2026-backup-files/Reimu_Hakurei_V3_0.zip",
+    "format": "ZIP",
+    "origin": "M.U.G.E.N Archive (rollback backup)",
+    "folders": [
+     "Reimu Hakurei"
+    ]
    }
   ],
-  "expected": 761
+  "expected": 762
  },
- "count": 761,
+ "count": 762,
  "characters": [
   {
    "id": "mugen-kof-k-ultimate",
@@ -76634,6 +76643,121 @@
     "superP": {
      "anim": "sup1",
      "name": "Cyclops"
+    }
+   }
+  },
+  {
+   "id": "mugen-th-reimu-hakurei",
+   "name": "REIMU HAKUREI",
+   "folder": "Reimu Hakurei",
+   "source_file": "Reimu_Hakurei_V3_0.zip (M.U.G.E.N Archive)",
+   "collection": "mugen",
+   "origin": "M.U.G.E.N Archive (rollback backup)",
+   "tagline": "TH pack \u00b7 Reimu Hakurei folder \u00b7 13 mapped poses.",
+   "sheet": "assets/mugen/sheets/mugen-th-reimu-hakurei.png",
+   "meta": "assets/mugen/meta/mugen-th-reimu-hakurei.json",
+   "portrait": "assets/mugen/portraits/mugen-th-reimu-hakurei.png",
+   "scale": 1.41,
+   "counts": {
+    "idle": 9,
+    "walk": 8,
+    "back": 8,
+    "jump": 4,
+    "lp": 8,
+    "hp": 9,
+    "kick": 9,
+    "special": 12,
+    "block": 1,
+    "hurt": 3,
+    "ko": 2,
+    "win": 8,
+    "taunt": 6
+   },
+   "actions": {
+    "idle": 0,
+    "walk": 20,
+    "back": 21,
+    "jump": 41,
+    "lp": 200,
+    "hp": 210,
+    "kick": 220,
+    "special": 1000,
+    "block": 150,
+    "hurt": 5000,
+    "ko": 5100,
+    "win": 180,
+    "taunt": 195
+   },
+   "sprite_bytes": 1271134,
+   "sff_bytes": 3386102,
+   "air_file": "ReimuHakurei.air",
+   "sff_file": "ReimuHakurei.sff",
+   "def_file": "Reimu Hakurei.def",
+   "palette": "embedded_palette_0_v1",
+   "source": {
+    "archive": "Reimu_Hakurei_V3_0.zip (M.U.G.E.N Archive)",
+    "url": "https://archive.org/download/mugen-archive-nov-9-2026-backup-files/Reimu_Hakurei_V3_0.zip",
+    "folder": "Reimu Hakurei"
+   },
+   "series": "TH",
+   "moveSheet": "assets/mugen/moves/mugen-th-reimu-hakurei.png",
+   "moveAnims": {
+    "sp1": {
+     "row": 0,
+     "from": 0,
+     "to": 9,
+     "fps": 12,
+     "extra": true
+    },
+    "sp2": {
+     "row": 1,
+     "from": 0,
+     "to": 3,
+     "fps": 12,
+     "extra": true
+    },
+    "sp3": {
+     "row": 2,
+     "from": 0,
+     "to": 8,
+     "fps": 12,
+     "extra": true
+    },
+    "sup1": {
+     "row": 3,
+     "from": 0,
+     "to": 11,
+     "fps": 12,
+     "extra": true
+    },
+    "sup2": {
+     "row": 4,
+     "from": 0,
+     "to": 11,
+     "fps": 12,
+     "extra": true
+    }
+   },
+   "extraMoves": {
+    "qcbK": {
+     "anim": "sp1",
+     "name": "Big Hakurei Amulet"
+    },
+    "hcfP": {
+     "anim": "sp2",
+     "name": "Ying Yang Ball"
+    },
+    "rising": {
+     "anim": "sp3",
+     "name": "Ying Yang Ball Air"
+    },
+    "superP": {
+     "anim": "sup1",
+     "name": "Hakurei Combo"
+    },
+    "superK": {
+     "anim": "sup2",
+     "name": "Small Demon Binding Circle"
     }
    }
   }

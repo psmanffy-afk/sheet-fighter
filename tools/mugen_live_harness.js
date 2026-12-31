@@ -247,7 +247,9 @@
     if (!card) throw new Error(`card not found for ${id}`);
     const found = true;
     card.click();
-    await sleep(340);
+    // Pick the same fighter for both sides before the CPU auto-pick fires:
+    // the app debounces picks for 100 ms and its CPU timer is 320 ms.
+    await sleep(160);
     const card2 = await findCard(id);
     if (!card2) throw new Error(`card disappeared for ${id}`);
     card2.click();

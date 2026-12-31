@@ -41,7 +41,7 @@ version's look to a rugen folder:
 - **Roster portraits.** Every installed pack gets `rugen_art.png`, the
   browser's 260x144 portrait (`assets/kofa/portraits/<id>.png`,
   `assets/mugen/portraits/<id>.png`) from the same sheets the browser's
-  roster and gallery use (1,011 + 761 files, all 260x144). After
+  roster and gallery use (1,011 + 762 files, all 260x144). After
   `rugen verify` on the 16-pack sample root, all 16 cache manifests carry an
   `art` file (`art.webp` for 15 packs, `art.png` for one); the cached art of
   `kofa-akari` and `mugen-cvs-ken-ex` has the same 260x144 pixels as the
@@ -81,7 +81,13 @@ version's look to a rugen folder:
 Every roster id was installed into a scratch rugen root, checked with
 `rugen verify <id> --root <root>`, and removed again after the check.
 1,772 packs were checked (1,011 KOFA + 761 M.U.G.E.N), 4 workers in
-parallel, 1,236 s in total.
+parallel, 1,236 s in total. The 762nd M.U.G.E.N pack, `mugen-th-reimu-hakurei`,
+was installed and checked on its own later (2026-12-31) with the same command:
+`warn`, 183 states, 1,404 controllers, 10 sprite MB, 3,000-frame soak with
+0 simulation warnings (warnings: 1 AIR frame names sprite 9999,0 which is
+missing from the SFF, and unsupported controllers `bindtotarget` x1,
+`displaytoclipboard` x3, `envcolor` x14). The totals below now cover 1,773
+packs (1,011 KOFA + 762 M.U.G.E.N).
 
 `rugen verify` returns `verified` only for a pack with no warning at all.
 No pack reached that level: every pack shows at least one warning, mostly
@@ -96,8 +102,8 @@ Results with the installer as delivered (`tools/rugen_game.py install`):
 | Collection | Packs | `warn` | `broken` | timeout / error |
 | --- | --- | --- | --- | --- |
 | KOFA | 1,011 | 1,011 | 0 | 0 |
-| M.U.G.E.N | 761 | 744 | 17 | 0 |
-| **Total** | **1,772** | **1,755** | **17** | **0** |
+| M.U.G.E.N | 762 | 745 | 17 | 0 |
+| **Total** | **1,773** | **1,756** | **17** | **0** |
 
 ### Def cleanup in the installer
 
@@ -112,7 +118,7 @@ missing files, while rugen refuses to load the pack.
 whose file is not in the zip (`stN`, and `cns` when a usable `st` file
 stays). `stcommon` is never touched because it comes from rugen's `data/`
 folder. With this cleanup, 102 of the 119 packs load and pass the soak:
-1,755 of 1,772 packs (99.0 %) are at `warn`.
+1,756 of 1,773 packs (99.0 %) are at `warn`.
 
 ### The 17 packs that stay `broken`
 

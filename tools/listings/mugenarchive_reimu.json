@@ -1,0 +1,149 @@
+{
+ "note": "Zip member listing for the M.U.G.E.N Archive character file Reimu_Hakurei_V3_0.zip, fetched from the Internet Archive M.U.G.E.N Archive rollback backup item. The M.U.G.E.N Archive page for this file is listed in source.site_url; the site itself refuses this network with Cloudflare HTTP 403, so the file bytes come from the backup item uploaded from the M.U.G.E.N Archive rollback notice.",
+ "archive": "Reimu_Hakurei_V3_0.zip (M.U.G.E.N Archive)",
+ "source": {
+  "site_url": "https://mugenarchive.com/forums/downloads.php?do=file&id=223014-reimu-hakurei-v3-0-boo-gamers",
+  "site_title": "Reimu Hakurei V3.0 by Boo Gamers (M.U.G.E.N Archive, Touhou Project)",
+  "backup_item": "https://archive.org/details/mugen-archive-nov-9-2026-backup-files",
+  "url": "https://archive.org/download/mugen-archive-nov-9-2026-backup-files/Reimu_Hakurei_V3_0.zip",
+  "bytes": 85601975,
+  "md5": "01d1e6ba4352b7dc92ae90a2b468c86a",
+  "sha1": "7f26f4c8a9ff22d958479aea725fd71c23aa8403",
+  "sha256": "8b859c9de7803e1ab7e68a2b87d930cac074036573886abd917df7f9a1a7ca65",
+  "sha256_evidence": "https://archive.org/download/mugen-archive-nov-9-2026-backup-files/Reimu_Hakurei_V3_0.zip.SHA256.txt",
+  "site_http_status": 403,
+  "observed_utc": "2026-12-31T08:02:11Z"
+ },
+ "total": 85601975,
+ "done": true,
+ "folders": [
+  "Reimu Hakurei"
+ ],
+ "entries": [
+  {
+   "name": "Reimu Hakurei/-2-3.cns",
+   "size": 12390,
+   "modified": "2026-11-03 07:04"
+  },
+  {
+   "name": "Reimu Hakurei/1920s.act",
+   "size": 768,
+   "modified": "2015-03-31 13:07"
+  },
+  {
+   "name": "Reimu Hakurei/AliceMargatroid.act",
+   "size": 768,
+   "modified": "2015-03-31 09:13"
+  },
+  {
+   "name": "Reimu Hakurei/Donald.act",
+   "size": 768,
+   "modified": "2015-03-31 09:49"
+  },
+  {
+   "name": "Reimu Hakurei/Elsa.act",
+   "size": 768,
+   "modified": "2015-03-31 09:45"
+  },
+  {
+   "name": "Reimu Hakurei/Goodol'days.act",
+   "size": 768,
+   "modified": "2015-03-31 09:50"
+  },
+  {
+   "name": "Reimu Hakurei/MarisaKirisame.act",
+   "size": 768,
+   "modified": "2015-03-31 09:11"
+  },
+  {
+   "name": "Reimu Hakurei/Miku.act",
+   "size": 768,
+   "modified": "2015-03-31 09:55"
+  },
+  {
+   "name": "Reimu Hakurei/Rasta.act",
+   "size": 768,
+   "modified": "2015-03-31 09:43"
+  },
+  {
+   "name": "Reimu Hakurei/Reimu Hakurei.def",
+   "size": 696,
+   "modified": "2021-06-29 08:53"
+  },
+  {
+   "name": "Reimu Hakurei/Reimu's Moveset.txt",
+   "size": 933,
+   "modified": "2015-06-25 08:52"
+  },
+  {
+   "name": "Reimu Hakurei/ReimuHakurei.act",
+   "size": 768,
+   "modified": "2015-03-31 09:08"
+  },
+  {
+   "name": "Reimu Hakurei/ReimuHakurei.air",
+   "size": 60950,
+   "modified": "2026-11-03 07:04"
+  },
+  {
+   "name": "Reimu Hakurei/ReimuHakurei.cmd",
+   "size": 42643,
+   "modified": "2023-07-09 03:47"
+  },
+  {
+   "name": "Reimu Hakurei/ReimuHakurei.cns",
+   "size": 81196,
+   "modified": "2026-11-03 07:04"
+  },
+  {
+   "name": "Reimu Hakurei/ReimuHakurei.sff",
+   "size": 3386102,
+   "modified": "2023-07-30 05:30"
+  },
+  {
+   "name": "Reimu Hakurei/ReimuHakurei.snd",
+   "size": 122934437,
+   "modified": "2026-11-03 07:04"
+  },
+  {
+   "name": "Reimu Hakurei/SanaeKochiya.act",
+   "size": 768,
+   "modified": "2015-03-31 09:25"
+  },
+  {
+   "name": "Reimu Hakurei/SuikaIbuki.act",
+   "size": 768,
+   "modified": "2015-03-31 09:35"
+  },
+  {
+   "name": "Reimu Hakurei/YukariYakumo.act",
+   "size": 768,
+   "modified": "2015-03-31 09:31"
+  },
+  {
+   "name": "Reimu Hakurei/common1.cns",
+   "size": 42845,
+   "modified": "2026-11-03 07:04"
+  },
+  {
+   "name": "Reimu Hakurei/helpers.cns",
+   "size": 24153,
+   "modified": "2026-11-01 23:07"
+  },
+  {
+   "name": "Reimu Hakurei/hypers.cns",
+   "size": 20373,
+   "modified": "2026-11-01 23:06"
+  },
+  {
+   "name": "Reimu Hakurei/specials.cns",
+   "size": 22484,
+   "modified": "2023-07-09 03:42"
+  },
+  {
+   "name": "Reimu Hakurei/博麗霊夢.jpg",
+   "size": 742594,
+   "modified": "2023-07-07 09:16"
+  }
+ ]
+}

@@ -1,22 +1,25 @@
 # M.U.G.E.N archive pipeline
 
-This is the repeatable path from the three linked archives to the verified
-1,777-fighter roster: 5 SFA3 + 1,011 KOFA + 761 M.U.G.E.N archive packs
+This is the repeatable path from the linked archives to the verified
+1,778-fighter roster: 5 SFA3 + 1,011 KOFA + 762 M.U.G.E.N archive packs
 (330 from `put in chars².rar`, 323 from `chars.rar`, 108 from the Google Drive
-RAR5 archive).
+RAR5 archive, 1 from the M.U.G.E.N Archive ZIP `Reimu_Hakurei_V3_0.zip`).
 
 ## Ownership of data
 
 - `tools/mugen_archives.json` is the single owner of archive metadata:
-  name, URL, format, origin, host, archive bytes, listing/extraction scope, and
-  the Drive listing's next unlisted offset. It has no pack counts and no
-  per-pack records. Runtime MediaFire/Drive cookies and direct URLs are never
-  stored in the repo.
+  name, URL, format, origin, host, archive bytes, listing/extraction scope, the
+  ZIP archive's raw listing filename (`listing_file`), and the Drive listing's
+  next unlisted offset. It has no pack counts and no per-pack records. Runtime
+  MediaFire/Drive cookies and direct URLs are never stored in the repo.
 - `tools/listings/` holds the checked-in raw listing inputs from the list
-  stage: `rar4_put_in_chars2.json`, `rar4_chars.json`, and `drive_r5.json`. The
-  Drive file holds all 5,142 contiguous file entries, 156 folder entries, the
-  final byte offset, and every host-refusal attempt record. A fresh clone needs
-  no build outputs or scratch files to rebuild the inventory.
+  stage: `rar4_put_in_chars2.json`, `rar4_chars.json`, `drive_r5.json`, and
+  `mugenarchive_reimu.json` (the 25-member ZIP listing of `Reimu_Hakurei_V3_0.zip`
+  from the Internet Archive M.U.G.E.N Archive rollback backup item, with the
+  archive size, MD5, SHA-256 and the HTTP 403 record of the M.U.G.E.N Archive
+  site page). The Drive file holds all 5,142 contiguous file entries, 156 folder
+  entries, the final byte offset, and every host-refusal attempt record. A fresh
+  clone needs no build outputs or scratch files to rebuild the inventory.
 - `tools/mugen_listed_packs.json` is derived deterministically from
   `tools/listings/` by `tools/build_mugen_inventory.py`; it carries the checked-in
   folder universe plus the Drive listing metadata and host-error evidence.
@@ -29,28 +32,28 @@ RAR5 archive).
   status or a skipped `reason` + `evidence` (observed extensions/missing
   files/AIR fallback rows/import error). The builder fails on any unaccounted
   listed folder or stale skip entry.
-- `tools/mugen_sources.json` is the exact import manifest (761 entries).
+- `tools/mugen_sources.json` is the exact import manifest (762 entries).
   `archive_url` is not stored there; the importer reads URL/format/origin from
   `tools/mugen_archives.json`.
 - `shots/mugen/live-results.json` preserves the earlier 227 rows and the 755
   pre-existing rows unchanged in `results` and adds one live-proof row per
-  newly added fighter (now 761 M.U.G.E.N rows). The first 755 rows keep their
-  frozen 2026-12-15 values (special cost 50 / 134 damage, super 235); the six
+  newly added fighter (now 762 M.U.G.E.N rows). The first 755 rows keep their
+  frozen 2026-12-15 values (special cost 50 / 134 damage, super 235); the seven
   later rows carry `balance_epoch: "current-2026-12-16"` and record the current
   engine values (special cost 25 / 108 damage, super 240). The top-level
   `pose_results` list holds one persistent browser pose-proof row per M.U.G.E.N
   fighter for the derived `intro`, `crouch`, and `run` poses, with `pose_method`.
   Three live JPEGs per fighter (pose/special/super) and three pose-proof JPEGs
-  (intro/crouch/run) live in `shots/mugen/live/` (4,566 files total).
+  (intro/crouch/run) live in `shots/mugen/live/` (4,572 files total).
 - `shots/kofa/live-results.json` holds the persistent browser pose proof for all
   1,011 KOFA fighters in `pose_results` with `pose_method`; three pose-proof
   JPEGs per fighter (intro/crouch/run) live in `shots/kofa/live/` (3,033 files).
 - `shots/sfa/live-results.json` keeps its legacy attack rows unchanged and adds
   `pose_results` with `pose_method` for all 5 SFA3 fighters; three pose-proof
   JPEGs per fighter (intro/crouch/run) live in `shots/sfa/live/` (15 files).
-  The persistent browser pose proof therefore covers all 1,777 roster fighters
-  (761 M.U.G.E.N + 1,011 KOFA + 5 SFA3), with 5,331 pose JPEGs and 7,614 live
-  proof JPEGs in total (including 2,283 M.U.G.E.N attack JPEGs).
+  The persistent browser pose proof therefore covers all 1,778 roster fighters
+  (762 M.U.G.E.N + 1,011 KOFA + 5 SFA3), with 5,334 pose JPEGs and 7,620 live
+  proof JPEGs in total (including 2,286 M.U.G.E.N attack JPEGs).
 
 Achieved scope (asserted by `tools/verify_mugen_roster.py`):
 
@@ -59,7 +62,8 @@ Achieved scope (asserted by `tools/verify_mugen_roster.py`):
 | `put in chars².rar` | RAR4 | 332 | 332 | 330 | 2 |
 | `chars.rar` | RAR4 | 323 | 323 | 323 | 0 |
 | Drive SvC roster RAR5 | RAR5 | 156 | 156 | 108 | 48 |
-| **total** | | **811** | **811** | **761** | **50** |
+| `Reimu_Hakurei_V3_0.zip (M.U.G.E.N Archive)` | ZIP | 1 | 1 | 1 | 0 |
+| **total** | | **812** | **812** | **762** | **50** |
 
 Six previously skipped packs were salvaged and added. `KOF_Ryo 2` (its AIR
 is embedded in the `.def`, and the `anim` reference pointed at a missing file),
@@ -81,6 +85,31 @@ special=225, a full-body arms-forward clip; because win action 180 duplicates
 idle artwork, `js/pose-fixes.js` uses special row 7 for win and kick row 6 for
 taunt with a no-fallen KO note). See [`workspace-character-audit.md`](../workspace-character-audit.md)
 for the full workspace scan evidence.
+
+The 762nd pack is `Reimu Hakurei V3.0` by Boo Gamers (Touhou Project) from the
+M.U.G.E.N Archive file page `downloads.php?do=file&id=223014-reimu-hakurei-v3-0-boo-gamers`.
+The M.U.G.E.N Archive site refuses this network with Cloudflare HTTP 403, so
+the file bytes come from the M.U.G.E.N Archive rollback backup item
+`mugen-archive-nov-9-2026-backup-files` on archive.org (`Reimu_Hakurei_V3_0.zip`,
+85,601,975 bytes, MD5 `01d1e6ba4352b7dc92ae90a2b468c86a`, SHA-256
+`8b859c9de7803e1ab7e68a2b87d930cac074036573886abd917df7f9a1a7ca65` from its
+`.SHA256.txt`; recorded in `tools/listings/mugenarchive_reimu.json` and pinned
+by `verify_mugen_roster.py`). `tools/fetch_mugenarchive.py` fetches the 22
+importer files of the 25 ZIP members (`.def/.air/.sff/.cns/.st/.cmd/.act`) into
+`<packs>/mugenarchive/Reimu Hakurei`; the 122.9 MB sound bank, the `.jpg`
+artwork and the moveset `.txt` stay skipped. The import maps 13 poses with 87
+frames, 0 fallback rows, palette `embedded_palette_0_v1`, scale 1.41 (idle 0,
+walk 20, back 21, jump 41, lp 200, hp 210, kick 220, special 1000, block 150,
+hurt 5000, ko 5100, win 180, taunt 195). `tools/extract_pack_moves.py` adds
+five real moves from the source commands and states: `qcbK` Big Hakurei Amulet
+(state 1100, `sp1`), `hcfP` Ying Yang Ball (state 1200, `sp2`), `rising`
+Ying Yang Ball Air (state 1210, `sp3`), `superP` Hakurei Combo (state 3000,
+`sup1`) and `superK` Small Demon Binding Circle (state 3100, `sup2`).
+`NAME_OVERRIDES` in `tools/extract_pack_moves.py` keeps the source CMD names
+for `qcbK` and `rising`, which the generic `clean_name()` heuristic rejects
+(motion-letter prefix, `air` word). The manifest entry carries `series: "TH"`
+so the card tagline reads `TH pack · Reimu Hakurei folder · 13 mapped poses.`
+`js/pose-fixes.js` trims the KO row to 10:0 and the win row to 11:1-6.
 
 Remaining skipped packs are 2 with AIR/CNS content leaving unusable fallback
 pose rows (`MVC_Abyss`: 4 fallback rows for block/hurt/jump/ko; `MVC_Apocalypse`:
@@ -104,6 +133,8 @@ exists.
 python3 tools/run_mugen_pipeline.py --stages list --access /path/access.json
 
 # 2. Stream-extract all listed packs with Range requests + tools/bin/unrar.
+#    ZIP archives (the M.U.G.E.N Archive backup pack) are fetched member by
+#    member from archive.org by tools/fetch_mugenarchive.py (no credentials).
 python3 tools/run_mugen_pipeline.py --stages extract --access /path/access.json
 
 # 3. Import packs -> assets/mugen/{index.json,sheets,meta,portraits} + js/mugen-roster.js.
@@ -129,7 +160,7 @@ python3 tools/run_mugen_pipeline.py --stages live --live-input /path/live-new-a.
 # 7. Locked checks: KOFA 1,011, SFA3 5, exact M.U.G.E.N manifest, 0 fallbacks,
 #    all pose/frame pixels, strict pose artwork/geometry plus recorded aliases,
 #    every live row + three attack JPEGs, and every pose proof row for all
-#    1,777 fighters (rendered intro/crouch/run atlas frames) + three pose JPEGs.
+#    1,778 fighters (rendered intro/crouch/run atlas frames) + three pose JPEGs.
 python3 tools/run_mugen_pipeline.py --stages verify
 ```
 
@@ -209,7 +240,10 @@ rows in any of the three collections are all detected by the `live` stage;
 and `--collection mugen|kofa|sfa` selects the collection. Pose results merge
 into the matching `live-results.json` (`--pose-collection`). The harness uses a
 frozen long-hitstun dummy that can take hits, checks attack ids and move types,
-and measures the current declared move cost/damage. The 755 pre-existing live
+and measures the current declared move cost/damage. It selects each fighter
+through the real roster search and presses the same card twice, 160 ms apart,
+between the app's 100 ms pick debounce and its 320 ms CPU auto-pick timer, so
+Player 1 and Player 2 are both the selected fighter. The 755 pre-existing live
 rows remain frozen at their earlier balance values; the four new rows record
 current engine values with the self-describing `balance_epoch` field, and
 `verify_live_results.py` selects the expected value set from that field rather
@@ -226,6 +260,11 @@ and `run_mugen_live.mjs` also exports `preparePage`, `runBatch`, `runLive`,
 - `tools/fetch_drive_r5.py`: RAR5 remote list (`list`, `--merge-existing`,
   `--quota-window-seconds`, `--quota-max-delay`), `mini`, and range extract
   (`extract`) using mini RAR5 archives; exact-length 206 blocks only.
+- `tools/fetch_mugenarchive.py`: ZIP pack member fetch from the checked-in
+  `tools/listings/mugenarchive_reimu.json` (the M.U.G.E.N Archive rollback
+  backup item on archive.org); downloads only the `.def/.air/.sff/.cns/.st/.cmd/.act`
+  members, checks each member size against the listing, and skips the sound
+  bank, artwork and text files (`--all-members` fetches them too).
 - `tools/import_mugen.py`: `.def/.air/.sff` converter, including `.def`-embedded
   AIR actions, SFF v1 palette selection, crop-first cleaning for large
   high-resolution canvases with uniform pack downscaling, explicit row
@@ -296,7 +335,7 @@ and `run_mugen_live.mjs` also exports `preparePage`, `runBatch`, `runLive`,
 - `tools/verify_kofa_roster.py`, `tools/verify_mugen_roster.py`,
   `tools/verify_live_results.py`: locked verifiers (`bootstrap.sh` also runs
   them). `tools/verify_movesets.mjs` checks all 13 atlas pose rows and every
-  frame of every fighter (1,777 fighters, 23,101 rows, 128,964 frames) for
+  frame of every fighter (1,778 fighters, 23,114 rows, 129,051 frames) for
   valid atlas bounds, non-empty pixels and fallback-free rows, then proves
   pose correctness across all 13 rows, not just KO/win/taunt:
   - Source-row mapping: SFA3 rows must match `SFA_POSE_ROWS`; KOFA/M.U.G.E.N
@@ -362,7 +401,7 @@ and `run_mugen_live.mjs` also exports `preparePage`, `runBatch`, `runLive`,
     atlas frame rects observed through `drawImage` for intro (first two frames
     when the intro has more than one), crouch (held single frame), and run (all
     frames plus the loop wrap). The persistent proof has one row for each of
-    the 1,777 roster fighters (761 M.U.G.E.N + 1,011 KOFA + 5 SFA3);
+    the 1,778 roster fighters (762 M.U.G.E.N + 1,011 KOFA + 5 SFA3);
     `verify_live_results.py` checks those observed frames against the expected
     effective frame ranges and the three pose JPEGs.
   - Negative self-check: the verifier runs the validator on ten mutated
@@ -375,21 +414,21 @@ and `run_mugen_live.mjs` also exports `preparePage`, `runBatch`, `runLive`,
     `kofa-agni` hp/taunt, malformed catalog action (`lp: null`) on
     `kofa-agrail`, and a mutated crouch range plus run loop flag. Any accepted
     mutation fails the run.
-  - Exact coverage (2026-12-22, alias schema version 3): **1,777/1,777 fighters
-    pass** (5 SFA3, 1,011 KOFA, 761 M.U.G.E.N); **23,101/23,101 pose rows**
-    covered: **21,591** strict artwork+geometry rows, **1** geometry-exception
-    row (`kofa-ella` walk), **21,592** artwork-verified rows in total, and
+  - Exact coverage (2026-12-31, alias schema version 3): **1,778/1,778 fighters
+    pass** (5 SFA3, 1,011 KOFA, 762 M.U.G.E.N); **23,114/23,114 pose rows**
+    covered: **21,604** strict artwork+geometry rows, **1** geometry-exception
+    row (`kofa-ella` walk), **21,605** artwork-verified rows in total, and
     **1,509** recorded artwork-reuse exemptions = **1,289 source-alias rows** +
     **220 frame-sharing rows** (including 1 fallback source row,
     `kofa-raiden-mk` taunt, remapped to block row 8); **0 integrity-only rows**.
     Registry: **746 fighters / 1,152 exemption pairs** = 868 source aliases
     (row-reuse 396, source-action 48, source-art 424) + 284 frame-sharing pairs
-    (idle-frame-sharing 16, frame-sharing 268); 1 geometry exception; 5,494
-    partial-overlap pairs reported. Frame total **128,964** = SFA3 382 + KOFA
-    75,006 + M.U.G.E.N 53,576. All 1,777 fighters also resolve `intro`,
-    `crouch`, and `run` (**5,331** derived poses, 16 poses per fighter); the
+    (idle-frame-sharing 16, frame-sharing 268); 1 geometry exception; 5,500
+    partial-overlap pairs reported. Frame total **129,051** = SFA3 382 + KOFA
+    75,006 + M.U.G.E.N 53,663. All 1,778 fighters also resolve `intro`,
+    `crouch`, and `run` (**5,334** derived poses, 16 poses per fighter); the
     verifier checks the template contract, every derived row/range/fps/loop and
-    atlas frame, and engine playback for all 1,777 fighters. The 2026-12-22
+    atlas frame, and engine playback for all 1,778 fighters. The 2026-12-22
     salvaged packs added 26 M.U.G.E.N
     rows and 127 frames (`mugen-ggx-leopaldon` 78 frames, `mugen-mvc-onslaught`
     49 frames). Jump mapping moved from the one-frame action 40
@@ -417,30 +456,33 @@ and `run_mugen_live.mjs` also exports `preparePage`, `runBatch`, `runLive`,
     `Clsn1` boxes (not an attack animation) and 2300 is the special. CNS names
     2100/2200 as special moves (`聖典バンカー`, `第七聖典・原罪救済 判定`),
     recorded as a source limitation.
-  - Proof pages (2026-12-29): 16 columns per page = 13 atlas rows + derived
-    `intro`/`crouch`/`run` cells whose statuses mirror their base pose. KOFA 57
-    pages / 16,176 cells = 13,143 atlas cells (12,226 strict, 787 source alias,
-    128 frame sharing, 1 geometry exception, 1 fallback; 916 exemptions =
-    788 source-alias + 128 frame-sharing rows; 684 pairs) + 3,033 derived
-    cells. M.U.G.E.N 43 pages / 12,176 cells = 9,893 atlas cells (9,305 strict,
-    496 source alias, 92 frame sharing, 0 geometry exception, 0 fallback; 588
-    exemptions = 496 + 92 rows; 465 pairs) + 2,283 derived cells. The last KOFA
-    page has 3 fighters and the last M.U.G.E.N page has 5.
+  - Proof pages (2026-12-31; KOFA pages unchanged since 2026-12-29): 16
+    columns per page = 13 atlas rows + derived `intro`/`crouch`/`run` cells whose
+    statuses mirror their base pose. KOFA 57 pages / 16,176 cells = 13,143 atlas
+    cells (12,226 strict, 787 source alias, 128 frame sharing, 1 geometry
+    exception, 1 fallback; 916 exemptions = 788 source-alias + 128 frame-sharing
+    rows; 684 pairs) + 3,033 derived cells. M.U.G.E.N 43 pages / 12,192 cells =
+    9,906 atlas cells (9,318 strict, 496 source alias, 92 frame sharing, 0
+    geometry exception, 0 fallback; 588 exemptions = 496 + 92 rows; 465 pairs) +
+    2,286 derived cells. The last KOFA page has 3 fighters and the last M.U.G.E.N
+    page has 6; `mugen-th-reimu-hakurei` is the last row (its last two cells are
+    the derived `crouch`/`run` cells).
     SFA3's 65 rows (60 strict, 5 source alias) are verified by
     `verify_movesets.mjs` and have no KOFA/M.U.G.E.N proof pages. The proof
     verifiers check the index summary/status/frame_index, legend strip,
     non-blank cells, status-colored outlines on all four corners, effective
     alias and derived ranges, and every cell's pixels against the fitted
-    effective atlas frame. Combined proof cells: 28,352 = 23,036 atlas cells
-    (21,531 strict, 1,283 source alias, 220 frame sharing, 1 geometry
-    exception, 1 fallback) + 5,316 derived cells; with SFA3: 21,591 strict +
-    1 geometry exception + 1,289 source-alias + 220 frame-sharing = 23,101
+    effective atlas frame. Combined proof cells: 28,368 = 23,049 atlas cells
+    (21,544 strict, 1,283 source alias, 220 frame sharing, 1 geometry
+    exception, 1 fallback) + 5,319 derived cells (3,033 KOFA + 2,286 M.U.G.E.N;
+    SFA3's 15 derived poses have no proof pages); with SFA3: 21,604 strict +
+    1 geometry exception + 1,289 source-alias + 220 frame-sharing = 23,114
     atlas rows, 1,509 exemptions, 0 integrity-only rows.
 - `tools/verify_live_results.py`: live browser rows, HUD values and JPEGs
-  (761 M.U.G.E.N rows, 2,283 attack JPEGs; 16 legacy rows unchanged, 4 uniform
-  Dhalsim rows) plus 1,777 persistent live pose rows (761 M.U.G.E.N + 1,011
-  KOFA + 5 SFA3) with rendered intro/crouch/run frames and 5,331 pose JPEGs
-  (7,614 valid live proof JPEGs total).
+  (762 M.U.G.E.N rows, 2,286 attack JPEGs; 16 legacy rows unchanged, 4 uniform
+  Dhalsim rows) plus 1,778 persistent live pose rows (762 M.U.G.E.N + 1,011
+  KOFA + 5 SFA3) with rendered intro/crouch/run frames and 5,334 pose JPEGs
+  (7,620 valid live proof JPEGs total).
 
 ## Row overrides and observed skips
 
@@ -493,7 +535,7 @@ pixels, so the verifier floor is 2%. Blank/empty/all-black frames still fail.
 The attached `KOF TM Special Ver Final.zip` is a screenpack only: its `chars/`
 directory is empty, `data/select.def` has 1,568 `empty` slots plus one
 `randomselect`, and `mugen.log` records 410 failed character loads. It adds no
-fighters to the 1,777-fighter roster.
+fighters to the 1,778-fighter roster.
 
 - `tools/import_kof_tm.py` exports the VANISH stage layers/particles, title and
   select composites, lifebar fill strips, loading scene, title logo, and the
