@@ -7,8 +7,9 @@ unpacked rugen release folder (the release archive with `rugen`, `data/`,
 `motif/`, `chars/`, `stages/`) with the same content the browser version
 shows:
 
-  * stages/  the six Drive "Main assets" stages (rugen/stages/<slug>/):
-             stage map + soundtrack track, built by tools/rugen_stages.py
+  * stages/  the seven stages (rugen/stages/<slug>/): the browser's VANISH
+             graveyard plus the six Drive "Main assets" maps, each with a
+             soundtrack track, built by tools/rugen_stages.py
   * chars/   the roster's M.U.G.E.N packs:
              - KOFA: zips from tools/kofa_drive.json (cached under
                tmpdownloads/kofa/zips; missing zips are downloaded from Drive
@@ -82,20 +83,6 @@ def roster(collection):
 
 def all_entries():
     return {e['id']: ('kofa', e) for e in roster('kofa')} | {e['id']: ('mugen', e) for e in roster('mugen')}
-
-
-def _place(src, dest, force=False):
-    """Hardlink (same filesystem) or copy `src` to `dest`."""
-    if dest.exists():
-        if not force:
-            return 'exists'
-        dest.unlink()
-    try:
-        os.link(src, dest)
-        return 'linked'
-    except OSError:
-        shutil.copyfile(src, dest)
-        return 'copied'
 
 
 _KV_LINE = re.compile(r'^\s*([A-Za-z][A-Za-z0-9_]*)\s*=\s*(.*?)\s*$')
@@ -269,29 +256,43 @@ def install_themes(rugen_dir, force):
 
 def install_music(rugen_dir, force):
     sound = rugen_dir / 'sound'
+    available = [name for name in MUSIC_FILES if (MUSIC_DIR / name).is_file()]
     done = 0
-    for name in MUSIC_FILES:
-        src = MUSIC_DIR / name
-        if not src.is_file():
-            continue
+    for name in available:
         dest = sound / name
         if dest.exists() and not force:
             continue
         sound.mkdir(parents=True, exist_ok=True)
-        shutil.copyfile(src, dest)
+        shutil.copyfile(MUSIC_DIR / name, dest)
         done += 1
-    return len(MUSIC_FILES), done
+    return len(available), done
 
 
-_THEME_LINE = re.compile(r'^\s*theme\s*=\s*"[^"]*"\s*$')
+_VIDEO_HEAD = re.compile(r'^\s*\[\s*video\s*\]\s*(?:#.*)?$')
+_THEME_LINE = re.compile(r'^\s*theme\s*=\s*(?:"([^"]*)"|\'([^\']*)\')\s*(?:#.*)?$')
 
 
-def set_theme(rugen_dir, name=THEME_ID):
-    """Make `[video] theme = "<name>"` in rugen.toml (create it when missing)."""
+def set_theme(rugen_dir, name=THEME_ID, force=False):
+    """Make `[video] theme = "<name>"` in rugen.toml (create it when missing).
+
+    A rugen.toml that already picks a theme other than the default "ink" is
+    kept unless `force` is given. Returns 'written', 'unchanged' or
+    'kept:<current>'.
+    """
     path = rugen_dir / 'rugen.toml'
     was_missing = not path.exists()
     lines = path.read_text(encoding='utf-8').splitlines() if not was_missing else []
-    start = next((i for i, l in enumerate(lines) if l.strip() == '[video]'), None)
+    start = next((i for i, l in enumerate(lines) if _VIDEO_HEAD.match(l)), None)
+    current = None
+    if start is not None:
+        end = next((i for i in range(start + 1, len(lines)) if lines[i].strip().startswith('[')), len(lines))
+        for i in range(start + 1, end):
+            m = _THEME_LINE.match(lines[i])
+            if m:
+                current = m.group(1) if m.group(1) is not None else m.group(2)
+                break
+    if not was_missing and not force and current not in (None, '', 'ink', name):
+        return f'kept:{current}'
     changed = False
     if start is None:
         if lines and lines[-1].strip():
@@ -302,7 +303,6 @@ def set_theme(rugen_dir, name=THEME_ID):
         end = next((i for i in range(start + 1, len(lines)) if lines[i].strip().startswith('[')), len(lines))
         for i in range(start + 1, end):
             if _THEME_LINE.match(lines[i]):
-                current = lines[i].split('=', 1)[1].strip().strip('"')
                 if current != name:
                     lines[i] = f'theme = "{name}"'
                     changed = True
@@ -331,8 +331,11 @@ def cmd_install(args):
     music_total, music_done = install_music(rugen_dir, args.force)
     print(f'music: {music_done}/{music_total} files installed in sound/')
     if not args.keep_theme:
-        state = set_theme(rugen_dir)
-        print(f'rugen.toml: theme = "{THEME_ID}" ({state})')
+        state = set_theme(rugen_dir, force=args.force)
+        if state.startswith('kept:'):
+            print(f'rugen.toml: kept theme "{state[5:]}" (pass --force to switch to "{THEME_ID}")')
+        else:
+            print(f'rugen.toml: theme = "{THEME_ID}" ({state})')
     if args.chars == 'none':
         return 0
     entries = all_entries()
@@ -459,7 +462,7 @@ def main():
     p_install.add_argument('--no-download-kofa', action='store_true', help='only use the local --kofa-zips cache; do not fetch missing KOFA zips from Drive')
     p_install.add_argument('--no-art', action='store_true', help='do not add the browser portrait (rugen_art.png) to the packs')
     p_install.add_argument('--keep-theme', action='store_true', help='do not change the theme in rugen.toml')
-    p_install.add_argument('--force', action='store_true', help='replace existing stage folders, theme files and packs')
+    p_install.add_argument('--force', action='store_true', help='replace existing stage folders, theme files, packs and a different theme in rugen.toml')
     p_install.set_defaults(func=cmd_install)
     p_verify = sub.add_parser('verify', help='run `rugen verify` on installed fighters')
     p_verify.add_argument('--root', required=True, help='rugen root folder (the --rugen-dir used for install)')

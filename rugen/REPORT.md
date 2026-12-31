@@ -24,8 +24,9 @@ without an error:
 | snowfield | 1.1 MB | 69 ms | `7a28ae52a26a` |
 | supreme-kais-planet | 1.3 MB | 56 ms | `76c213ca7b0e` |
 
-Each pack holds the stage def, the SFF v2.0.1 sprite file and the battle
-music track. The six Drive stages carry a 0.1 MB map sprite; the VANISH
+`tools/rugen_stages.py --only vanish` builds the VANISH stage alone, and
+`--no-vanish` skips it. Each pack holds the stage def, the SFF v2.0.1 sprite
+file and the battle music track. The six Drive stages carry a 0.1 MB map sprite; the VANISH
 stage carries a 0.5 MB sprite (one 896x424 frame of the browser's own
 `js/stage.js` drawing, drawn by `tools/rugen_vanish.mjs`, with the browser
 floor row at 326 placed on zoffset 190). It is a still frame: the browser's
@@ -63,8 +64,10 @@ version's look to a rugen folder:
   the theme or the ink base, and the installer sets
   `[video] theme = "sheet-fighter"` in `rugen.toml` (tested on a missing
   file, a `[video]` table with `theme = "ink"` and other keys, a `[video]`
-  table without `theme`, a file without `[video]`, and an already-set
-  file).
+  table without `theme`, a file without `[video]`, an already-set file, a
+  single-quoted value with a trailing comment, a `[video] # comment`
+  header, and a file naming another theme: that theme is kept unless
+  `--force` is given).
 - **Menu music.** `system.def` sets `title.bgm = sound/title-theme.mp3`,
   `select.bgm` and `vs.bgm = sound/versus.mp3` (volume 80). The installer
   copies those two files from `assets/dbz/music/` into `<root>/sound/`;

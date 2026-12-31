@@ -19,9 +19,7 @@ Run:
   python3 tools/rugen_theme.py --ink <unpacked rugen>/motif/themes/ink
 """
 import argparse
-import json
 import re
-import shutil
 import subprocess
 import sys
 from pathlib import Path
@@ -91,11 +89,15 @@ def retint(text, marker):
 def build_logo(out_webp):
     png = ROOT / 'build' / 'sheet_logo.png'
     png.parent.mkdir(parents=True, exist_ok=True)
+    env = dict(__import__('os').environ)
+    fonts = ROOT / 'build' / 'fonts.conf'
+    libs = ROOT / 'tools' / 'browser_libs' / 'lib'
+    if fonts.is_file():
+        env['FONTCONFIG_FILE'] = str(fonts)
+    if libs.is_dir():
+        env['LD_LIBRARY_PATH'] = str(libs)
     try:
-        subprocess.run(['node', 'tools/rugen_logo.mjs', str(png)], cwd=ROOT, check=True, timeout=180,
-                       env={**__import__('os').environ,
-                            'FONTCONFIG_FILE': str(ROOT / 'build' / 'fonts.conf'),
-                            'LD_LIBRARY_PATH': str(ROOT / 'tools' / 'browser_libs' / 'lib')})
+        subprocess.run(['node', 'tools/rugen_logo.mjs', str(png)], cwd=ROOT, check=True, timeout=180, env=env)
     except (OSError, subprocess.SubprocessError) as exc:
         if out_webp.exists():
             print(f'logo: kept the existing {out_webp.name} ({exc})')

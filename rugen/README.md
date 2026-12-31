@@ -61,8 +61,9 @@ The browser game in the repository root stays as it is.
 
    - copies `rugen/stages/` into `<rugen>/stages/` (7 stages);
    - copies `rugen/themes/sheet-fighter/` into `<rugen>/themes/` and sets
-     `[video] theme = "sheet-fighter"` in `<rugen>/rugen.toml` (it creates
-     the file when missing; `--keep-theme` skips this, and the theme can be
+     `[video] theme = "sheet-fighter"` in `<rugen>/rugen.toml` (created when
+     missing; a `rugen.toml` that already names another theme is kept, and
+     `--force` switches it; `--keep-theme` skips this, and the theme can be
      switched in OPTIONS -> INTERFACE);
    - copies `title-theme.mp3` and `versus.mp3` from `assets/dbz/music` into
      `<rugen>/sound/` for the title, select and versus screens;
@@ -90,6 +91,8 @@ The browser game in the repository root stays as it is.
    and music only.
 
    `--chars sample` installs 16 packs that cover both collections (8 + 8).
+   With `--chars all`, the KOFA zips are copied into `<rugen>/chars/`, so
+   they take about 9 GB there next to the cache download.
 3. Start the game: run `./rugen` (or `rugen --root <folder>`) from the unpacked
    release. It opens the title, character select and fight screens. rugen
    converts each new pack and stage to its `.rgc`/`.rgs` cache on first use.
@@ -113,10 +116,14 @@ python3 tools/rugen_stages.py      # 7 stages into rugen/stages/
 python3 tools/rugen_theme.py       # theme into rugen/themes/sheet-fighter/
 ```
 
-Both need the `ink` theme of an unpacked rugen release under
-`tmpdownloads/rugen/`; `rugen_theme.py --ink DIR` takes another path. The
-VANISH frame and the logo are rendered with Node/Playwright and the browser's
-own code and Anton font (`tools/rugen_vanish.mjs`, `tools/rugen_logo.mjs`).
+`rugen_stages.py` needs only the files in `assets/`; `rugen_theme.py` also
+reads the `ink` theme of an unpacked rugen release (default
+`tmpdownloads/rugen/bin/rugen-0.8.0-linux-x86_64/motif/themes/ink`;
+`--ink DIR` takes another path). The VANISH frame and the logo are rendered
+with Node/Playwright, the browser's own `js/stage.js` and the Anton font
+(`tools/rugen_vanish.mjs`, `tools/rugen_logo.mjs`); for that, `npm ci` and
+`npx playwright install chromium` must have been run in the project folder.
+`--only vanish` builds one stage, `--no-vanish` skips the graveyard.
 
 ## Browser-only parts
 
