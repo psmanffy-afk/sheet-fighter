@@ -34,6 +34,8 @@ except Exception:
 # oversized frames. Pick a clean frame by index into the packed row instead of
 # the largest-area frame. Indices are zero-based.
 FRAME_PICKS = {
+    ('mugen-dbz-piccolo', 'special'): 1,
+    ('mugen-mvc-strider-hiryu-dark', 'taunt'): 3,
     ('mugen-kof-k9999', 'win'): 2,
     ('mugen-kof-mukai', 'win'): 0,
     ('mugen-kof-mai-ex', 'win'): 0,

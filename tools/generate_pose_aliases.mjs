@@ -11,7 +11,8 @@
 import fs from 'node:fs';
 import path from 'node:path';
 import { fileURLToPath } from 'node:url';
-import { ROSTER } from '../js/data.js';
+import { ROSTER, PURE_PROJECTILE_IDS } from '../js/data.js';
+import { EFFECT_ONLY_POSES, SPECIAL_ROW_OVERRIDES, PURE_PROJECTILE_NOTE } from './pose_overrides.mjs';
 import {
   POSE_ALIAS_VERSION,
   POSE_SHOW,
@@ -113,6 +114,21 @@ function main() {
         }
       }
     }
+    // Pure-projectile packs: the sheet special row is a moving attack, not a
+    // character pose. Their special pose uses the hp casting row (same row the
+    // game casts with); the runtime anims.special row stays the projectile.
+    const pureProjectile = PURE_PROJECTILE_IDS.includes(char.id);
+    const specialRowOverride = SPECIAL_ROW_OVERRIDES[char.id]?.special;
+    if (pureProjectile) {
+      eff.special = [...eff.hp];
+      frames.special = reader.row(eff.special[0], eff.special[1], eff.special[2]);
+    } else if (specialRowOverride) {
+      const len = meta.rows[specialRowOverride.row].frames.length;
+      const from = specialRowOverride.from ?? 0;
+      const to = specialRowOverride.to ?? len - 1;
+      eff.special = [specialRowOverride.row, from, to];
+      frames.special = reader.row(eff.special[0], eff.special[1], eff.special[2]);
+    }
     effective[char.id] = eff;
 
     const idleHeight = poseReferenceHeight(frames.idle.filter((f) => f.box).map((f) => f.box.h));
@@ -157,7 +173,7 @@ function main() {
     // Row reuse: any KO/win/taunt pose moved off its base row must name the
     // source pose whose base row it now uses, and prove why the original row
     // was unusable.
-    for (const pose of ['ko', 'win', 'taunt']) {
+    for (const pose of ['special', 'ko', 'win', 'taunt']) {
       const row = eff[pose][0];
       const base = poseBaseRow(char, pose);
       if (row === base) continue;
@@ -168,8 +184,14 @@ function main() {
       const originalRow = base;
       const originalAction = sourceAction(char, pose);
       const sourceActionValue = sourceAction(char, sourcePose);
+      const overrideReason = EFFECT_ONLY_POSES[char.id]?.[pose]
+        ?? (pose === 'special'
+          ? (pureProjectile ? PURE_PROJECTILE_NOTE : SPECIAL_ROW_OVERRIDES[char.id]?.special?.reason)
+          : null);
       let evidence = null;
-      if (isFallbackAction(char, pose)) {
+      if (overrideReason) {
+        evidence = overrideReason;
+      } else if (isFallbackAction(char, pose)) {
         evidence = `original ${pose} row ${originalRow} is fallback`;
       } else if (SFA_POSE_ROWS[char.id]) {
         if (char.id === 'dhalsim' && pose === 'taunt' && originalRow === poseBaseRow(char, 'win')) {

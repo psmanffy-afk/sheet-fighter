@@ -31,16 +31,23 @@ function addExtraPoses(anims) {
   return resolved;
 }
 
-// Sheet packs whose special row is only the projectile animation (all frames
-// are much smaller than the fighter's idle frame). Their casting pose uses the
-// punch row and the sheet's special row is spawned as the projectile.
+// Sheet packs whose special row is only a projectile/effect animation (no
+// fighter body in any frame). Their casting pose uses the punch/kick row and
+// the sheet's special row is spawned as the moving projectile attack.
 export const PURE_PROJECTILE_IDS = [
-  'kofa-cham-cham',
-  'kofa-bebum-ryo',
-  'kofa-sacola-man',
+  'kofa-angry-joe',
   'kofa-another-iori',
+  'kofa-bebum-ryo',
+  'kofa-bill',
+  'kofa-cham-cham',
+  'kofa-haine',
+  'kofa-naruto',
+  'kofa-princess-athena',
+  'kofa-sacola-man',
+  'kofa-yagumo',
   'kofa-ziria',
   'mugen-kof-iori-2',
+  'mugen-svc-alucard1',
   'mugen-svc-another-iori-kofa',
 ];
 

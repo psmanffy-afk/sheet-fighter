@@ -20,9 +20,26 @@ LEGEND_H = 18
 PROOF_BACKGROUND = (16, 20, 28)
 
 # Cleaner frame indices into the packed row when the largest-area frame is
-# obscured by the attack effect.
+# an effect-only or blurred frame instead of the fighter body.
 FRAME_PICKS = {
     ('kofa-cyborg-n02', 'kick'): 4,
+    ('kofa-angel', 'special'): 2,
+    ('kofa-bad-shingo', 'special'): 4,
+    ('kofa-bao', 'special'): 1,
+    ('kofa-bobby-ologun', 'taunt'): 0,
+    ('kofa-charlie', 'idle'): 1,
+    ('kofa-domino', 'special'): 0,
+    ('kofa-enja', 'special'): 2,
+    ('kofa-iori-nikaido', 'taunt'): 0,
+    ('kofa-izuko', 'taunt'): 1,
+    ('kofa-jagaoh-jazu', 'taunt'): 0,
+    ('kofa-jyazu', 'taunt'): 0,
+    ('kofa-orochi-bloo', 'hurt'): 1,
+    ('kofa-orochi-bloo', 'special'): 4,
+    ('kofa-orochi-bloo', 'win'): 1,
+    ('kofa-princess-athena', 'special'): 0,
+    ('kofa-yashiro', 'special'): 0,
+    ('kofa-yuko', 'special'): 0,
 }
 
 try:

@@ -540,6 +540,24 @@
    },
    {
     "poses": [
+     "hp",
+     "special"
+    ],
+    "kind": "row-reuse",
+    "rows": [
+     5,
+     5
+    ],
+    "sourcePose": "hp",
+    "sourceRow": 5,
+    "sourceAction": 217,
+    "originalPose": "special",
+    "originalRow": 7,
+    "originalAction": 1015,
+    "evidence": "special row 7 is a projectile/effect-only animation (a moving attack, not a character pose); engine spawns it as the projectile and uses the hp row as the casting pose; using hp row 5"
+   },
+   {
+    "poses": [
      "walk",
      "back"
     ],
@@ -647,6 +665,26 @@
     "originalRow": 12,
     "originalAction": 195,
     "evidence": "original taunt row 12 duplicates idle/KO/win artwork; using block row 8"
+   }
+  ],
+  "kofa-another-iori": [
+   {
+    "poses": [
+     "hp",
+     "special"
+    ],
+    "kind": "row-reuse",
+    "rows": [
+     5,
+     5
+    ],
+    "sourcePose": "hp",
+    "sourceRow": 5,
+    "sourceAction": 210,
+    "originalPose": "special",
+    "originalRow": 7,
+    "originalAction": 1000,
+    "evidence": "special row 7 is a projectile/effect-only animation (a moving attack, not a character pose); engine spawns it as the projectile and uses the hp row as the casting pose; using hp row 5"
    }
   ],
   "kofa-another-k-mi": [
@@ -1463,7 +1501,45 @@
     "evidence": "source actions 20 and 21 render the exact same frame set (reverse)"
    }
   ],
+  "kofa-bebum-ryo": [
+   {
+    "poses": [
+     "hp",
+     "special"
+    ],
+    "kind": "row-reuse",
+    "rows": [
+     5,
+     5
+    ],
+    "sourcePose": "hp",
+    "sourceRow": 5,
+    "sourceAction": 210,
+    "originalPose": "special",
+    "originalRow": 7,
+    "originalAction": 1000,
+    "evidence": "special row 7 is a projectile/effect-only animation (a moving attack, not a character pose); engine spawns it as the projectile and uses the hp row as the casting pose; using hp row 5"
+   }
+  ],
   "kofa-bill": [
+   {
+    "poses": [
+     "hp",
+     "special"
+    ],
+    "kind": "row-reuse",
+    "rows": [
+     5,
+     5
+    ],
+    "sourcePose": "hp",
+    "sourceRow": 5,
+    "sourceAction": 521,
+    "originalPose": "special",
+    "originalRow": 7,
+    "originalAction": 1901,
+    "evidence": "special row 7 is a projectile/effect-only animation (a moving attack, not a character pose); engine spawns it as the projectile and uses the hp row as the casting pose; using hp row 5"
+   },
    {
     "poses": [
      "hurt",
@@ -2294,6 +2370,26 @@
     "evidence": "source actions 20 and 21 render the exact same frame set (reverse)"
    }
   ],
+  "kofa-cham-cham": [
+   {
+    "poses": [
+     "hp",
+     "special"
+    ],
+    "kind": "row-reuse",
+    "rows": [
+     5,
+     5
+    ],
+    "sourcePose": "hp",
+    "sourceRow": 5,
+    "sourceAction": 210,
+    "originalPose": "special",
+    "originalRow": 7,
+    "originalAction": 1000,
+    "evidence": "special row 7 is a projectile/effect-only animation (a moving attack, not a character pose); engine spawns it as the projectile and uses the hp row as the casting pose; using hp row 5"
+   }
+  ],
   "kofa-chang": [
    {
     "poses": [
@@ -2398,6 +2494,26 @@
      1
     ],
     "evidence": "all frames of block are exact frames of lp (pixel-identical shared frames, not row reuse)"
+   }
+  ],
+  "kofa-chizuru-maki": [
+   {
+    "poses": [
+     "block",
+     "taunt"
+    ],
+    "kind": "row-reuse",
+    "rows": [
+     8,
+     8
+    ],
+    "sourcePose": "block",
+    "sourceRow": 8,
+    "sourceAction": 150,
+    "originalPose": "taunt",
+    "originalRow": 12,
+    "originalAction": 195,
+    "evidence": "taunt row 12 is effect-only (yellow squares, sparkles and a white oval, no fighter body); using an alternate character pose from the same sheet; using block row 8"
    }
   ],
   "kofa-chonshu": [
@@ -2740,6 +2856,26 @@
     "evidence": "source actions 20 and 21 render the exact same frame set (reverse)"
    }
   ],
+  "kofa-corpse": [
+   {
+    "poses": [
+     "block",
+     "taunt"
+    ],
+    "kind": "row-reuse",
+    "rows": [
+     8,
+     8
+    ],
+    "sourcePose": "block",
+    "sourceRow": 8,
+    "sourceAction": 150,
+    "originalPose": "taunt",
+    "originalRow": 12,
+    "originalAction": 195,
+    "evidence": "taunt row 12 is effect-only (dark red shadow and glowing orb, no fighter body); using an alternate character pose from the same sheet; using block row 8"
+   }
+  ],
   "kofa-crawdo": [
    {
     "poses": [
@@ -2913,6 +3049,26 @@
      8
     ],
     "evidence": "source actions 20 and 21 render the exact same frame set (reverse)"
+   }
+  ],
+  "kofa-daemon-goro": [
+   {
+    "poses": [
+     "block",
+     "taunt"
+    ],
+    "kind": "row-reuse",
+    "rows": [
+     8,
+     8
+    ],
+    "sourcePose": "block",
+    "sourceRow": 8,
+    "sourceAction": 150,
+    "originalPose": "taunt",
+    "originalRow": 12,
+    "originalAction": 195,
+    "evidence": "taunt row 12 is effect-only (straw burst, no fighter body); using an alternate character pose from the same sheet; using block row 8"
    }
   ],
   "kofa-dai-seki-mon": [
@@ -3493,6 +3649,26 @@
     "evidence": "all frames of walk are exact frames of back (pixel-identical shared frames, not row reuse)"
    }
   ],
+  "kofa-eater-of-souls": [
+   {
+    "poses": [
+     "block",
+     "taunt"
+    ],
+    "kind": "row-reuse",
+    "rows": [
+     8,
+     8
+    ],
+    "sourcePose": "block",
+    "sourceRow": 8,
+    "sourceAction": 150,
+    "originalPose": "taunt",
+    "originalRow": 12,
+    "originalAction": 195,
+    "evidence": "taunt row 12 is effect-only (white/purple spectral wisps, no fighter body); using an alternate character pose from the same sheet; using block row 8"
+   }
+  ],
   "kofa-elektro-soldat": [
    {
     "poses": [
@@ -3642,6 +3818,26 @@
     "evidence": "all frames of block are exact frames of special (pixel-identical shared frames, not row reuse)"
    }
   ],
+  "kofa-eric": [
+   {
+    "poses": [
+     "block",
+     "taunt"
+    ],
+    "kind": "row-reuse",
+    "rows": [
+     8,
+     8
+    ],
+    "sourcePose": "block",
+    "sourceRow": 8,
+    "sourceAction": 150,
+    "originalPose": "taunt",
+    "originalRow": 12,
+    "originalAction": 195,
+    "evidence": "taunt row 12 is prop-only (a motorcycle with no fighter body); using an alternate character pose from the same sheet; using block row 8"
+   }
+  ],
   "kofa-eve": [
    {
     "poses": [
@@ -3680,6 +3876,26 @@
     "originalRow": 12,
     "originalAction": 191,
     "evidence": "original taunt row 12 duplicates idle/KO/win artwork; using block row 8"
+   }
+  ],
+  "kofa-exile": [
+   {
+    "poses": [
+     "block",
+     "taunt"
+    ],
+    "kind": "row-reuse",
+    "rows": [
+     8,
+     8
+    ],
+    "sourcePose": "block",
+    "sourceRow": 8,
+    "sourceAction": 150,
+    "originalPose": "taunt",
+    "originalRow": 12,
+    "originalAction": 195,
+    "evidence": "taunt row 12 is effect-only (white/purple spectral wisps, no fighter body); using an alternate character pose from the same sheet; using block row 8"
    }
   ],
   "kofa-falco-hnk": [
@@ -4377,6 +4593,26 @@
     "evidence": "source actions 20 and 21 render the exact same frame set (same)"
    }
   ],
+  "kofa-galford": [
+   {
+    "poses": [
+     "block",
+     "taunt"
+    ],
+    "kind": "row-reuse",
+    "rows": [
+     8,
+     8
+    ],
+    "sourcePose": "block",
+    "sourceRow": 8,
+    "sourceAction": 150,
+    "originalPose": "taunt",
+    "originalRow": 12,
+    "originalAction": 195,
+    "evidence": "taunt row 12 is effect-only (mostly empty frames with tiny lightning sparks, no fighter body); using an alternate character pose from the same sheet; using block row 8"
+   }
+  ],
   "kofa-gaoh": [
    {
     "poses": [
@@ -4518,7 +4754,25 @@
     "originalPose": "taunt",
     "originalRow": 12,
     "originalAction": 195,
-    "evidence": "original taunt row 12 duplicates idle/KO/win artwork; using block row 8"
+    "evidence": "taunt row 12 is effect-only (white smoke puffs, no fighter body); using an alternate character pose from the same sheet; using block row 8"
+   },
+   {
+    "poses": [
+     "hurt",
+     "win"
+    ],
+    "kind": "row-reuse",
+    "rows": [
+     9,
+     9
+    ],
+    "sourcePose": "hurt",
+    "sourceRow": 9,
+    "sourceAction": 5000,
+    "originalPose": "win",
+    "originalRow": 11,
+    "originalAction": 181,
+    "evidence": "win row 11 is effect-only (white smoke puffs, no fighter body); using an alternate character pose from the same sheet; using hurt row 9"
    },
    {
     "poses": [
@@ -4629,6 +4883,44 @@
     "evidence": "all frames of block are exact idle frames (pixel-identical shared frames, not row reuse)"
    }
   ],
+  "kofa-god-orochi": [
+   {
+    "poses": [
+     "block",
+     "taunt"
+    ],
+    "kind": "row-reuse",
+    "rows": [
+     8,
+     8
+    ],
+    "sourcePose": "block",
+    "sourceRow": 8,
+    "sourceAction": 150,
+    "originalPose": "taunt",
+    "originalRow": 12,
+    "originalAction": 195,
+    "evidence": "original taunt row 12 duplicates idle/KO/win artwork; using block row 8"
+   },
+   {
+    "poses": [
+     "win",
+     "taunt"
+    ],
+    "kind": "row-reuse",
+    "rows": [
+     12,
+     8
+    ],
+    "sourcePose": "taunt",
+    "sourceRow": 12,
+    "sourceAction": 195,
+    "originalPose": "win",
+    "originalRow": 11,
+    "originalAction": 182,
+    "evidence": "win row 11 is effect-only (blue/white energy columns, no fighter body); using an alternate character pose from the same sheet; using taunt row 12"
+   }
+  ],
   "kofa-goekuma": [
    {
     "poses": [
@@ -4728,7 +5020,45 @@
     "evidence": "catalog maps both poses to action 195"
    }
   ],
+  "kofa-goodman": [
+   {
+    "poses": [
+     "block",
+     "taunt"
+    ],
+    "kind": "row-reuse",
+    "rows": [
+     8,
+     8
+    ],
+    "sourcePose": "block",
+    "sourceRow": 8,
+    "sourceAction": 150,
+    "originalPose": "taunt",
+    "originalRow": 12,
+    "originalAction": 191,
+    "evidence": "taunt row 12 is effect-only (orange flame column, no fighter body); using an alternate character pose from the same sheet; using block row 8"
+   }
+  ],
   "kofa-gorimaru-jr": [
+   {
+    "poses": [
+     "block",
+     "taunt"
+    ],
+    "kind": "row-reuse",
+    "rows": [
+     8,
+     8
+    ],
+    "sourcePose": "block",
+    "sourceRow": 8,
+    "sourceAction": 150,
+    "originalPose": "taunt",
+    "originalRow": 12,
+    "originalAction": 195,
+    "evidence": "taunt row 12 shows a different woman character in frames 0-4 and a black silhouette in frame 5, not Gorimaru Jr; using an alternate character pose from the same sheet; using block row 8"
+   },
    {
     "poses": [
      "walk",
@@ -4942,6 +5272,26 @@
     "originalRow": 11,
     "originalAction": 180,
     "evidence": "original win row 11 duplicates idle/KO artwork; using taunt row 12"
+   }
+  ],
+  "kofa-haine": [
+   {
+    "poses": [
+     "hp",
+     "special"
+    ],
+    "kind": "row-reuse",
+    "rows": [
+     5,
+     5
+    ],
+    "sourcePose": "hp",
+    "sourceRow": 5,
+    "sourceAction": 210,
+    "originalPose": "special",
+    "originalRow": 7,
+    "originalAction": 1000,
+    "evidence": "special row 7 is a projectile/effect-only animation (a moving attack, not a character pose); engine spawns it as the projectile and uses the hp row as the casting pose; using hp row 5"
    }
   ],
   "kofa-hakufu": [
@@ -5538,6 +5888,26 @@
      6
     ],
     "evidence": "source actions 20 and 21 render the exact same frame set (reverse)"
+   }
+  ],
+  "kofa-jaeson-roots": [
+   {
+    "poses": [
+     "block",
+     "taunt"
+    ],
+    "kind": "row-reuse",
+    "rows": [
+     8,
+     8
+    ],
+    "sourcePose": "block",
+    "sourceRow": 8,
+    "sourceAction": 150,
+    "originalPose": "taunt",
+    "originalRow": 12,
+    "originalAction": 195,
+    "evidence": "taunt row 12 is effect-only (red hearts, no fighter body); using an alternate character pose from the same sheet; using block row 8"
    }
   ],
   "kofa-jagi": [
@@ -7869,6 +8239,26 @@
     "evidence": "source actions 20 and 21 render the exact same frame set (reverse)"
    }
   ],
+  "kofa-lauren": [
+   {
+    "poses": [
+     "block",
+     "taunt"
+    ],
+    "kind": "row-reuse",
+    "rows": [
+     8,
+     8
+    ],
+    "sourcePose": "block",
+    "sourceRow": 8,
+    "sourceAction": 150,
+    "originalPose": "taunt",
+    "originalRow": 12,
+    "originalAction": 195,
+    "evidence": "taunt row 12 is effect-only (purple starburst explosion, no fighter body); using an alternate character pose from the same sheet; using block row 8"
+   }
+  ],
   "kofa-laurent-demianoff": [
    {
     "poses": [
@@ -8852,6 +9242,26 @@
     "evidence": "all frames of block are exact frames of taunt (pixel-identical shared frames, not row reuse)"
    }
   ],
+  "kofa-marco-rodriguez": [
+   {
+    "poses": [
+     "block",
+     "taunt"
+    ],
+    "kind": "row-reuse",
+    "rows": [
+     8,
+     8
+    ],
+    "sourcePose": "block",
+    "sourceRow": 8,
+    "sourceAction": 150,
+    "originalPose": "taunt",
+    "originalRow": 12,
+    "originalAction": 195,
+    "evidence": "taunt row 12 is effect-only (yellow/white flame wisps, no fighter body); using an alternate character pose from the same sheet; using block row 8"
+   }
+  ],
   "kofa-marine": [
    {
     "poses": [
@@ -9215,6 +9625,26 @@
      4
     ],
     "evidence": "source actions 20 and 21 render the exact same frame set (unordered)"
+   }
+  ],
+  "kofa-mintechi": [
+   {
+    "poses": [
+     "block",
+     "taunt"
+    ],
+    "kind": "row-reuse",
+    "rows": [
+     8,
+     8
+    ],
+    "sourcePose": "block",
+    "sourceRow": 8,
+    "sourceAction": 150,
+    "originalPose": "taunt",
+    "originalRow": 12,
+    "originalAction": 195,
+    "evidence": "taunt row 12 is effect-only (13x14 blue/white orb, no fighter body); using an alternate character pose from the same sheet; using block row 8"
    }
   ],
   "kofa-mitsurugi": [
@@ -9774,6 +10204,42 @@
    }
   ],
   "kofa-naruto": [
+   {
+    "poses": [
+     "hp",
+     "special"
+    ],
+    "kind": "row-reuse",
+    "rows": [
+     5,
+     5
+    ],
+    "sourcePose": "hp",
+    "sourceRow": 5,
+    "sourceAction": 203,
+    "originalPose": "special",
+    "originalRow": 7,
+    "originalAction": 1005,
+    "evidence": "special row 7 is a projectile/effect-only animation (a moving attack, not a character pose); engine spawns it as the projectile and uses the hp row as the casting pose; using hp row 5"
+   },
+   {
+    "poses": [
+     "hurt",
+     "taunt"
+    ],
+    "kind": "row-reuse",
+    "rows": [
+     9,
+     9
+    ],
+    "sourcePose": "hurt",
+    "sourceRow": 9,
+    "sourceAction": 5000,
+    "originalPose": "taunt",
+    "originalRow": 12,
+    "originalAction": 190,
+    "evidence": "taunt row 12 is smoke and a different woman character after trimming the idle-identical frames (no Naruto body in the taunt range); using an alternate character pose from the same sheet; using hurt row 9"
+   },
    {
     "poses": [
      "walk",
@@ -10477,6 +10943,26 @@
     "evidence": "source actions 20 and 21 render the exact same frame set (reverse)"
    }
   ],
+  "kofa-orochi-kyo-sp": [
+   {
+    "poses": [
+     "block",
+     "win"
+    ],
+    "kind": "row-reuse",
+    "rows": [
+     8,
+     8
+    ],
+    "sourcePose": "block",
+    "sourceRow": 8,
+    "sourceAction": 150,
+    "originalPose": "win",
+    "originalRow": 11,
+    "originalAction": 181,
+    "evidence": "win row 11 is effect-only (red flame wisps and a white flame shape, no fighter body); using an alternate character pose from the same sheet; using block row 8"
+   }
+  ],
   "kofa-orochi-ryo": [
    {
     "poses": [
@@ -10707,6 +11193,24 @@
     "originalRow": 12,
     "originalAction": 195,
     "evidence": "original taunt row 12 duplicates idle/KO/win artwork; using block row 8"
+   },
+   {
+    "poses": [
+     "hp",
+     "special"
+    ],
+    "kind": "row-reuse",
+    "rows": [
+     5,
+     5
+    ],
+    "sourcePose": "hp",
+    "sourceRow": 5,
+    "sourceAction": 210,
+    "originalPose": "special",
+    "originalRow": 7,
+    "originalAction": 2000,
+    "evidence": "special row 7 is a projectile/effect-only animation (a moving attack, not a character pose); engine spawns it as the projectile and uses the hp row as the casting pose; using hp row 5"
    },
    {
     "poses": [
@@ -11858,6 +12362,26 @@
     "evidence": "original taunt row 12 duplicates idle/KO/win artwork; using block row 8"
    }
   ],
+  "kofa-sacola-man": [
+   {
+    "poses": [
+     "hp",
+     "special"
+    ],
+    "kind": "row-reuse",
+    "rows": [
+     5,
+     5
+    ],
+    "sourcePose": "hp",
+    "sourceRow": 5,
+    "sourceAction": 210,
+    "originalPose": "special",
+    "originalRow": 7,
+    "originalAction": 1000,
+    "evidence": "special row 7 is a projectile/effect-only animation (a moving attack, not a character pose); engine spawns it as the projectile and uses the hp row as the casting pose; using hp row 5"
+   }
+  ],
   "kofa-sagat": [
    {
     "poses": [
@@ -12819,6 +13343,24 @@
   "kofa-skrull": [
    {
     "poses": [
+     "block",
+     "taunt"
+    ],
+    "kind": "row-reuse",
+    "rows": [
+     8,
+     8
+    ],
+    "sourcePose": "block",
+    "sourceRow": 8,
+    "sourceAction": 150,
+    "originalPose": "taunt",
+    "originalRow": 12,
+    "originalAction": 195,
+    "evidence": "taunt row 12 only keeps the orange chicken prop after trimming (no fighter body); using an alternate character pose from the same sheet; using block row 8"
+   },
+   {
+    "poses": [
      "walk",
      "back"
     ],
@@ -13745,6 +14287,26 @@
     "evidence": "all frames of hp are exact frames of special (pixel-identical shared frames, not row reuse)"
    }
   ],
+  "kofa-vesper": [
+   {
+    "poses": [
+     "block",
+     "taunt"
+    ],
+    "kind": "row-reuse",
+    "rows": [
+     8,
+     8
+    ],
+    "sourcePose": "block",
+    "sourceRow": 8,
+    "sourceAction": 150,
+    "originalPose": "taunt",
+    "originalRow": 12,
+    "originalAction": 195,
+    "evidence": "taunt row 12 is effect-only (cape/wing-shaped shape with no fighter body); using an alternate character pose from the same sheet; using block row 8"
+   }
+  ],
   "kofa-vinzelles": [
    {
     "poses": [
@@ -14025,6 +14587,24 @@
   "kofa-xiangfei": [
    {
     "poses": [
+     "block",
+     "taunt"
+    ],
+    "kind": "row-reuse",
+    "rows": [
+     8,
+     8
+    ],
+    "sourcePose": "block",
+    "sourceRow": 8,
+    "sourceAction": 150,
+    "originalPose": "taunt",
+    "originalRow": 12,
+    "originalAction": 195,
+    "evidence": "original taunt row 12 duplicates idle/KO/win artwork; using block row 8"
+   },
+   {
+    "poses": [
      "walk",
      "back"
     ],
@@ -14044,6 +14624,24 @@
      8
     ],
     "evidence": "all frames of back are exact frames of walk (pixel-identical shared frames, not row reuse)"
+   },
+   {
+    "poses": [
+     "win",
+     "taunt"
+    ],
+    "kind": "row-reuse",
+    "rows": [
+     12,
+     8
+    ],
+    "sourcePose": "taunt",
+    "sourceRow": 12,
+    "sourceAction": 195,
+    "originalPose": "win",
+    "originalRow": 11,
+    "originalAction": 180,
+    "evidence": "win row 11 is prop-only (crossed swords with no fighter body); using an alternate character pose from the same sheet; using taunt row 12"
    }
   ],
   "kofa-xiao-lon": [
@@ -14131,6 +14729,26 @@
      8
     ],
     "evidence": "source actions 20 and 21 render the exact same frame set (unordered)"
+   }
+  ],
+  "kofa-yagumo": [
+   {
+    "poses": [
+     "hp",
+     "special"
+    ],
+    "kind": "row-reuse",
+    "rows": [
+     5,
+     5
+    ],
+    "sourcePose": "hp",
+    "sourceRow": 5,
+    "sourceAction": 210,
+    "originalPose": "special",
+    "originalRow": 7,
+    "originalAction": 1200,
+    "evidence": "special row 7 is a projectile/effect-only animation (a moving attack, not a character pose); engine spawns it as the projectile and uses the hp row as the casting pose; using hp row 5"
    }
   ],
   "kofa-yen-wang": [
@@ -14565,6 +15183,26 @@
     "originalRow": 11,
     "originalAction": 190,
     "evidence": "original win row 11 duplicates idle/KO artwork; using taunt row 12"
+   }
+  ],
+  "kofa-ziria": [
+   {
+    "poses": [
+     "hp",
+     "special"
+    ],
+    "kind": "row-reuse",
+    "rows": [
+     5,
+     5
+    ],
+    "sourcePose": "hp",
+    "sourceRow": 5,
+    "sourceAction": 210,
+    "originalPose": "special",
+    "originalRow": 7,
+    "originalAction": 2000,
+    "evidence": "special row 7 is a projectile/effect-only animation (a moving attack, not a character pose); engine spawns it as the projectile and uses the hp row as the casting pose; using hp row 5"
    }
   ],
   "kofa-zodiac": [
@@ -18630,6 +19268,26 @@
     "evidence": "source actions 20 and 21 render the exact same frame set (reverse)"
    }
   ],
+  "mugen-kof-iori-2": [
+   {
+    "poses": [
+     "hp",
+     "special"
+    ],
+    "kind": "row-reuse",
+    "rows": [
+     5,
+     5
+    ],
+    "sourcePose": "hp",
+    "sourceRow": 5,
+    "sourceAction": 210,
+    "originalPose": "special",
+    "originalRow": 7,
+    "originalAction": 1000,
+    "evidence": "special row 7 is a projectile/effect-only animation (a moving attack, not a character pose); engine spawns it as the projectile and uses the hp row as the casting pose; using hp row 5"
+   }
+  ],
   "mugen-kof-jhun": [
    {
     "poses": [
@@ -21718,21 +22376,21 @@
    },
    {
     "poses": [
-     "kick",
+     "lp",
      "taunt"
     ],
     "kind": "row-reuse",
     "rows": [
-     6,
-     6
+     4,
+     4
     ],
-    "sourcePose": "kick",
-    "sourceRow": 6,
-    "sourceAction": 220,
+    "sourcePose": "lp",
+    "sourceRow": 4,
+    "sourceAction": 200,
     "originalPose": "taunt",
     "originalRow": 12,
     "originalAction": 180,
-    "evidence": "original taunt row 12 duplicates idle/KO/win artwork; using kick row 6"
+    "evidence": "original taunt row 12 duplicates idle/KO/win artwork; using lp row 4"
    },
    {
     "poses": [
@@ -21781,7 +22439,7 @@
     "kind": "source-action",
     "rows": [
      7,
-     6
+     4
     ],
     "actions": [
      180,
@@ -21808,6 +22466,24 @@
     "originalRow": 11,
     "originalAction": 180,
     "evidence": "original win row 11 duplicates idle/KO artwork; using block row 8"
+   },
+   {
+    "poses": [
+     "hp",
+     "special"
+    ],
+    "kind": "row-reuse",
+    "rows": [
+     5,
+     5
+    ],
+    "sourcePose": "hp",
+    "sourceRow": 5,
+    "sourceAction": 34,
+    "originalPose": "special",
+    "originalRow": 7,
+    "originalAction": 500,
+    "evidence": "special row 7 is the super portrait animation (action 500), not a character pose; using the hp row as the special pose; using hp row 5"
    },
    {
     "poses": [
@@ -21852,21 +22528,21 @@
    },
    {
     "poses": [
-     "special",
+     "lp",
      "taunt"
     ],
     "kind": "row-reuse",
     "rows": [
-     7,
-     7
+     4,
+     4
     ],
-    "sourcePose": "special",
-    "sourceRow": 7,
-    "sourceAction": 500,
+    "sourcePose": "lp",
+    "sourceRow": 4,
+    "sourceAction": 225,
     "originalPose": "taunt",
     "originalRow": 12,
     "originalAction": 180,
-    "evidence": "original taunt row 12 duplicates idle/KO/win artwork; using special row 7"
+    "evidence": "taunt row 12 duplicates idle/win and the special row is the super portrait; using an alternate character pose from the same sheet; using lp row 4"
    },
    {
     "poses": [
@@ -21897,7 +22573,7 @@
     "kind": "source-action",
     "rows": [
      8,
-     7
+     4
     ],
     "actions": [
      180,
@@ -23725,6 +24401,26 @@
     "evidence": "source actions 20 and 21 render the exact same frame set (reverse)"
    }
   ],
+  "mugen-svc-alucard1": [
+   {
+    "poses": [
+     "hp",
+     "special"
+    ],
+    "kind": "row-reuse",
+    "rows": [
+     5,
+     5
+    ],
+    "sourcePose": "hp",
+    "sourceRow": 5,
+    "sourceAction": 210,
+    "originalPose": "special",
+    "originalRow": 7,
+    "originalAction": 1600,
+    "evidence": "special row 7 is a projectile/effect-only animation (a moving attack, not a character pose); engine spawns it as the projectile and uses the hp row as the casting pose; using hp row 5"
+   }
+  ],
   "mugen-svc-aner-kofa": [
    {
     "poses": [
@@ -23896,6 +24592,26 @@
      5
     ],
     "evidence": "source actions 320 and 1000 render the exact same frame set (same)"
+   }
+  ],
+  "mugen-svc-another-iori-kofa": [
+   {
+    "poses": [
+     "hp",
+     "special"
+    ],
+    "kind": "row-reuse",
+    "rows": [
+     5,
+     5
+    ],
+    "sourcePose": "hp",
+    "sourceRow": 5,
+    "sourceAction": 210,
+    "originalPose": "special",
+    "originalRow": 7,
+    "originalAction": 1000,
+    "evidence": "special row 7 is a projectile/effect-only animation (a moving attack, not a character pose); engine spawns it as the projectile and uses the hp row as the casting pose; using hp row 5"
    }
   ],
   "mugen-svc-another-k-kofa": [
@@ -27732,9 +28448,9 @@
     2
    ],
    "special": [
-    7,
+    5,
     0,
-    5
+    2
    ],
    "block": [
     8,
@@ -28201,9 +28917,9 @@
     5
    ],
    "special": [
-    7,
+    5,
     0,
-    7
+    4
    ],
    "block": [
     8,
@@ -31484,9 +32200,9 @@
     9
    ],
    "special": [
-    7,
+    5,
     0,
-    0
+    9
    ],
    "block": [
     8,
@@ -31819,9 +32535,9 @@
     4
    ],
    "special": [
-    7,
+    5,
     0,
-    11
+    9
    ],
    "block": [
     8,
@@ -34767,9 +35483,9 @@
     4
    ],
    "special": [
-    7,
+    5,
     0,
-    7
+    9
    ],
    "block": [
     8,
@@ -35529,9 +36245,9 @@
     7
    ],
    "taunt": [
-    12,
+    8,
     0,
-    5
+    0
    ]
   },
   "kofa-choi": {
@@ -37070,9 +37786,9 @@
     7
    ],
    "taunt": [
-    12,
+    8,
     0,
-    5
+    0
    ]
   },
   "kofa-crawdo": {
@@ -37740,9 +38456,9 @@
     6
    ],
    "taunt": [
-    12,
+    8,
     0,
-    5
+    0
    ]
   },
   "kofa-dai-seki-mon": {
@@ -40956,9 +41672,9 @@
     7
    ],
    "taunt": [
-    12,
+    8,
     0,
-    5
+    0
    ]
   },
   "kofa-eiji": {
@@ -42028,9 +42744,9 @@
     7
    ],
    "taunt": [
-    12,
+    8,
     0,
-    3
+    0
    ]
   },
   "kofa-eve": {
@@ -42497,9 +43213,9 @@
     7
    ],
    "taunt": [
-    12,
+    8,
     0,
-    5
+    0
    ]
   },
   "kofa-ez-rock": {
@@ -44641,9 +45357,9 @@
     7
    ],
    "taunt": [
-    12,
+    8,
     0,
-    2
+    0
    ]
   },
   "kofa-gallus-douglas": {
@@ -45172,9 +45888,9 @@
     0
    ],
    "win": [
-    11,
+    9,
     0,
-    2
+    1
    ],
    "taunt": [
     8,
@@ -45976,14 +46692,14 @@
     0
    ],
    "win": [
-    11,
-    0,
-    7
-   ],
-   "taunt": [
     12,
     0,
     5
+   ],
+   "taunt": [
+    8,
+    0,
+    0
    ]
   },
   "kofa-god-silver": {
@@ -46584,9 +47300,9 @@
     7
    ],
    "taunt": [
-    12,
+    8,
     0,
-    5
+    0
    ]
   },
   "kofa-gorimaru-jr": {
@@ -46651,9 +47367,9 @@
     3
    ],
    "taunt": [
-    12,
+    8,
     0,
-    5
+    0
    ]
   },
   "kofa-goro-mk": {
@@ -47899,9 +48615,9 @@
     4
    ],
    "special": [
-    7,
+    5,
     0,
-    3
+    4
    ],
    "block": [
     8,
@@ -51944,9 +52660,9 @@
     7
    ],
    "taunt": [
-    12,
+    8,
     0,
-    5
+    0
    ]
   },
   "kofa-jagaoh-jazu": {
@@ -61458,9 +62174,9 @@
     7
    ],
    "taunt": [
-    12,
+    8,
     0,
-    5
+    1
    ]
   },
   "kofa-laurence": {
@@ -64942,9 +65658,9 @@
     7
    ],
    "taunt": [
-    12,
+    8,
     0,
-    5
+    0
    ]
   },
   "kofa-marguerite": {
@@ -67086,9 +67802,9 @@
     7
    ],
    "taunt": [
-    12,
+    8,
     0,
-    3
+    0
    ]
   },
   "kofa-misamu": {
@@ -69473,7 +70189,7 @@
     7
    ],
    "special": [
-    7,
+    5,
     0,
     6
    ],
@@ -69498,9 +70214,9 @@
     1
    ],
    "taunt": [
-    12,
-    1,
-    4
+    9,
+    0,
+    1
    ]
   },
   "kofa-naruto-uzumaki": {
@@ -72575,9 +73291,9 @@
     0
    ],
    "win": [
-    11,
+    8,
     0,
-    4
+    0
    ],
    "taunt": [
     12,
@@ -73761,9 +74477,9 @@
     3
    ],
    "special": [
-    7,
+    5,
     0,
-    0
+    9
    ],
    "block": [
     8,
@@ -79121,9 +79837,9 @@
     3
    ],
    "special": [
-    7,
+    5,
     0,
-    1
+    5
    ],
    "block": [
     8,
@@ -83970,9 +84686,9 @@
     7
    ],
    "taunt": [
-    12,
-    1,
-    4
+    8,
+    0,
+    0
    ]
   },
   "kofa-skullomania": {
@@ -88593,9 +89309,9 @@
     7
    ],
    "taunt": [
-    12,
+    8,
     0,
-    5
+    1
    ]
   },
   "kofa-vice": {
@@ -89861,14 +90577,14 @@
     0
    ],
    "win": [
-    11,
-    0,
-    3
-   ],
-   "taunt": [
     12,
     0,
     5
+   ],
+   "taunt": [
+    8,
+    0,
+    0
    ]
   },
   "kofa-xiao-lon": {
@@ -90310,9 +91026,9 @@
     6
    ],
    "special": [
-    7,
+    5,
     0,
-    5
+    9
    ],
    "block": [
     8,
@@ -92655,9 +93371,9 @@
     4
    ],
    "special": [
-    7,
+    5,
     0,
-    0
+    2
    ],
    "block": [
     8,
@@ -108952,7 +109668,7 @@
    ],
    "ko": [
     10,
-    5,
+    0,
     5
    ],
    "win": [
@@ -110700,12 +111416,12 @@
    "win": [
     4,
     0,
-    0
+    9
    ],
    "taunt": [
     5,
     1,
-    5
+    9
    ]
   },
   "mugen-joj-devo": {
@@ -114765,9 +115481,9 @@
     3
    ],
    "special": [
-    7,
+    5,
     0,
-    7
+    3
    ],
    "block": [
     8,
@@ -131205,9 +131921,9 @@
     1
    ],
    "taunt": [
-    6,
+    4,
     0,
-    4
+    0
    ]
   },
   "mugen-mvc-onslaught-symbiote": {
@@ -131247,9 +131963,9 @@
     5
    ],
    "special": [
-    7,
+    5,
     0,
-    9
+    2
    ],
    "block": [
     8,
@@ -131272,9 +131988,9 @@
     1
    ],
    "taunt": [
-    7,
+    4,
     0,
-    9
+    1
    ]
   },
   "mugen-mvc-phoenix": {
@@ -140426,9 +141142,9 @@
     3
    ],
    "special": [
-    7,
+    5,
     0,
-    11
+    8
    ],
    "block": [
     8,
@@ -141297,9 +142013,9 @@
     3
    ],
    "special": [
-    7,
+    5,
     0,
-    7
+    3
    ],
    "block": [
     8,

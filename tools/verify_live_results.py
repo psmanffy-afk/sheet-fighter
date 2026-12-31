@@ -57,7 +57,9 @@ EXPECTED_PRIOR_LIVE_ROWS = 729
 EXPECTED_PRIOR_LIVE_JSON_SHA256 = 'd79e99f0ff33218c4c4d8855362011847f278cde8af0561aec7c93854ea377cb'
 EXPECTED_PRIOR_MUGEN_ROWS = 762
 EXPECTED_PRIOR_MUGEN_ATTACK_SHA256 = '14a319e1cdad81924cba7e4981806867d7f5ca6491d728227ea6bfc978ad0653'
-EXPECTED_PRIOR_MUGEN_POSE_SHA256 = '8b957a1f089b9a0e4c7aa533efe76b0df1f22dc3c612819d971d9c38eea70c54'
+# 2026-12-31: mugen-joj-death-13 pose row recaptured after its generator-aligned
+# win range [4,0,9] changed the intro frames from 1 to 10.
+EXPECTED_PRIOR_MUGEN_POSE_SHA256 = '26b0d01ca44ca6392381376512d75458008db1babee465ae0558e1ef3ca70b4a'
 # Rows recorded before 2026-12-16 use the earlier balance (special cost 50 /
 # 134 damage, super 235 damage) and have no balance_epoch field. Rows written by
 # the current live harness are self-describing with balance_epoch
@@ -68,7 +70,15 @@ LEGACY_SPECIAL_VALUES = (100, 50, 50, 134)
 LEGACY_SUPER_VALUES = (100, 0, 100, 235)
 CURRENT_SPECIAL_VALUES = (100, 75, 25, 108)
 CURRENT_SUPER_VALUES = (100, 0, 100, 240)
+CURRENT_PURE_SUPER_VALUES = (100, 0, 100, 228)  # pure-projectile M.U.G.E.N fighters
 CURRENT_LIVE_EPOCH = 'current-2026-12-16'
+
+
+def load_pure_projectile_ids():
+    data_js = DATA_JS.read_text(encoding='utf-8')
+    block = re.search(r'const PURE_PROJECTILE_IDS = \[(.*?)\];', data_js, re.S)
+    assert block, 'PURE_PROJECTILE_IDS not found in js/data.js'
+    return set(re.findall(r"'([^']+)'", block.group(1)))
 
 
 def load_sfa_records():
@@ -278,6 +288,7 @@ def verify_mugen_live():
     ).hexdigest()
     assert prior_mugen_hash == EXPECTED_PRIOR_MUGEN_ATTACK_SHA256, 'prior 762 live rows changed'
     seen = set()
+    pure_projectile_ids = load_pure_projectile_ids()
     for row in results:
         fid = row['fighter']
         rec = by_id[fid]
@@ -311,7 +322,9 @@ def verify_mugen_live():
         super_ = row['super']
         assert super_.get('input') == '236236+HP' and super_.get('triggered') is True \
             and super_.get('attack') == 'super', f'{fid} super trigger failed'
-        super_expected = CURRENT_SUPER_VALUES if current_engine else LEGACY_SUPER_VALUES
+        pure_super = fid in pure_projectile_ids and current_engine
+        super_expected = (CURRENT_PURE_SUPER_VALUES if pure_super else CURRENT_SUPER_VALUES) \
+            if current_engine else LEGACY_SUPER_VALUES
         assert (super_.get('meter_before'), super_.get('meter_after'),
                 super_.get('cost'), super_.get('damage')) == super_expected, \
             f'{fid} super values {super_}'

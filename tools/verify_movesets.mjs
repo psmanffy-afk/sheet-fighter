@@ -5,6 +5,7 @@
 // behaviour. Run with: node tools/verify_movesets.mjs
 
 import { ROSTER, RULES, MOVE_PRIORITY, PURE_PROJECTILE_IDS } from '../js/data.js';
+import { EFFECT_ONLY_POSES, SPECIAL_ROW_OVERRIDES } from './pose_overrides.mjs';
 import { Match } from '../js/game.js';
 import { createAI, aiInput } from '../js/ai.js';
 import { buildBracket, advanceBracketRound } from '../js/bracket.js';
@@ -270,7 +271,9 @@ const expectedProjectileIds = ['dhalsim', ...PURE_PROJECTILE_IDS].sort();
 if (JSON.stringify([...projectileIds].sort()) !== JSON.stringify(expectedProjectileIds)) {
   fail(`projectile fighters ${JSON.stringify(projectileIds.sort())} != ${JSON.stringify(expectedProjectileIds)}`);
 }
-if (projectileFighters !== 8) fail(`projectile fighter count ${projectileFighters} != 8`);
+if (projectileFighters !== 1 + PURE_PROJECTILE_IDS.length) {
+  fail(`projectile fighter count ${projectileFighters} != ${1 + PURE_PROJECTILE_IDS.length}`);
+}
 
 // 1b. Real source move layer: every extraMoves entry must use a special or
 // super slot, an extra anim declared in the roster (moveAnims), a moveRows
@@ -702,9 +705,16 @@ function validatePoseCorrectness(char, meta, png, allFrames, opts = {}) {
   const effectiveDoc = opts.effectiveDoc !== undefined ? opts.effectiveDoc : poseEffectiveMap[char.id];
   const isSfa = Boolean(SFA_POSE_ROWS[char.id]);
   const baseRow = (pose) => poseBaseRow(char, pose);
-  const effRow = (pose) => char.anims[pose]?.row;
+  const pureSpecial = !isSfa && PURE_PROJECTILE_IDS.includes(char.id);
+  const specialPoseSpec = isSfa
+    ? null
+    : (pureSpecial
+      ? char.anims.hp
+      : SPECIAL_ROW_OVERRIDES[char.id]?.special ?? null);
+  const animSpec = (pose) => (pose === 'special' && specialPoseSpec ? specialPoseSpec : char.anims[pose]);
+  const effRow = (pose) => animSpec(pose)?.row;
   const effRange = (pose) => {
-    const spec = char.anims[pose];
+    const spec = animSpec(pose);
     const row = meta.rows[spec.row];
     const len = row?.frames.length ?? 0;
     return [spec.row, spec.from ?? 0, Math.min(spec.to ?? len - 1, len - 1)];
@@ -731,7 +741,12 @@ function validatePoseCorrectness(char, meta, png, allFrames, opts = {}) {
         if (catalogRec.counts?.[pose] !== rowLen) {
           fail(`pose ${char.id}: catalog count ${pose} ${catalogRec.counts?.[pose]} != meta row ${rowLen}`);
         }
-        if (!['ko', 'win', 'taunt'].includes(pose) && effRow(pose) !== baseRow(pose)) {
+        if (pose === 'special' && effRow(pose) !== baseRow(pose)) {
+          const allowedRow = specialPoseSpec?.row;
+          if (!allowedRow || effRow(pose) !== allowedRow) {
+            fail(`pose ${char.id}: source mapping special uses row ${effRow(pose)} instead of default row ${baseRow(pose)}`);
+          }
+        } else if (!['ko', 'win', 'taunt'].includes(pose) && effRow(pose) !== baseRow(pose)) {
           fail(`pose ${char.id}: source mapping ${pose} uses row ${effRow(pose)} instead of default row ${baseRow(pose)}`);
         }
       }
@@ -819,11 +834,25 @@ function validatePoseCorrectness(char, meta, png, allFrames, opts = {}) {
           fail(`pose ${char.id}: row-reuse ${op} sourceAction ${alias.sourceAction} != catalog ${srcAct}`);
         }
       }
+      const overrideReason = EFFECT_ONLY_POSES[char.id]?.[op]
+        ?? (op === 'special'
+          ? (PURE_PROJECTILE_IDS.includes(char.id)
+            ? 'projectile-special'
+            : SPECIAL_ROW_OVERRIDES[char.id]?.special?.reason)
+          : null);
       if (!isSfa && catalogRec && typeof catalogRec.actions?.[op] === 'string') {
         if (!/fallback/i.test(alias.evidence)) fail(`pose ${char.id}: row-reuse ${op} fallback evidence missing`);
       } else if (isSfa) {
         if (!(char.id === 'dhalsim' && op === 'taunt' && alias.originalRow === baseRow('win'))) {
           fail(`pose ${char.id}: SFA row-reuse ${op} lacks source evidence`);
+        }
+      } else if (op === 'special' && overrideReason) {
+        if (!/special row 7|projectile/i.test(alias.evidence)) {
+          fail(`pose ${char.id}: row-reuse special->${sp} lacks projectile/portrait evidence`);
+        }
+      } else if (overrideReason) {
+        if (!/effect-only|prop-only|different woman|no fighter body|alternate character/i.test(alias.evidence)) {
+          fail(`pose ${char.id}: row-reuse ${op}->${sp} lacks effect-only evidence`);
         }
       } else {
         const origRowFrames = buildPoseFrames(meta, png, alias.originalRow, 0, meta.rows[alias.originalRow]?.frames.length - 1);

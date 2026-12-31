@@ -9,6 +9,7 @@ import path from 'node:path';
 import { fileURLToPath } from 'node:url';
 import { KOFA_ROSTER } from '../js/kofa-roster.js';
 import { MUGEN_ROSTER } from '../js/mugen-roster.js';
+import { EFFECT_ONLY_POSES, EFFECT_ONLY_ROWS, SPECIAL_ROW_OVERRIDES } from './pose_overrides.mjs';
 import {
   POSE_SHOW,
   POSE_NEAR_LIMIT,
@@ -259,6 +260,10 @@ function solveKofaMugen(rec, fallbackRows) {
   const poses = {};
   const reasons = {};
 
+  // Rows that are not character poses (e.g. a special row that is a super
+  // portrait) must not be chosen as alternate win/taunt rows either.
+  const avoidAltRows = SPECIAL_ROW_OVERRIDES[rec.id] ? new Set([7]) : new Set();
+
   const idleFrames = reader.row(0);
   const idleBlockers = idleFrames.filter((f) => f.vec);
   const idleHeight = poseReferenceHeight(
@@ -313,12 +318,18 @@ function solveKofaMugen(rec, fallbackRows) {
   // ---- WIN ----
   let winRow = null;
   let winRun = null;
+  const winOverride = EFFECT_ONLY_POSES[rec.id]?.win;
   const winBlockers = idleBlockers.concat(koBlockers);
   const winAttempts = [];
-  if (!fallbackRows.has(11) && !usedRows.has(11) && reader.row(11).length) winAttempts.push(11);
-  for (const r of WIN_ALT_PRIORITY) {
-    if (r === 0 || r === 11 || usedRows.has(r) || fallbackRows.has(r) || !reader.row(r).length) continue;
-    winAttempts.push(r);
+  const forcedWinRow = EFFECT_ONLY_ROWS[rec.id]?.win;
+  if (forcedWinRow != null) {
+    if (!fallbackRows.has(forcedWinRow) && !usedRows.has(forcedWinRow) && reader.row(forcedWinRow).length) winAttempts.push(forcedWinRow);
+  } else {
+    if (!winOverride && !fallbackRows.has(11) && !usedRows.has(11) && reader.row(11).length) winAttempts.push(11);
+    for (const r of WIN_ALT_PRIORITY) {
+      if (r === 0 || r === 11 || usedRows.has(r) || fallbackRows.has(r) || avoidAltRows.has(r) || !reader.row(r).length) continue;
+      winAttempts.push(r);
+    }
   }
   for (const r of winAttempts) {
     const frames = reader.row(r);
@@ -335,10 +346,12 @@ function solveKofaMugen(rec, fallbackRows) {
       }
     } else {
       const label = POSE_SHOW[r];
-      const why = fallbackRows.has(11)
-        ? 'win row 11 is fallback'
-        : 'win row 11 duplicates idle/KO artwork';
-      reasons.win = `${why}; using distinct ${label} pose from same sheet`;
+      const why = winOverride
+        ? winOverride
+        : fallbackRows.has(11)
+          ? 'win row 11 is fallback'
+          : 'win row 11 duplicates idle/KO artwork';
+      reasons.win = winOverride ? `${why} (using ${label} row ${r})` : `${why}; using distinct ${label} pose from same sheet`;
     }
     break;
   }
@@ -350,9 +363,20 @@ function solveKofaMugen(rec, fallbackRows) {
   // ---- TAUNT ----
   let tauntRow = null;
   let tauntRun = null;
+  const tauntOverride = EFFECT_ONLY_POSES[rec.id]?.taunt;
   const tauntBlockers = idleBlockers.concat(koBlockers, winBlockersSelected);
-  for (const r of TAUNT_ALT_PRIORITY) {
-    if (r === 0 || usedRows.has(r) || fallbackRows.has(r) || !reader.row(r).length) continue;
+  const tauntAttempts = [];
+  const forcedTauntRow = EFFECT_ONLY_ROWS[rec.id]?.taunt;
+  if (forcedTauntRow != null) {
+    tauntAttempts.push(forcedTauntRow);
+  } else {
+    for (const r of TAUNT_ALT_PRIORITY) {
+      if (r === 12 && tauntOverride) continue;
+      tauntAttempts.push(r);
+    }
+  }
+  for (const r of tauntAttempts) {
+    if (r === 0 || usedRows.has(r) || fallbackRows.has(r) || avoidAltRows.has(r) || !reader.row(r).length) continue;
     const frames = reader.row(r);
     const clean = cleanIndices(frames, tauntBlockers);
     if (!clean.length) continue;
@@ -367,10 +391,12 @@ function solveKofaMugen(rec, fallbackRows) {
       }
     } else {
       const label = POSE_SHOW[r];
-      const why = fallbackRows.has(12)
-        ? 'taunt row 12 is fallback'
-        : 'taunt row 12 duplicates win/idle artwork';
-      reasons.taunt = `${why}; using distinct ${label} pose from same sheet`;
+      const why = tauntOverride
+        ? tauntOverride
+        : fallbackRows.has(12)
+          ? 'taunt row 12 is fallback'
+          : 'taunt row 12 duplicates win/idle artwork';
+      reasons.taunt = tauntOverride ? `${why} (using ${label} row ${r})` : `${why}; using distinct ${label} pose from same sheet`;
     }
     break;
   }

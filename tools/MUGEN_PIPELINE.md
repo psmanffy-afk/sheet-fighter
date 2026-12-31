@@ -465,14 +465,14 @@ and `run_mugen_live.mjs` also exports `preparePage`, `runBatch`, `runLive`,
     mutation fails the run.
   - Exact coverage (2026-12-31, alias schema version 3): **1,789/1,789 fighters
     pass** (5 SFA3, 1,011 KOFA, 773 M.U.G.E.N); **23,257/23,257 pose rows**
-    covered: **21,729** strict artwork+geometry rows, **1** geometry-exception
-    row (`kofa-ella` walk), **21,730** artwork-verified rows in total, and
-    **1,527** recorded artwork-reuse exemptions = **1,304 source-alias rows** +
+    covered: **21,692** strict artwork+geometry rows, **1** geometry-exception
+    row (`kofa-ella` walk), **21,693** artwork-verified rows in total, and
+    **1,564** recorded artwork-reuse exemptions = **1,341 source-alias rows** +
     **223 frame-sharing rows** (including 1 fallback source row,
     `kofa-raiden-mk` taunt, remapped to block row 8); **0 integrity-only rows**.
-    Registry: **753 fighters / 1,166 exemption pairs** = 879 source aliases
-    (row-reuse 403, source-action 48, source-art 428) + 287 frame-sharing pairs
-    (idle-frame-sharing 16, frame-sharing 271); 1 geometry exception; 5,532
+    Registry: **778 fighters / 1,203 exemption pairs** = 916 source aliases
+    (row-reuse 440, source-action 48, source-art 428) + 287 frame-sharing pairs
+    (idle-frame-sharing 16, frame-sharing 271); 1 geometry exception; 5,534
     partial-overlap pairs reported. Frame total **129,863** = SFA3 382 + KOFA
     75,006 + M.U.G.E.N 54,475. All 1,789 fighters also resolve `intro`,
     `crouch`, and `run` (**5,367** derived poses, 16 poses per fighter); the
@@ -505,31 +505,48 @@ and `run_mugen_live.mjs` also exports `preparePage`, `runBatch`, `runLive`,
     `mugen-mb-ciel` lp/hp still share action
     2100: its AIR has only two distinct body-attack `Clsn1` animations usable
     for normal rows (2100 and 2200); action 100 is `RUN_FWD` run/dash data with
-    `Clsn1` boxes (not an attack animation) and 2300 is the special. CNS names
+    `Clsn1` boxes (not an attack animation) and 2300 is the special.     CNS names
     2100/2200 as special moves (`聖典バンカー`, `第七聖典・原罪救済 判定`),
     recorded as a source limitation.
-  - Proof pages (2026-12-31; KOFA pages unchanged since 2026-12-29): 16
+    The 2026-12-31 full-roster visual pose review checked every proof cell and
+    every atlas row with 20 review agents and added `tools/pose_overrides.mjs`.
+    Fourteen KOFA/M.U.G.E.N fighters whose special row is a projectile/effect
+    animation only are listed in `PURE_PROJECTILE_IDS` (with SFA3 Dhalsim, 15
+    projectile fighters in total): the game spawns that row as the moving
+    projectile attack and the special pose uses the hp casting row. The
+    `mugen-mvc-onslaught-symbiote` special row is a super portrait, so its pose
+    uses the hp row (`SPECIAL_ROW_OVERRIDES`). Twenty-one fighters had an
+    effect-only, prop-only, wrong-character or smoke taunt/win row (22 pose
+    rows, e.g. `kofa-geki` win, `kofa-orochi-kyo-sp` win, `kofa-lauren` taunt)
+    remapped to a clean character row (`EFFECT_ONLY_POSES`,
+    `EFFECT_ONLY_ROWS`), and 19 new `FRAME_PICKS` entries select clean body
+    frames on rows that also contain effects.
+  - Proof pages (2026-12-31): 16
     columns per page = 13 atlas rows + derived `intro`/`crouch`/`run` cells whose
     statuses mirror their base pose. KOFA 57 pages / 16,176 cells = 13,143 atlas
-    cells (12,226 strict, 787 source alias, 128 frame sharing, 1 geometry
-    exception, 1 fallback; 916 exemptions = 788 source-alias + 128 frame-sharing
-    rows; 684 pairs) + 3,033 derived cells. M.U.G.E.N 43 pages / 12,368 cells =
-    10,049 atlas cells (9,443 strict, 511 source alias, 95 frame sharing, 0
-    geometry exception, 0 fallback; 606 exemptions = 511 + 95 rows; 479 pairs) +
+    cells (12,193 strict, 820 source alias, 128 frame sharing, 1 geometry
+    exception, 1 fallback; 949 exemptions = 821 source-alias + 128 frame-sharing
+    rows; 717 pairs) + 3,033 derived cells. M.U.G.E.N 43 pages / 12,368 cells =
+    10,049 atlas cells (9,439 strict, 515 source alias, 95 frame sharing, 0
+    geometry exception, 0 fallback; 610 exemptions = 515 + 95 rows; 483 pairs) +
     2,319 derived cells. The last KOFA page has 3 fighters and the last M.U.G.E.N
     page has 17; `mugen-dmc-vergil-resentone` is the last row (its last two
     cells are the derived `crouch`/`run` cells).
     SFA3's 65 rows (60 strict, 5 source alias) are verified by
-    `verify_movesets.mjs` and have no KOFA/M.U.G.E.N proof pages. The proof
+    `verify_movesets.mjs` and have no KOFA/M.U.G.E.N proof pages. Known source
+    limitation: several SFA3 raw frame boxes from the TSR sheet clip or merge
+    sprites in used rows (documented in `shots/sfa/contact-sheets/REVIEW.md`);
+    `verify_movesets.mjs` checks SFA3 frame bounds/non-empty, not sprite-box
+    integrity, and this pass did not re-slice those raw sheets. The proof
     verifiers check the index summary/status/frame_index, legend strip,
     non-blank cells, status-colored outlines on all four corners, effective
     alias and derived ranges, and every cell's pixels against the fitted
     effective atlas frame. Combined proof cells: 28,544 = 23,192 atlas cells
-    (21,669 strict, 1,298 source alias, 223 frame sharing, 1 geometry
+    (21,632 strict, 1,335 source alias, 223 frame sharing, 1 geometry
     exception, 1 fallback) + 5,352 derived cells (3,033 KOFA + 2,319 M.U.G.E.N;
-    SFA3's 15 derived poses have no proof pages); with SFA3: 21,729 strict +
-    1 geometry exception + 1,304 source-alias + 223 frame-sharing = 23,257
-    atlas rows, 1,527 exemptions, 0 integrity-only rows.
+    SFA3's 15 derived poses have no proof pages); with SFA3: 21,692 strict +
+    1 geometry exception + 1,341 source-alias + 223 frame-sharing = 23,257
+    atlas rows, 1,564 exemptions, 0 integrity-only rows.
 - `tools/verify_live_results.py`: live browser rows, HUD values and JPEGs
   (773 M.U.G.E.N rows, 2,319 attack JPEGs; 16 legacy rows unchanged, 4 uniform
   Dhalsim rows) plus 1,789 persistent live pose rows (773 M.U.G.E.N + 1,011
