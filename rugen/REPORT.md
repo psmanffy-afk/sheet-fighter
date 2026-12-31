@@ -9,13 +9,14 @@ no display, GPU or Vulkan support, so the game screens were not opened.
 
 ## Stages (`rugen/stages/`)
 
-`rugen list --root <root>` lists all six stage folders next to the four
+`rugen list --root <root>` lists all seven stage folders next to the four
 built-in rugen stages (`ink_arena`, `ink_dojo`, `night_festival`,
 `training`). `rugen convert --stage` packed every stage folder to `.rgs`
 without an error:
 
 | Stage | `.rgs` size | Pack time | Fingerprint |
 | --- | --- | --- | --- |
+| vanish | 1.6 MB | 74 ms | `5ba4d5c5691a` |
 | barren-field | 1.6 MB | 58 ms | `90cd8da373e2` |
 | desert | 1.6 MB | 67 ms | `daa69b8dd194` |
 | destroyed-city | 1.6 MB | 73 ms | `9390ffa643a3` |
@@ -23,9 +24,54 @@ without an error:
 | snowfield | 1.1 MB | 69 ms | `7a28ae52a26a` |
 | supreme-kais-planet | 1.3 MB | 56 ms | `76c213ca7b0e` |
 
-Each pack holds the stage def, the SFF v2.0.1 map sprite (0.1 MB) and the
-battle music track (1.0-1.6 MB). rugen accepted the SFF files and the
-`.def` files of all six stages.
+Each pack holds the stage def, the SFF v2.0.1 sprite file and the battle
+music track. The six Drive stages carry a 0.1 MB map sprite; the VANISH
+stage carries a 0.5 MB sprite (one 896x424 frame of the browser's own
+`js/stage.js` drawing, drawn by `tools/rugen_vanish.mjs`, with the browser
+floor row at 326 placed on zoffset 190). It is a still frame: the browser's
+falling feathers, embers, motes and camera parallax are not reproduced.
+rugen accepted the SFF files and the `.def` files of all seven stages.
+
+## Browser-version content
+
+The installer (`tools/rugen_game.py install`) now also adds the browser
+version's look to a rugen folder:
+
+- **Roster portraits.** Every installed pack gets `rugen_art.png`, the
+  browser's 260x144 portrait (`assets/kofa/portraits/<id>.png`,
+  `assets/mugen/portraits/<id>.png`) from the same sheets the browser's
+  roster and gallery use (1,011 + 761 files, all 260x144). After
+  `rugen verify` on the 16-pack sample root, all 16 cache manifests carry an
+  `art` file (`art.webp` for 15 packs, `art.png` for one); the cached art of
+  `kofa-akari` and `mugen-cvs-ken-ex` has the same 260x144 pixels as the
+  browser portrait file. rugen uses this art in the roster, the select
+  cards, the title's featured fighter, and the vs, pause and result screens.
+  The browser portrait is 260x144 (wide), while rugen's auto-generated
+  portraits are tall; in the tall featured/vs boxes the art is fitted whole
+  and so looks smaller than the sprite crop it replaces (not viewed here).
+- **Theme `sheet-fighter`.** `rugen/themes/sheet-fighter/` builds on `ink`
+  (`theme.toml`: name "Sheet Fighter", base "ink") and holds:
+  `ui/sheet_title_bg.webp` and `ui/sheet_select_bg.webp` (the browser's
+  `assets/kof-tm/ui/title.png` and `select.png`, 4:3 art widened to
+  1280x720 with mirrored side strips and dimmed 24 %),
+  `ui/sheet_logo.webp` (546x182 "SHEET FIGHTER" wordmark in the browser's
+  Anton font), `ui/title.toml` and `ui/select.toml` (the ink screens with
+  the new backgrounds and paper-coloured, dark-outlined text for the labels
+  that sit on the art), `system.def` (ink screenpack with `[Music]`) and
+  `theme.toml`. All other screens fall back to the ink theme. Both TOML
+  files parse with a TOML reader, every `ui/...` image they name exists in
+  the theme or the ink base, and the installer sets
+  `[video] theme = "sheet-fighter"` in `rugen.toml` (tested on a missing
+  file, a `[video]` table with `theme = "ink"` and other keys, a `[video]`
+  table without `theme`, a file without `[video]`, and an already-set
+  file).
+- **Menu music.** `system.def` sets `title.bgm = sound/title-theme.mp3`,
+  `select.bgm` and `vs.bgm = sound/versus.mp3` (volume 80). The installer
+  copies those two files from `assets/dbz/music/` into `<root>/sound/`;
+  `cmp` shows the copies are byte-identical. Each stage plays its own Drive
+  battle track (`battle-01` ... `battle-07`).
+- **VANISH Graveyard.** The browser's default stage is now a rugen stage
+  too (see the stage table).
 
 ## Roster (`rugen verify`: load + 3000-frame headless soak)
 
@@ -108,7 +154,10 @@ rugen refuses `broken` packs in `play` unless `--force` is given.
 ## Sample install (`--chars sample`, 16 packs)
 
 `tools/rugen_game.py install --rugen-dir <fresh release copy> --chars sample`
-took 10.9 s (KOFA zips hardlinked, M.U.G.E.N packs zipped). Then
+installs 7 stages, the theme, 2 music files, the rugen.toml theme line and
+16 packs with 16 portraits (10.7-20.2 s across runs: KOFA zips are copied
+and get the appended portrait, M.U.G.E.N packs are zipped). A second run
+without `--force` changes nothing (`exists`, `has-art`, theme unchanged).
 `tools/rugen_game.py verify --root <root>` gave 15 `warn` and 1 `broken`
 (`mugen-kof-igniz`, a missing-file pack listed above). Before the def
 cleanup the same sample gave 14 `warn` and 2 `broken` (`mugen-ggx-sol-ex`
@@ -119,7 +168,11 @@ now loads with 250 states and 3,265 controllers).
 - Title, select, fight and stage view screens: the VM has no display, no
   GPU and no Vulkan, so nothing was rendered or looked at. rugen's
   `view --shot` stops with "neither WAYLAND_DISPLAY nor WAYLAND_SOCKET nor
-  DISPLAY is set".
+  DISPLAY is set". The theme files and images were checked by reading them
+  (TOML parse, image sizes, reference lookups), not on screen; how the new
+  backgrounds, logo and roster portraits look in the running game is not
+  verified here. The title background and the VANISH frame were viewed as
+  images outside rugen.
 - First launch on a real desktop (automatic conversion of installed packs
   and stages), character select with the full roster, sound output, and
   the 2D rendering of the six stages.

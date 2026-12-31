@@ -1,10 +1,11 @@
 #!/usr/bin/env python3
-"""Install the Sheet Fighter roster and Drive stages into a rugen-engine folder.
+"""Install the Sheet Fighter browser-version content into a rugen-engine folder.
 
 rugen-engine (https://github.com/rugen-dev/rugen-engine) is a native
 M.U.G.E.N-compatible fighting engine in Rust. This tool completes an
 unpacked rugen release folder (the release archive with `rugen`, `data/`,
-`motif/`, `chars/`, `stages/`) with the project's content:
+`motif/`, `chars/`, `stages/`) with the same content the browser version
+shows:
 
   * stages/  the six Drive "Main assets" stages (rugen/stages/<slug>/):
              stage map + soundtrack track, built by tools/rugen_stages.py
@@ -18,6 +19,14 @@ unpacked rugen release folder (the release archive with `rugen`, `data/`,
                absent from the source pack are commented out, so rugen loads
                the pack instead of refusing it (M.U.G.E.N ignored those
                missing optional files).
+             - every pack gets `rugen_art.png` from the browser version's
+               portrait (assets/<collection>/portraits/<id>.png); rugen shows
+               it in the roster and on the title/select/vs/result screens.
+  * themes/sheet-fighter/  the browser's title and select art, the Sheet
+             Fighter wordmark and the Drive title/versus music on rugen's ink
+             base (rugen/themes/, built by tools/rugen_theme.py)
+  * sound/   title-theme.mp3 and versus.mp3 from the Drive soundtrack
+  * rugen.toml  `[video] theme = "sheet-fighter"` so the theme is active
 
 rugen converts every new pack to its compact `.rgc`/`.rgs` format on launch
 (or headlessly with `rugen verify` / `rugen convert`).
@@ -45,6 +54,11 @@ import import_kofa as ik  # noqa: E402
 import import_mugen as im  # noqa: E402
 
 STAGES_DIR = ROOT / 'rugen' / 'stages'
+THEMES_DIR = ROOT / 'rugen' / 'themes'
+THEME_ID = 'sheet-fighter'
+ART_DIRS = {'kofa': ROOT / 'assets' / 'kofa' / 'portraits', 'mugen': ROOT / 'assets' / 'mugen' / 'portraits'}
+MUSIC_FILES = ('title-theme.mp3', 'versus.mp3')
+MUSIC_DIR = ROOT / 'assets' / 'dbz' / 'music'
 DEFAULT_K_ZIPS = ROOT / 'tmpdownloads' / 'kofa' / 'zips'
 DEFAULT_M_PACKS = ROOT / 'tmpdownloads' / 'newchars' / 'extracted'
 LOCAL_KOFA = ROOT / 'tools' / 'kofa_local'
@@ -160,6 +174,26 @@ def sanitize_char_zip(data):
     return buf.getvalue() if changed else data
 
 
+def inject_art(zip_path, art_path):
+    """Add `rugen_art.png` (the browser portrait) to a pack zip when missing.
+
+    Returns 'art' (added), 'has-art' (already there) or 'no-art'.
+    """
+    if not art_path.is_file():
+        return 'no-art'
+    try:
+        with zipfile.ZipFile(zip_path) as zf:
+            if any(n.replace('\\', '/').strip('/').lower() == 'rugen_art.png' for n in zf.namelist()):
+                return 'has-art'
+    except zipfile.BadZipFile:
+        return 'no-art'
+    # Append-only update: the existing entries are not decompressed or
+    # recompressed, so this costs milliseconds even for a 100 MB pack.
+    with zipfile.ZipFile(zip_path, 'a', zipfile.ZIP_DEFLATED) as zf:
+        zf.write(art_path, 'rugen_art.png')
+    return 'art'
+
+
 def _kofa_zip_dir(entry, zips_dir):
     name = Path(entry.get('source_file') or f"{entry['id']}.zip").name
     src = zips_dir / name
@@ -179,7 +213,15 @@ def install_kofa(entry, chars_dir, zips_dir, force, download):
             return 'download-failed'
     if not src.exists():
         return 'missing'
-    return _place(src, chars_dir / f"{entry['id']}.zip", force)
+    dest = chars_dir / f"{entry['id']}.zip"
+    if dest.exists():
+        if not force:
+            return 'exists'
+        dest.unlink()
+    # Copy, never hardlink: the browser portrait is appended to the copy and
+    # the cached download must stay unchanged.
+    shutil.copyfile(src, dest)
+    return 'copied'
 
 
 def install_mugen(entry, chars_dir, packs_dir, force, fix=True):
@@ -212,6 +254,68 @@ def install_stages(rugen_dir, force):
     return len(stages), done
 
 
+def install_themes(rugen_dir, force):
+    themes = sorted(p for p in THEMES_DIR.iterdir() if p.is_dir()) if THEMES_DIR.exists() else []
+    done = 0
+    for theme in themes:
+        dest = rugen_dir / 'themes' / theme.name
+        if dest.exists() and not force:
+            continue
+        shutil.rmtree(dest, ignore_errors=True)
+        shutil.copytree(theme, dest)
+        done += 1
+    return len(themes), done
+
+
+def install_music(rugen_dir, force):
+    sound = rugen_dir / 'sound'
+    done = 0
+    for name in MUSIC_FILES:
+        src = MUSIC_DIR / name
+        if not src.is_file():
+            continue
+        dest = sound / name
+        if dest.exists() and not force:
+            continue
+        sound.mkdir(parents=True, exist_ok=True)
+        shutil.copyfile(src, dest)
+        done += 1
+    return len(MUSIC_FILES), done
+
+
+_THEME_LINE = re.compile(r'^\s*theme\s*=\s*"[^"]*"\s*$')
+
+
+def set_theme(rugen_dir, name=THEME_ID):
+    """Make `[video] theme = "<name>"` in rugen.toml (create it when missing)."""
+    path = rugen_dir / 'rugen.toml'
+    was_missing = not path.exists()
+    lines = path.read_text(encoding='utf-8').splitlines() if not was_missing else []
+    start = next((i for i, l in enumerate(lines) if l.strip() == '[video]'), None)
+    changed = False
+    if start is None:
+        if lines and lines[-1].strip():
+            lines.append('')
+        lines += ['[video]', f'theme = "{name}"']
+        changed = True
+    else:
+        end = next((i for i in range(start + 1, len(lines)) if lines[i].strip().startswith('[')), len(lines))
+        for i in range(start + 1, end):
+            if _THEME_LINE.match(lines[i]):
+                current = lines[i].split('=', 1)[1].strip().strip('"')
+                if current != name:
+                    lines[i] = f'theme = "{name}"'
+                    changed = True
+                break
+        else:
+            lines.insert(start + 1, f'theme = "{name}"')
+            changed = True
+    if changed or was_missing:
+        path.write_text('\n'.join(lines).rstrip('\n') + '\n', encoding='utf-8')
+        return 'written'
+    return 'unchanged'
+
+
 def cmd_install(args):
     rugen_dir = Path(args.rugen_dir).expanduser().resolve()
     if not (rugen_dir / 'data').is_dir():
@@ -221,6 +325,14 @@ def cmd_install(args):
     (rugen_dir / 'chars').mkdir(parents=True, exist_ok=True)
     stages_total, stages_done = install_stages(rugen_dir, args.force)
     print(f'stages: {stages_total} source folders, {stages_done} installed')
+    themes_total, themes_done = install_themes(rugen_dir, args.force)
+    if themes_total:
+        print(f'themes: {themes_total} source folders, {themes_done} installed')
+    music_total, music_done = install_music(rugen_dir, args.force)
+    print(f'music: {music_done}/{music_total} files installed in sound/')
+    if not args.keep_theme:
+        state = set_theme(rugen_dir)
+        print(f'rugen.toml: theme = "{THEME_ID}" ({state})')
     if args.chars == 'none':
         return 0
     entries = all_entries()
@@ -241,6 +353,7 @@ def cmd_install(args):
             print(f'note: {missing_local} KOFA zips are not in {zips_dir}; downloading them from Drive '
                   f'(the full KOFA set is about 9 GB, so this can take a long time)')
     counts = {}
+    arts = {}
     missing = []
     started = time.time()
     for n, slug in enumerate(ids, 1):
@@ -256,9 +369,14 @@ def cmd_install(args):
         counts[status] = counts.get(status, 0) + 1
         if status in ('missing', 'download-failed'):
             missing.append(slug)
+        else:
+            art = 'skipped' if args.no_art else inject_art(rugen_dir / 'chars' / f'{slug}.zip', ART_DIRS[collection] / f'{slug}.png')
+            arts[art] = arts.get(art, 0) + 1
         if n % 100 == 0 or args.ids:
             print(f'  chars {n}/{len(ids)} {slug} {status}', flush=True)
     print(f'chars: {counts} in {round(time.time() - started, 1)}s')
+    if arts:
+        print(f'portrait art: {arts}')
     if missing:
         print(f'  {len(missing)} packs not installed (first: {", ".join(missing[:5])})')
         print('  hint: KOFA zips download from the Drive manifest unless --no-download-kofa is given;')
@@ -332,14 +450,16 @@ def cmd_verify(args):
 def main():
     parser = argparse.ArgumentParser(description=__doc__, formatter_class=argparse.RawDescriptionHelpFormatter)
     sub = parser.add_subparsers(dest='command', required=True)
-    p_install = sub.add_parser('install', help='copy stages and chars into an unpacked rugen release folder')
+    p_install = sub.add_parser('install', help='copy stages, theme, music and chars into an unpacked rugen release folder')
     p_install.add_argument('--rugen-dir', required=True, help='unpacked rugen release folder (has the rugen binary, data/, motif/)')
     p_install.add_argument('--chars', choices=['sample', 'all', 'none'], default='sample', help='sample: 16 packs; all: the whole roster; none: stages only')
     p_install.add_argument('--ids', default='', help='comma-separated roster ids instead of --chars')
     p_install.add_argument('--kofa-zips', default=str(DEFAULT_K_ZIPS), help='local cache folder for KOFA zips')
     p_install.add_argument('--mugen-packs', default=str(DEFAULT_M_PACKS), help='folder with the extracted M.U.G.E.N pack folders')
     p_install.add_argument('--no-download-kofa', action='store_true', help='only use the local --kofa-zips cache; do not fetch missing KOFA zips from Drive')
-    p_install.add_argument('--force', action='store_true', help='replace existing stage folders and packs')
+    p_install.add_argument('--no-art', action='store_true', help='do not add the browser portrait (rugen_art.png) to the packs')
+    p_install.add_argument('--keep-theme', action='store_true', help='do not change the theme in rugen.toml')
+    p_install.add_argument('--force', action='store_true', help='replace existing stage folders, theme files and packs')
     p_install.set_defaults(func=cmd_install)
     p_verify = sub.add_parser('verify', help='run `rugen verify` on installed fighters')
     p_verify.add_argument('--root', required=True, help='rugen root folder (the --rugen-dir used for install)')
